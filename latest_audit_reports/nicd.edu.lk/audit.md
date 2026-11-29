@@ -1,8 +1,8 @@
 # Website Audit: https://nicd.edu.lk/
 
-- Completed: 2026-11-28 06:42
+- Completed: 2026-11-29 06:46
 - Overall result: 🟠 Level 2
-- Vantage: 48.217.180.220 (US, github-actions)
+- Vantage: 20.231.30.160 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: is required","url":"Please enter a valid URL","date":"Please enter a valid date","dateISO":"Please enter a valid date (I; Phone: 081 249 8680 (21 phone numbers found); Email: nicd@sltnet.lk (28 email addresses found); Published named responsibility: division
+Published postal address: is required","url":"Please enter a valid URL","date":"Please enter a valid date","dateISO":"Please enter a valid date (I; Phone: 076 744 0674 (21 phone numbers found); Email: it@nicd.edu.lk (28 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: is required","url":"Please enter a valid URL","date":"Please enter a valid date","dateISO":"Please enter a valid date (I |
-| reachable_contacts | ✅ | Phone: 081 249 8680 (21 phone numbers found); Email: nicd@sltnet.lk (28 email addresses found) |
+| reachable_contacts | ✅ | Phone: 076 744 0674 (21 phone numbers found); Email: it@nicd.edu.lk (28 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

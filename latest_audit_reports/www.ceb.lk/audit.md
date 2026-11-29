@@ -1,8 +1,8 @@
 # Website Audit: https://www.ceb.lk/
 
-- Completed: 2026-11-28 06:10
+- Completed: 2026-11-29 06:14
 - Overall result: 🔴 Level 1
-- Vantage: 48.217.180.220 (US, github-actions)
+- Vantage: 20.231.30.160 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

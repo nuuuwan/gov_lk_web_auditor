@@ -1,23 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "356d930c-bfae-4803-af0b-15c4691d3819",
+  "audit_id": "ba0083b9-9aed-4aa5-9373-b5082d28a3ee",
   "url": "https://www.roadsafety.gov.lk/",
   "normalized_url": "https://www.roadsafety.gov.lk/",
-  "started_at": "2026-11-28T06:43:22.104050+05:30",
-  "completed_at": "2026-11-28T06:45:35.030563+05:30",
+  "started_at": "2026-11-29T06:47:12.554604+05:30",
+  "completed_at": "2026-11-29T06:47:33.631630+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: An HTTP probe was transient",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: timed out",
-      "tls_hostname_matches: timed out"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -25,47 +26,717 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-11-28T06:43:22.535098+05:30"
+      "observed_at": "2026-11-29T06:47:12.920515+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-11-28T06:43:22.535124+05:30"
+      "observed_at": "2026-11-29T06:47:12.920528+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "timed out",
-      "observed_at": "2026-11-28T06:43:32.791334+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-11-29T06:47:13.175776+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: timed out",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://www.roadsafety.gov.lk/index.php/si/",
       "source": "https://www.roadsafety.gov.lk/",
-      "observed_at": "2026-11-28T06:45:35.030379+05:30"
+      "observed_at": "2026-11-29T06:47:33.413200+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 2: timed out",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at http://www.roadsafety.gov.lk/index.php/si/",
       "source": "http://www.roadsafety.gov.lk/",
-      "observed_at": "2026-11-28T06:45:35.030397+05:30"
+      "observed_at": "2026-11-29T06:47:33.413216+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 3: timed out",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://www.roadsafety.gov.lk/index.php/si/",
       "source": "https://www.roadsafety.gov.lk/",
-      "observed_at": "2026-11-28T06:45:35.030403+05:30"
+      "observed_at": "2026-11-29T06:47:33.413220+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 4: timed out",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at http://www.roadsafety.gov.lk/index.php/si/",
       "source": "http://www.roadsafety.gov.lk/",
-      "observed_at": "2026-11-28T06:45:35.030407+05:30"
+      "observed_at": "2026-11-29T06:47:33.413223+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://www.roadsafety.gov.lk/index.php/si/services-si",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/services-si",
+      "observed_at": "2026-11-29T06:47:33.413226+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://www.roadsafety.gov.lk/index.php/si/contact-si/contactus-si",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactus-si",
+      "observed_at": "2026-11-29T06:47:33.413230+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://www.roadsafety.gov.lk/index.php/si/contact-si/contactdet-si",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactdet-si",
+      "observed_at": "2026-11-29T06:47:33.413233+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://www.roadsafety.gov.lk/index.php/si/",
+      "source": "https://www.roadsafety.gov.lk/",
+      "observed_at": "2026-11-29T06:47:33.413235+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://www.roadsafety.gov.lk/index.php/si/",
+      "source": "https://www.roadsafety.gov.lk/index.php",
+      "observed_at": "2026-11-29T06:47:33.413238+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://www.roadsafety.gov.lk/index.php/ta/",
+      "source": "https://www.roadsafety.gov.lk/index.php/ta/",
+      "observed_at": "2026-11-29T06:47:33.413241+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://www.roadsafety.gov.lk/index.php/en/",
+      "source": "https://www.roadsafety.gov.lk/index.php/en/",
+      "observed_at": "2026-11-29T06:47:33.413244+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://www.roadsafety.gov.lk/index.php/si/about-si",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/about-si",
+      "observed_at": "2026-11-29T06:47:33.413247+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://www.roadsafety.gov.lk/index.php/si/download-si",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/download-si",
+      "observed_at": "2026-11-29T06:47:33.413250+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://www.roadsafety.gov.lk/index.php/si/media-si/news-events",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/media-si/news-events",
+      "observed_at": "2026-11-29T06:47:33.413253+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: transport@gmail.com",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "transport@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "http://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "http://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "http://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: transport@gmail.com",
+      "source": "http://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "transport@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: transport@gmail.com",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "transport@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "http://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "http://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "http://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: transport@gmail.com",
+      "source": "http://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "transport@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/services-si",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/services-si",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/services-si",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: transport@gmail.com",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/services-si",
+      "data": {
+        "value": "transport@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactus-si",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactus-si",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactus-si",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 105 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactus-si",
+      "data": {
+        "value": "+94 112 687 105 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: transport@gmail.com",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactus-si",
+      "data": {
+        "value": "transport@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactdet-si",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 113 168 501 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactdet-si",
+      "data": {
+        "value": "+94 113 168 501 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactdet-si",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactdet-si",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: transport@gmail.com",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactdet-si",
+      "data": {
+        "value": "transport@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloakdd8fc2dd5c335191",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactdet-si",
+      "data": {
+        "value": "is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloakdd8fc2dd5c335191"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: transport@gmail.com",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "transport@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: transport@gmail.com",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/",
+      "data": {
+        "value": "transport@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/ta/",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/ta/",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 674 162 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/ta/",
+      "data": {
+        "value": "+94 112 674 162 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/ta/",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ncrstransport@gmail.com",
+      "source": "https://www.roadsafety.gov.lk/index.php/ta/",
+      "data": {
+        "value": "ncrstransport@gmail.com"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://www.roadsafety.gov.lk/images/Research_Proposal_to_Reduce_Motor_Cycle_Accidents_in_Sri_Lanka.pdf",
+      "source": "https://www.roadsafety.gov.lk/index.php/ta/",
+      "data": {
+        "value": "https://www.roadsafety.gov.lk/images/Research_Proposal_to_Reduce_Motor_Cycle_Accidents_in_Sri_Lanka.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/en/",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 674 162 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/en/",
+      "data": {
+        "value": "+94 112 674 162 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0730725519",
+      "source": "https://www.roadsafety.gov.lk/index.php/en/",
+      "data": {
+        "value": "0730725519"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/en/",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/en/",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ncrstransport@gmail.com",
+      "source": "https://www.roadsafety.gov.lk/index.php/en/",
+      "data": {
+        "value": "ncrstransport@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: for Road Safety, No 01, D.R. Wijewardene Mawatha, Colombo 10, Sri Lanka",
+      "source": "https://www.roadsafety.gov.lk/index.php/en/",
+      "data": {
+        "value": "for Road Safety, No 01, D.R. Wijewardene Mawatha, Colombo 10, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://www.roadsafety.gov.lk/index.php/en/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 2026-06-16",
+      "source": "https://www.roadsafety.gov.lk/index.php/en/",
+      "data": {
+        "value": "2026-06-16"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/about-si",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/about-si",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/about-si",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: transport@gmail.com",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/about-si",
+      "data": {
+        "value": "transport@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/download-si",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/download-si",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/download-si",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: transport@gmail.com",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/download-si",
+      "data": {
+        "value": "transport@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 696 890 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/media-si/news-events",
+      "data": {
+        "value": "+94 112 696 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 680 163 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/media-si/news-events",
+      "data": {
+        "value": "+94 112 680 163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 687 109 ",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/media-si/news-events",
+      "data": {
+        "value": "+94 112 687 109 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: transport@gmail.com",
+      "source": "https://www.roadsafety.gov.lk/index.php/si/media-si/news-events",
+      "data": {
+        "value": "transport@gmail.com"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 6106 visible characters across 14 pages",
+      "source": "https://www.roadsafety.gov.lk/"
     }
   ],
   "observations": [
@@ -85,49 +756,236 @@
     },
     {
       "host": "www.roadsafety.gov.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "timed out"
+      "status": "valid",
+      "expires_at": "2027-02-24T01:45:40+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://www.roadsafety.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "status_code": 200,
+      "final_url": "https://www.roadsafety.gov.lk/index.php/si/",
+      "redirects": [
+        "https://www.roadsafety.gov.lk/index.php/si/"
+      ],
+      "elapsed_ms": 255,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     },
     {
       "url": "http://www.roadsafety.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "status_code": 200,
+      "final_url": "http://www.roadsafety.gov.lk/index.php/si/",
+      "redirects": [
+        "http://www.roadsafety.gov.lk/index.php/si/"
+      ],
+      "elapsed_ms": 623,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     },
     {
       "url": "https://www.roadsafety.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "status_code": 200,
+      "final_url": "https://www.roadsafety.gov.lk/index.php/si/",
+      "redirects": [
+        "https://www.roadsafety.gov.lk/index.php/si/"
+      ],
+      "elapsed_ms": 537,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     },
     {
       "url": "http://www.roadsafety.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "http://www.roadsafety.gov.lk/index.php/si/",
+      "redirects": [
+        "http://www.roadsafety.gov.lk/index.php/si/"
+      ],
+      "elapsed_ms": 65,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/services-si",
+      "status_code": 200,
+      "final_url": "https://www.roadsafety.gov.lk/index.php/si/services-si",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 73,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactus-si",
+      "status_code": 200,
+      "final_url": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactus-si",
+      "redirects": [],
+      "elapsed_ms": 319,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactdet-si",
+      "status_code": 200,
+      "final_url": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactdet-si",
+      "redirects": [],
+      "elapsed_ms": 56,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/",
+      "status_code": 200,
+      "final_url": "https://www.roadsafety.gov.lk/index.php/si/",
+      "redirects": [
+        "https://www.roadsafety.gov.lk/index.php/si/"
+      ],
+      "elapsed_ms": 316,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php",
+      "status_code": 200,
+      "final_url": "https://www.roadsafety.gov.lk/index.php/si/",
+      "redirects": [
+        "https://www.roadsafety.gov.lk/index.php/si/"
+      ],
+      "elapsed_ms": 303,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/ta/",
+      "status_code": 200,
+      "final_url": "https://www.roadsafety.gov.lk/index.php/ta/",
+      "redirects": [],
+      "elapsed_ms": 72,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/en/",
+      "status_code": 200,
+      "final_url": "https://www.roadsafety.gov.lk/index.php/en/",
+      "redirects": [],
+      "elapsed_ms": 333,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/about-si",
+      "status_code": 200,
+      "final_url": "https://www.roadsafety.gov.lk/index.php/si/about-si",
+      "redirects": [],
+      "elapsed_ms": 52,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/download-si",
+      "status_code": 200,
+      "final_url": "https://www.roadsafety.gov.lk/index.php/si/download-si",
+      "redirects": [],
+      "elapsed_ms": 55,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/media-si/news-events",
+      "status_code": 200,
+      "final_url": "https://www.roadsafety.gov.lk/index.php/si/media-si/news-events",
+      "redirects": [],
+      "elapsed_ms": 315,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-01-8e3a3df4fab9.html",
+      "sha256": "8e3a3df4fab9340ba0ca7f62bde03c9d9a3dbfac5f29305f9d5e841bf8c290c5",
+      "bytes": 66747
+    },
+    {
+      "url": "http://www.roadsafety.gov.lk/index.php/si/",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-02-bf718483d5b8.html",
+      "sha256": "bf718483d5b83a354e2b90e0a31cb6cd6d41c491a12ff89205731064efef8aa0",
+      "bytes": 66716
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-03-ff675e3d52b2.html",
+      "sha256": "ff675e3d52b2f39e5769ecd88faca1e35ee4f980569ddd84fcbdf2ccc0f0de0b",
+      "bytes": 66747
+    },
+    {
+      "url": "http://www.roadsafety.gov.lk/index.php/si/",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-04-3c1da1d2f4b8.html",
+      "sha256": "3c1da1d2f4b8be843e9583a8b1438ba4a553d441743b2b53b8dc2e3164c0a2fa",
+      "bytes": 66716
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/services-si",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-05-d69e5010ca9f.html",
+      "sha256": "d69e5010ca9f9bacc732a9346a9d67dd0da88a7b25289746fd699ca1e384d487",
+      "bytes": 32409
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactus-si",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-06-99e48d8da709.html",
+      "sha256": "99e48d8da709714b8166b98e6970327aef0713b9c1c3f5085abf96e986444af9",
+      "bytes": 33794
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/contact-si/contactdet-si",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-07-39c7c8bd219f.html",
+      "sha256": "39c7c8bd219faab05abcba7a5d1f40d48fe78b189829d33346b4708e272b5a71",
+      "bytes": 25493
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-08-f4f0d1800878.html",
+      "sha256": "f4f0d1800878ceb3453358b42c3cdea3d486ce1192208d39648da219d717d315",
+      "bytes": 66747
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-09-90128bbbdfd2.html",
+      "sha256": "90128bbbdfd208fdb7f3cdc3737df402944862942c034570759a472998287e62",
+      "bytes": 66747
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/ta/",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-10-1f3c4cd67204.html",
+      "sha256": "1f3c4cd67204537fd6d31a17b11f7b91a61df418731718452d37f3ec010add40",
+      "bytes": 64520
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/en/",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-11-59c633e38834.html",
+      "sha256": "59c633e3883452f9371e3dc5029fe139e5a82b77440ca6e867f6c7f5a3512573",
+      "bytes": 61639
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/about-si",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-12-63c9e1996ca6.html",
+      "sha256": "63c9e1996ca69b19bc054c9fabf7cd868a6954f7af8eb0aeff95eeb0e9c8d0ec",
+      "bytes": 29804
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/download-si",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-13-59702ee34efe.html",
+      "sha256": "59702ee34efe2a4a56791916790aaaff16e56750a15205268188bfbc4bade200",
+      "bytes": 23973
+    },
+    {
+      "url": "https://www.roadsafety.gov.lk/index.php/si/media-si/news-events",
+      "path": "audit.output/www.roadsafety.gov.lk/20261129.0647/snapshots/page-14-c58932229584.html",
+      "sha256": "c58932229584f97dd768d9278b6b26d68d22ddab08c1958e00261246cc0cf48d",
+      "bytes": 41149
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -141,8 +999,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -154,74 +1012,136 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "status": "pass",
+      "reason": "Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloakdd8fc2dd5c335191; Phone: +94 112 696 890 (7 phone numbers found); Email: transport@gmail.com (2 email addresses found); Published named responsibility: department",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloakdd8fc2dd5c335191"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: +94 112 696 890 (7 phone numbers found); Email: transport@gmail.com (2 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: department"
+        }
+      ]
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "Not run because Level 2 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing eligibility criteria evidence found; No passing required documents evidence found; No passing fees and payment evidence found; No passing legal basis evidence found; No passing processing time evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "eligibility_criteria",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing eligibility criteria evidence found"
+        },
+        {
+          "name": "required_documents",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing required documents evidence found"
+        },
+        {
+          "name": "fees_and_payment",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing fees and payment evidence found"
+        },
+        {
+          "name": "legal_basis",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing legal basis evidence found"
+        },
+        {
+          "name": "processing_time",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing processing time evidence found"
+        },
+        {
+          "name": "downloadable_form",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published downloadable form: https://www.roadsafety.gov.lk/images/Research_Proposal_to_Reduce_Motor_Cycle_Accidents_in_Sri_Lanka.pdf"
+        },
+        {
+          "name": "published_update_date",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published published update date: 2026-06-16"
+        }
+      ]
     },
     {
       "level": 4,
@@ -241,7 +1161,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "48.217.180.220",
+    "egress_ip": "20.231.30.160",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

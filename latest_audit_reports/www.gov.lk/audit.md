@@ -1,8 +1,8 @@
 # Website Audit: https://www.gov.lk/
 
-- Completed: 2026-11-28 06:08
+- Completed: 2026-11-29 06:14
 - Overall result: 🔴 Level 1
-- Vantage: 48.217.180.220 (US, github-actions)
+- Vantage: 20.231.30.160 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (246 phone numbers found); Email: languages.dept.ad04@gmail.com (103 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (171 phone numbers found); Email: info@meteo.gov.lk (76 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

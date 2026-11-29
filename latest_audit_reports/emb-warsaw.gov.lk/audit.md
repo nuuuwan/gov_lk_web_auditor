@@ -1,8 +1,8 @@
 # Website Audit: https://emb-warsaw.gov.lk/
 
-- Completed: 2026-11-28 06:22
+- Completed: 2026-11-29 06:25
 - Overall result: 🟠 Level 2
-- Vantage: 48.217.180.220 (US, github-actions)
+- Vantage: 20.231.30.160 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Wiertnicza 151, 02-952, Warsaw, Poland Tel : +48 228 538 897 , +48 228 538 908 Email : slemb.warsaw@mfa.gov.lk , consula; Phone: 01089798-61 (5 phone numbers found); Email: information@srilankaembassy.com.pl (4 email addresses found); Published named responsibility: department
+Published postal address: Wiertnicza 151, 02-952, Warsaw, Poland Tel : +48 228 538 897 , +48 228 538 908 Email : slemb.warsaw@mfa.gov.lk , consula; Phone: 0887277863 (5 phone numbers found); Email: consular@srilankaembassy.com.pl (4 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Wiertnicza 151, 02-952, Warsaw, Poland Tel : +48 228 538 897 , +48 228 538 908 Email : slemb.warsaw@mfa.gov.lk , consula |
-| reachable_contacts | ✅ | Phone: 01089798-61 (5 phone numbers found); Email: information@srilankaembassy.com.pl (4 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0887277863 (5 phone numbers found); Email: consular@srilankaembassy.com.pl (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

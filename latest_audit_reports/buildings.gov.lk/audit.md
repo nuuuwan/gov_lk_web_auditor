@@ -1,8 +1,8 @@
 # Website Audit: https://buildings.gov.lk/
 
-- Completed: 2026-11-28 06:29
+- Completed: 2026-11-29 06:33
 - Overall result: 🔴 Level 1
-- Vantage: 48.217.180.220 (US, github-actions)
+- Vantage: 20.231.30.160 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 11 2861489; Email: info@buildingsdept.gov.lk |
+| reachable_contacts | ✅ | Phone: +94 11 2861489 (2 phone numbers found); Email: info@buildingsdept.gov.lk |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
