@@ -1,8 +1,8 @@
 # Website Audit: https://www.mfa.gov.lk/
 
-- Completed: 2026-11-29 06:50
+- Completed: 2026-11-30 06:49
 - Overall result: 🟠 Level 2
-- Vantage: 20.231.30.160 (US, github-actions)
+- Vantage: 134.138.34.142 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Foreign Affairs Republic Building, Sir Baron Jayathilake Mawatha, Colombo 1, Sri Lanka; Phone: +94 112 325 375 (109 phone numbers found); Email: info@mfe.gov.lk (52 email addresses found); Published named responsibility: director
+Published postal address: Foreign Affairs Republic Building, Sir Baron Jayathilake Mawatha, Colombo 1, Sri Lanka; Phone: +94 112 321 222 (109 phone numbers found); Email: info@mfe.gov.lk (52 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Foreign Affairs Republic Building, Sir Baron Jayathilake Mawatha, Colombo 1, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 112 325 375 (109 phone numbers found); Email: info@mfe.gov.lk (52 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 112 321 222 (109 phone numbers found); Email: info@mfe.gov.lk (52 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❌
