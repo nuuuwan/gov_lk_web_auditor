@@ -1,8 +1,8 @@
 # Website Audit: http://www.uwu.ac.lk/
 
-- Completed: 2026-11-30 06:09
+- Completed: 2026-12-01 06:17
 - Overall result: 🟠 Level 2
-- Vantage: 134.138.34.142 (US, github-actions)
+- Vantage: 4.150.81.248 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Badulla 90 000 Sri Lanka Telephone Telephone: +94 55 2226622 Fax: +94 55 2226633 Vice Chancellor Telephone: +94 55 22264; Phone: 0 11 12 13 14 1 (104 phone numbers found); Email: eranga@uwu.ac.lk (30 email addresses found); Published named responsibility: department
+Published postal address: Badulla 90 000 Sri Lanka Telephone Telephone: +94 55 2226622 Fax: +94 55 2226633 Vice Chancellor Telephone: +94 55 22264; Phone: +94 55 2226622 (104 phone numbers found); Email: abpayments@uwu.ac.lk (30 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Badulla 90 000 Sri Lanka Telephone Telephone: +94 55 2226622 Fax: +94 55 2226633 Vice Chancellor Telephone: +94 55 22264 |
-| reachable_contacts | ✅ | Phone: 0 11 12 13 14 1 (104 phone numbers found); Email: eranga@uwu.ac.lk (30 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 55 2226622 (104 phone numbers found); Email: abpayments@uwu.ac.lk (30 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

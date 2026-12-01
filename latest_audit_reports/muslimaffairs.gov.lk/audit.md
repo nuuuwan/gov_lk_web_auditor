@@ -1,8 +1,8 @@
 # Website Audit: https://muslimaffairs.gov.lk/
 
-- Completed: 2026-11-30 06:01
+- Completed: 2026-12-01 06:08
 - Overall result: 🟠 Level 2
-- Vantage: 134.138.34.142 (US, github-actions)
+- Vantage: 4.150.81.248 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: was delivered by Ash Sheikh Nawwaf Ahmad Al Hunaiyn, who shared valuable insights into the Islamic principles of moderat; Phone: 0547332763 (10 phone numbers found); Email: Published email:; Published named responsibility: officer in charge
+Published postal address: was delivered by Mr. A. Afros Ahamed, Assistant Director of the DMRCA, followed by an introduction to the Ahadhiyya Move; Phone: 0.800000000 (9 phone numbers found); Email: Published email:; Published named responsibility: officer in charge
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: was delivered by Ash Sheikh Nawwaf Ahmad Al Hunaiyn, who shared valuable insights into the Islamic principles of moderat |
-| reachable_contacts | ✅ | Phone: 0547332763 (10 phone numbers found); Email: Published email: |
+| postal_address | ✅ | Published postal address: was delivered by Mr. A. Afros Ahamed, Assistant Director of the DMRCA, followed by an introduction to the Ahadhiyya Move |
+| reachable_contacts | ✅ | Phone: 0.800000000 (9 phone numbers found); Email: Published email: |
 | named_responsibility | ✅ | Published named responsibility: officer in charge |
 
 ## 🟢 Level 3: ❓

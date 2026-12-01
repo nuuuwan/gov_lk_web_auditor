@@ -1,8 +1,8 @@
 # Website Audit: https://www.skillsmin.gov.lk/
 
-- Completed: 2026-11-30 06:49
+- Completed: 2026-12-01 06:57
 - Overall result: 🔴 Level 1
-- Vantage: 134.138.34.142 (US, github-actions)
+- Vantage: 4.150.81.248 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

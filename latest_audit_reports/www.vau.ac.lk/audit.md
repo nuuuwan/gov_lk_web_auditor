@@ -1,8 +1,8 @@
 # Website Audit: http://www.vau.ac.lk/
 
-- Completed: 2026-11-30 06:09
+- Completed: 2026-12-01 06:16
 - Overall result: 🟠 Level 2
-- Vantage: 134.138.34.142 (US, github-actions)
+- Vantage: 4.150.81.248 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: by the Vice \u2013 Chancellor ,University of Vavuniya Inauguration Ceremony UOV \u2013 University of Vavuniya The Inaugu; Phone: 0069378401 (22 phone numbers found); Email: vcoffice@vau.ac.lk (16 email addresses found); Published named responsibility: director
+Published postal address: by the Vice \u2013 Chancellor ,University of Vavuniya Inauguration Ceremony UOV \u2013 University of Vavuniya The Inaugu; Phone: 0069378401 (67 phone numbers found); Email: vcoffice@vau.ac.lk (57 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: by the Vice \u2013 Chancellor ,University of Vavuniya Inauguration Ceremony UOV \u2013 University of Vavuniya The Inaugu |
-| reachable_contacts | ✅ | Phone: 0069378401 (22 phone numbers found); Email: vcoffice@vau.ac.lk (16 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0069378401 (67 phone numbers found); Email: vcoffice@vau.ac.lk (57 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❌

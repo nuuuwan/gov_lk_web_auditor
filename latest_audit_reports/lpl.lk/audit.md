@@ -1,8 +1,8 @@
 # Website Audit: https://lpl.lk/
 
-- Completed: 2026-11-30 07:00
+- Completed: 2026-12-01 06:41
 - Overall result: 🔴 Level 1
-- Vantage: 134.138.34.142 (US, github-actions)
+- Vantage: 4.150.81.248 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -37,7 +37,7 @@ No email evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: Contact E-mail Latest News Vacancies for General Manager & Store Keeper 29 October 2026 The paper advertisement publishe |
+| postal_address | ✅ | Published postal address: Contact E-mail Latest News Won Commendation Award 27 October 2026 National Productivity Awards 2025/26 Lanka Phosphate L |
 | reachable_contacts | ❓ | No email evidence found |
 | named_responsibility | ✅ | Published named responsibility: director |
 
