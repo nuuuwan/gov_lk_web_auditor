@@ -1,8 +1,8 @@
 # Website Audit: https://etfb.lk/
 
-- Completed: 2026-12-01 06:26
+- Completed: 2026-12-02 06:21
 - Overall result: 🟠 Level 2
-- Vantage: 4.150.81.248 (US, github-actions)
+- Vantage: 52.165.102.167 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: with effect from 01st July 2025. Lake House Building (the rear access road) No. 35, D.R. Wijewardena Mawatha, Colombo 10; Phone: 0 1 1 12 0 6 6 0 0 (172 phone numbers found); Email: agmit@etfb.lk (68 email addresses found); Published named responsibility: director
+Published postal address: with effect from 01st July 2025. Lake House Building (the rear access road) No. 35, D.R. Wijewardena Mawatha, Colombo 10; Phone: 0 12.8-6.4 12.8-1 (172 phone numbers found); Email: mgrmalc@etfb.lk (68 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: with effect from 01st July 2025. Lake House Building (the rear access road) No. 35, D.R. Wijewardena Mawatha, Colombo 10 |
-| reachable_contacts | ✅ | Phone: 0 1 1 12 0 6 6 0 0 (172 phone numbers found); Email: agmit@etfb.lk (68 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0 12.8-6.4 12.8-1 (172 phone numbers found); Email: mgrmalc@etfb.lk (68 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

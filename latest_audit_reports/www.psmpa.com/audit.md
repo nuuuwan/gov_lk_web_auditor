@@ -1,8 +1,8 @@
 # Website Audit: https://www.psmpa.com/
 
-- Completed: 2026-12-01 06:27
+- Completed: 2026-12-02 06:22
 - Overall result: 🟠 Level 2
-- Vantage: 4.150.81.248 (US, github-actions)
+- Vantage: 52.165.102.167 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Public Service Mutual Provident Association P.O. Box 150, "PSMPA Nivahana", 155/5, Castle Street, Colombo 08, Sri Lanka.; Phone: 0112665229 (22 phone numbers found); Email: psmpaoffice@gmail.com (2 email addresses found); Published named responsibility: department
+Published postal address: Public Service Mutual Provident Association P.O. Box 150, "PSMPA Nivahana", 155/5, Castle Street, Colombo 08, Sri Lanka.; Phone: 0112665226 (22 phone numbers found); Email: psmpaoffice@gmail.com (2 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Public Service Mutual Provident Association P.O. Box 150, "PSMPA Nivahana", 155/5, Castle Street, Colombo 08, Sri Lanka. |
-| reachable_contacts | ✅ | Phone: 0112665229 (22 phone numbers found); Email: psmpaoffice@gmail.com (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0112665226 (22 phone numbers found); Email: psmpaoffice@gmail.com (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

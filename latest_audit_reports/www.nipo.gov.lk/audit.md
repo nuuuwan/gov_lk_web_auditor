@@ -1,8 +1,8 @@
 # Website Audit: https://www.nipo.gov.lk/
 
-- Completed: 2026-12-01 06:54
+- Completed: 2026-12-02 06:51
 - Overall result: ⚫ Level 0
-- Vantage: 4.150.81.248 (US, github-actions)
+- Vantage: 52.165.102.167 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

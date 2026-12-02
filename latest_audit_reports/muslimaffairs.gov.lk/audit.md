@@ -1,8 +1,8 @@
 # Website Audit: https://muslimaffairs.gov.lk/
 
-- Completed: 2026-12-01 06:08
+- Completed: 2026-12-02 06:04
 - Overall result: 🟠 Level 2
-- Vantage: 4.150.81.248 (US, github-actions)
+- Vantage: 52.165.102.167 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,23 +33,23 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: was delivered by Mr. A. Afros Ahamed, Assistant Director of the DMRCA, followed by an introduction to the Ahadhiyya Move; Phone: 0.800000000 (9 phone numbers found); Email: Published email:; Published named responsibility: officer in charge
+Published postal address: those needs. Dr. Ash-Sheikh Rizwi Majidi, Senior Lecturer in the Department of Islamic Studies at Eastern University, Sr; Phone: 0.800000000 (9 phone numbers found); Email: Published email:; Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: was delivered by Mr. A. Afros Ahamed, Assistant Director of the DMRCA, followed by an introduction to the Ahadhiyya Move |
+| postal_address | ✅ | Published postal address: those needs. Dr. Ash-Sheikh Rizwi Majidi, Senior Lecturer in the Department of Islamic Studies at Eastern University, Sr |
 | reachable_contacts | ✅ | Phone: 0.800000000 (9 phone numbers found); Email: Published email: |
-| named_responsibility | ✅ | Published named responsibility: officer in charge |
+| named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing fees and payment evidence found; No passing processing time evidence found; No passing downloadable form evidence found; No passing published update date evidence found
+No passing fees and payment evidence found; No passing processing time evidence found; No passing downloadable form evidence found; No passing published update date evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
-| eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
+| eligibility_criteria | ✅ | Published eligibility criteria: eligibility |
 | required_documents | ✅ | Published required documents: required documents |
 | fees_and_payment | ❓ | No passing fees and payment evidence found |
 | legal_basis | ✅ | Published legal basis: circular |

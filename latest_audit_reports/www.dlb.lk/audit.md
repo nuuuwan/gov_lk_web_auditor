@@ -1,8 +1,8 @@
 # Website Audit: https://www.dlb.lk/
 
-- Completed: 2026-12-01 06:26
+- Completed: 2026-12-02 06:21
 - Overall result: 🟠 Level 2
-- Vantage: 4.150.81.248 (US, github-actions)
+- Vantage: 52.165.102.167 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: No 356, Dr Colvin R de Silva Mawatha, Colombo 02, Sri Lanka; Phone: 01 06 54 58 12 (12 phone numbers found); Email: info@dlb.lk (85 email addresses found); Published named responsibility: director
+Published postal address: No 356, Dr Colvin R de Silva Mawatha, Colombo 02, Sri Lanka; Phone: 04 61 74 75 13 (12 phone numbers found); Email: info@dlb.lk (85 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: No 356, Dr Colvin R de Silva Mawatha, Colombo 02, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 01 06 54 58 12 (12 phone numbers found); Email: info@dlb.lk (85 email addresses found) |
+| reachable_contacts | ✅ | Phone: 04 61 74 75 13 (12 phone numbers found); Email: info@dlb.lk (85 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

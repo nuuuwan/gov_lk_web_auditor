@@ -1,8 +1,8 @@
 # Website Audit: https://hc-islamabad.gov.lk/
 
-- Completed: 2026-12-01 06:30
+- Completed: 2026-12-02 06:25
 - Overall result: 🟠 Level 2
-- Vantage: 4.150.81.248 (US, github-actions)
+- Vantage: 52.165.102.167 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,25 +33,25 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: House No.24, Street No.89, Sector G-6/3, Islamabad Telephone: +92 512828723 Fax Number : +92 51 2828751 Email: Slhc.isla; Phone: 0887277863 (19 phone numbers found); Email: slamabad@mfa.gov.lk (10 email addresses found); Published named responsibility: director
+Published postal address: House No.24, Street No.89, Sector G-6/3, Islamabad Telephone: +92 512828723 Fax Number : +92 51 2828751 Email: Slhc.isla; Phone: 0887277863 (18 phone numbers found); Email: Slhc.islamabad@mfa.gov.lk (10 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: House No.24, Street No.89, Sector G-6/3, Islamabad Telephone: +92 512828723 Fax Number : +92 51 2828751 Email: Slhc.isla |
-| reachable_contacts | ✅ | Phone: 0887277863 (19 phone numbers found); Email: slamabad@mfa.gov.lk (10 email addresses found) |
-| named_responsibility | ✅ | Published named responsibility: director |
+| reachable_contacts | ✅ | Phone: 0887277863 (18 phone numbers found); Email: Slhc.islamabad@mfa.gov.lk (10 email addresses found) |
+| named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing legal basis evidence found; No passing processing time evidence found; No passing downloadable form evidence found
+No passing eligibility criteria evidence found; No passing fees and payment evidence found; No passing legal basis evidence found; No passing processing time evidence found; No passing downloadable form evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
 | eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
 | required_documents | ✅ | Published required documents: documents required |
-| fees_and_payment | ✅ | Published fees and payment: rs, |
+| fees_and_payment | ❓ | No passing fees and payment evidence found |
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ❓ | No passing processing time evidence found |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
