@@ -1,8 +1,8 @@
 # Website Audit: https://emb-muscat.gov.lk/
 
-- Completed: 2026-12-02 06:29
+- Completed: 2026-12-03 06:35
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.102.167 (US, github-actions)
+- Vantage: 52.224.244.99 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Embassy of Sri Lanka, Al Bashair Street, Villa No. 701, Way No. 2114, Madinat Sultan Qaboos, Sultanate of Oman Email : s; Phone: +96824697842 (29 phone numbers found); Email: john@example.com (6 email addresses found); Published named responsibility: director
+Published postal address: Embassy of Sri Lanka, Al Bashair Street, Villa No. 701, Way No. 2114, Madinat Sultan Qaboos, Sultanate of Oman Email : s; Phone: 0887277863 (29 phone numbers found); Email: john@example.com (6 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Embassy of Sri Lanka, Al Bashair Street, Villa No. 701, Way No. 2114, Madinat Sultan Qaboos, Sultanate of Oman Email : s |
-| reachable_contacts | ✅ | Phone: +96824697842 (29 phone numbers found); Email: john@example.com (6 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0887277863 (29 phone numbers found); Email: john@example.com (6 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

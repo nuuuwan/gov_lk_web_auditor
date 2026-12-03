@@ -1,8 +1,8 @@
 # Website Audit: https://emb-bangkok.gov.lk/
 
-- Completed: 2026-12-02 06:26
+- Completed: 2026-12-03 06:32
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.102.167 (US, github-actions)
+- Vantage: 52.224.244.99 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

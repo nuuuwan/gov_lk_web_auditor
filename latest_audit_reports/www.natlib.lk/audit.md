@@ -1,8 +1,8 @@
 # Website Audit: https://www.natlib.lk/
 
-- Completed: 2026-12-02 06:04
+- Completed: 2026-12-03 06:07
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.102.167 (US, github-actions)
+- Vantage: 52.224.244.99 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

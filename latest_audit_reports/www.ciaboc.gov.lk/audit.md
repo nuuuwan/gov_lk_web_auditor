@@ -1,8 +1,8 @@
 # Website Audit: https://www.ciaboc.gov.lk/
 
-- Completed: 2026-12-02 07:01
+- Completed: 2026-12-03 07:04
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.102.167 (US, github-actions)
+- Vantage: 52.224.244.99 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 2.2 Postal Address 2.3 District 2.4 Province 3.0 3.1 Gender 3.2 National Identity Card Number 4.0 4.1 Mobile Telephone N; Phone: 0112-502581 (269 phone numbers found); Email: da@ciaboc.gov.lk; Published named responsibility: director
+Published postal address: 2.2 Postal Address 2.3 District 2.4 Province 3.0 3.1 Gender 3.2 National Identity Card Number 4.0 4.1 Mobile Telephone N; Phone: 0112-596365 (269 phone numbers found); Email: da@ciaboc.gov.lk; Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 2.2 Postal Address 2.3 District 2.4 Province 3.0 3.1 Gender 3.2 National Identity Card Number 4.0 4.1 Mobile Telephone N |
-| reachable_contacts | ✅ | Phone: 0112-502581 (269 phone numbers found); Email: da@ciaboc.gov.lk |
+| reachable_contacts | ✅ | Phone: 0112-596365 (269 phone numbers found); Email: da@ciaboc.gov.lk |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

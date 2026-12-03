@@ -1,8 +1,8 @@
 # Website Audit: https://npd.treasury.gov.lk/
 
-- Completed: 2026-12-02 06:21
+- Completed: 2026-12-03 06:26
 - Overall result: ⚫ Level 0
-- Vantage: 52.165.102.167 (US, github-actions)
+- Vantage: 52.224.244.99 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

@@ -1,8 +1,8 @@
 # Website Audit: https://www.gov.lk/
 
-- Completed: 2026-12-02 06:11
+- Completed: 2026-12-03 06:17
 - Overall result: 🔴 Level 1
-- Vantage: 52.165.102.167 (US, github-actions)
+- Vantage: 52.224.244.99 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 11 218 7050 (188 phone numbers found); Email: admin1@industry.gov.lk (73 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 112 334576 (168 phone numbers found); Email: info@mode.gov.lk (76 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

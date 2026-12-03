@@ -1,8 +1,8 @@
 # Website Audit: https://www.defence.lk/
 
-- Completed: 2026-12-02 06:53
+- Completed: 2026-12-03 06:58
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.102.167 (US, github-actions)
+- Vantage: 52.224.244.99 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,13 +33,13 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Monitor and Combat Human Trafficking 2026 - 2030 Colombo, Sri Lanka; Phone: +94 11 2340340 (2 phone numbers found); Email: kgdharmathilakage@gmail.com (18 email addresses found); Published named responsibility: division
+Published postal address: Monitor and Combat Human Trafficking 2026 - 2030 Colombo, Sri Lanka; Phone: +94 11 2340340 (2 phone numbers found); Email: cfo1@defence.lk (18 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Monitor and Combat Human Trafficking 2026 - 2030 Colombo, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 11 2340340 (2 phone numbers found); Email: kgdharmathilakage@gmail.com (18 email addresses found) |
-| named_responsibility | ✅ | Published named responsibility: division |
+| reachable_contacts | ✅ | Phone: +94 11 2340340 (2 phone numbers found); Email: cfo1@defence.lk (18 email addresses found) |
+| named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 
