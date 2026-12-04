@@ -1,8 +1,8 @@
 # Website Audit: https://ircsl.gov.lk/
 
-- Completed: 2026-12-03 06:27
+- Completed: 2026-12-04 06:29
 - Overall result: 🔴 Level 1
-- Vantage: 52.224.244.99 (US, github-actions)
+- Vantage: 20.161.70.68 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: 01-.91 7-4.49 7-8. (28 phone numbers found); Email: adikw@ircsl.gov.lk (24 email addresses found) |
+| reachable_contacts | ✅ | Phone: 011 2396184 - (28 phone numbers found); Email: adas@ircsl.gov.lk (24 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

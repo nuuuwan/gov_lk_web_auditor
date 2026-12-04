@@ -1,8 +1,8 @@
 # Website Audit: https://www.env.gov.lk/
 
-- Completed: 2026-12-03 07:03
+- Completed: 2026-12-04 07:08
 - Overall result: 🔴 Level 1
-- Vantage: 52.224.244.99 (US, github-actions)
+- Vantage: 20.161.70.68 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

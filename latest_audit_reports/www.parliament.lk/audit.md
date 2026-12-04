@@ -1,8 +1,8 @@
 # Website Audit: https://www.parliament.lk/
 
-- Completed: 2026-12-03 07:05
+- Completed: 2026-12-04 07:11
 - Overall result: 🟠 Level 2
-- Vantage: 52.224.244.99 (US, github-actions)
+- Vantage: 20.161.70.68 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -55,4 +55,4 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ❓ | No passing processing time evidence found |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ✅ | Published published update date: 2026-12-02 |
+| published_update_date | ✅ | Published published update date: 2026-12-03 |

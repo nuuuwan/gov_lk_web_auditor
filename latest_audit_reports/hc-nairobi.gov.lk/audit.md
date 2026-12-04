@@ -1,8 +1,8 @@
 # Website Audit: https://hc-nairobi.gov.lk/
 
-- Completed: 2026-12-03 06:35
+- Completed: 2026-12-04 06:38
 - Overall result: 🟠 Level 2
-- Vantage: 52.224.244.99 (US, github-actions)
+- Vantage: 20.161.70.68 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Line 2\",\"validation_surname_required\":\"Surname is required\",\"subject_placeholder\":\"Enter subject\",\"choose_serv; Phone: +254734387267 (8 phone numbers found); Email: slhc.nairobi@mfa.gov.lk (3 email addresses found); Published named responsibility: department
+Published postal address: environmental challenges.\"},\"tunes\":{\"alignment\":{\"alignment\":\"left\"}}},{\"id\":\"dcLJu6JcmD\",\"type\":\"parag; Phone: 01213-2695-4 (9 phone numbers found); Email: john@example.com (3 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: Line 2\",\"validation_surname_required\":\"Surname is required\",\"subject_placeholder\":\"Enter subject\",\"choose_serv |
-| reachable_contacts | ✅ | Phone: +254734387267 (8 phone numbers found); Email: slhc.nairobi@mfa.gov.lk (3 email addresses found) |
+| postal_address | ✅ | Published postal address: environmental challenges.\"},\"tunes\":{\"alignment\":{\"alignment\":\"left\"}}},{\"id\":\"dcLJu6JcmD\",\"type\":\"parag |
+| reachable_contacts | ✅ | Phone: 01213-2695-4 (9 phone numbers found); Email: john@example.com (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

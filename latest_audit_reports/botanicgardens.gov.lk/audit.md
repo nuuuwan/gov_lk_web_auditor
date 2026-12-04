@@ -1,8 +1,8 @@
 # Website Audit: https://botanicgardens.gov.lk/
 
-- Completed: 2026-12-03 06:21
+- Completed: 2026-12-04 06:23
 - Overall result: 🔴 Level 1
-- Vantage: 52.224.244.99 (US, github-actions)
+- Vantage: 20.161.70.68 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

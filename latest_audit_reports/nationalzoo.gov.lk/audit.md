@@ -1,8 +1,8 @@
 # Website Audit: https://nationalzoo.gov.lk/
 
-- Completed: 2026-12-03 06:21
+- Completed: 2026-12-04 06:24
 - Overall result: 🟠 Level 2
-- Vantage: 52.224.244.99 (US, github-actions)
+- Vantage: 20.161.70.68 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: .text_link a:hover, .ova-contact-info.type2 .icon svg, .ova-contact-info.type2 .icon i, .sidebar .widget.recent-posts-wi; Phone: 0112 712 752 (20 phone numbers found); Email: zoosl@slt.lk (9 email addresses found); Published named responsibility: department
+Published postal address: .text_link a:hover, .ova-contact-info.type2 .icon svg, .ova-contact-info.type2 .icon i, .sidebar .widget.recent-posts-wi; Phone: 0112 712 752 (22 phone numbers found); Email: zoosl@slt.lk (9 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: .text_link a:hover, .ova-contact-info.type2 .icon svg, .ova-contact-info.type2 .icon i, .sidebar .widget.recent-posts-wi |
-| reachable_contacts | ✅ | Phone: 0112 712 752 (20 phone numbers found); Email: zoosl@slt.lk (9 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0112 712 752 (22 phone numbers found); Email: zoosl@slt.lk (9 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
