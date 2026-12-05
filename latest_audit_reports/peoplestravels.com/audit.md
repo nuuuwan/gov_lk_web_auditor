@@ -1,8 +1,8 @@
 # Website Audit: https://peoplestravels.com/
 
-- Completed: 2026-12-04 06:26
+- Completed: 2026-12-05 07:01
 - Overall result: 🔴 Level 1
-- Vantage: 20.161.70.68 (US, github-actions)
+- Vantage: 172.190.119.98 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing named responsibility evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: and choose a password to book an appointment.","i18n_appt_required_fields_guest":"Please fill in all \"Information\" fie |
-| reachable_contacts | ✅ | Phone: +94 112 434 530 (22 phone numbers found); Email: info@peoplestravels.com (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0000000000 (22 phone numbers found); Email: info@peoplestravels.com (2 email addresses found) |
 | named_responsibility | ❓ | No passing named responsibility evidence found |
 
 ## 🟢 Level 3: ❓

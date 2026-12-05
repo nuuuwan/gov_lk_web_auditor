@@ -1,8 +1,8 @@
 # Website Audit: https://www.police.lk/
 
-- Completed: 2026-12-04 06:51
+- Completed: 2026-12-05 07:26
 - Overall result: 🔴 Level 1
-- Vantage: 20.161.70.68 (US, github-actions)
+- Vantage: 172.190.119.98 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

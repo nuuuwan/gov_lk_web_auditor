@@ -1,16 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "d9e74c98-f351-4fb3-8b37-0df0dd4ee7f4",
+  "audit_id": "d84baa77-b286-463c-9726-349d828ea66a",
   "url": "https://cec.gov.lk/",
   "normalized_url": "https://cec.gov.lk/",
-  "started_at": "2026-12-04T06:54:38.536699+05:30",
-  "completed_at": "2026-12-04T06:56:45.726312+05:30",
+  "started_at": "2026-12-05T07:30:00.555963+05:30",
+  "completed_at": "2026-12-05T07:30:18.715638+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "tls_not_expired: timed out",
-      "tls_hostname_matches: timed out"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -18,134 +26,125 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-04T06:54:38.905103+05:30"
+      "observed_at": "2026-12-05T07:30:00.904100+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-04T06:54:38.905123+05:30"
+      "observed_at": "2026-12-05T07:30:00.904119+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "timed out",
-      "observed_at": "2026-12-04T06:54:49.170849+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-05T07:30:01.164139+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: timed out",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://cec.gov.lk/",
       "source": "https://cec.gov.lk/",
-      "observed_at": "2026-12-04T06:56:45.619987+05:30"
+      "observed_at": "2026-12-05T07:30:18.613385+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 2: timed out",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at http://cec.gov.lk/",
       "source": "http://cec.gov.lk/",
-      "observed_at": "2026-12-04T06:56:45.620008+05:30"
+      "observed_at": "2026-12-05T07:30:18.613404+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 3: _ssl.c:994: The handshake operation timed out",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://cec.gov.lk/",
       "source": "https://cec.gov.lk/",
-      "observed_at": "2026-12-04T06:56:45.620012+05:30"
+      "observed_at": "2026-12-05T07:30:18.613408+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 4: HTTP 200 at http://cec.gov.lk/",
       "source": "http://cec.gov.lk/",
-      "observed_at": "2026-12-04T06:56:45.620015+05:30"
+      "observed_at": "2026-12-05T07:30:18.613410+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 5: HTTP 200 at https://cec.gov.lk/web/index.php?lang=si",
-      "source": "http://cec.gov.lk/web/index.php?lang=si",
-      "observed_at": "2026-12-04T06:56:45.620017+05:30"
+      "source": "https://cec.gov.lk/web/index.php?lang=si",
+      "observed_at": "2026-12-05T07:30:18.613413+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 6: HTTP 200 at https://cec.gov.lk/web/index.php?lang=ta",
-      "source": "http://cec.gov.lk/web/index.php?lang=ta",
-      "observed_at": "2026-12-04T06:56:45.620019+05:30"
+      "source": "https://cec.gov.lk/web/index.php?lang=ta",
+      "observed_at": "2026-12-05T07:30:18.613415+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 7: HTTP 200 at https://cec.gov.lk/web/index.php?lang=en",
+      "source": "https://cec.gov.lk/web/index.php?lang=en",
+      "observed_at": "2026-12-05T07:30:18.613417+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://cec.gov.lk/web/index.php?lang=si",
+      "source": "http://cec.gov.lk/web/index.php?lang=si",
+      "observed_at": "2026-12-05T07:30:18.613420+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://cec.gov.lk/web/index.php?lang=ta",
+      "source": "http://cec.gov.lk/web/index.php?lang=ta",
+      "observed_at": "2026-12-05T07:30:18.613422+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://cec.gov.lk/web/index.php?lang=en",
       "source": "http://cec.gov.lk/web/index.php?lang=en",
-      "observed_at": "2026-12-04T06:56:45.620021+05:30"
+      "observed_at": "2026-12-05T07:30:18.613425+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 8: HTTP 200 at https://cec.gov.lk/web/index.php?lang=en",
+      "detail": "Probe 11: HTTP 200 at https://cec.gov.lk/web/index.php?lang=en",
       "source": "https://cec.gov.lk/web/index.php",
-      "observed_at": "2026-12-04T06:56:45.620023+05:30"
+      "observed_at": "2026-12-05T07:30:18.613427+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 9: HTTP 200 at https://cec.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "detail": "Probe 12: HTTP 200 at https://cec.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
       "source": "https://cec.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "observed_at": "2026-12-04T06:56:45.620025+05:30"
+      "observed_at": "2026-12-05T07:30:18.613429+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 10: HTTP 200 at https://cec.gov.lk/web/index.php?option=com_content&view=article&id=56&Itemid=219&lang=si",
+      "detail": "Probe 13: HTTP 200 at https://cec.gov.lk/web/index.php?option=com_content&view=article&id=56&Itemid=219&lang=si",
       "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=56&Itemid=219&lang=si",
-      "observed_at": "2026-12-04T06:56:45.620028+05:30"
+      "observed_at": "2026-12-05T07:30:18.613431+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 11: HTTP 200 at https://cec.gov.lk/web/index.php?option=com_content&view=article&id=57&Itemid=220&lang=si",
+      "detail": "Probe 14: HTTP 200 at https://cec.gov.lk/web/index.php?option=com_content&view=article&id=57&Itemid=220&lang=si",
       "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=57&Itemid=220&lang=si",
-      "observed_at": "2026-12-04T06:56:45.620030+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 12: HTTP 200 at https://cec.gov.lk/web/index.php?option=com_content&view=article&id=58&Itemid=221&lang=si",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=58&Itemid=221&lang=si",
-      "observed_at": "2026-12-04T06:56:45.620032+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 13: HTTP 200 at https://cec.gov.lk/web/index.php?option=com_content&view=article&id=59&Itemid=223&lang=si",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=59&Itemid=223&lang=si",
-      "observed_at": "2026-12-04T06:56:45.620035+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 14: HTTP 200 at https://cec.gov.lk/web/index.php?option=com_content&view=article&id=60&Itemid=224&lang=si",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=60&Itemid=224&lang=si",
-      "observed_at": "2026-12-04T06:56:45.620037+05:30"
+      "observed_at": "2026-12-05T07:30:18.613433+05:30"
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0 1978 18028",
+      "detail": "Published phone: +94 11 2396208 ",
       "source": "https://cec.gov.lk/web/index.php?lang=si",
       "data": {
-        "value": "0 1978 18028"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0223 185147 ",
-      "source": "https://cec.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "0223 185147 "
+        "value": "+94 11 2396208 "
       }
     },
     {
@@ -160,19 +159,28 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0.161.70.68 20",
+      "detail": "Published phone: 0.119.98 2026-",
       "source": "https://cec.gov.lk/web/index.php?lang=si",
       "data": {
-        "value": "0.161.70.68 20"
+        "value": "0.119.98 2026-"
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 2396208 ",
+      "detail": "Published phone: 0285 1879 10",
       "source": "https://cec.gov.lk/web/index.php?lang=si",
       "data": {
-        "value": "+94 11 2396208 "
+        "value": "0285 1879 10"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 514 2473 18",
+      "source": "https://cec.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0 514 2473 18"
       }
     },
     {
@@ -187,10 +195,10 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0285 1385 10",
+      "detail": "Published phone: +94 11 2396208 ",
       "source": "https://cec.gov.lk/web/index.php?lang=ta",
       "data": {
-        "value": "0285 1385 10"
+        "value": "+94 11 2396208 "
       }
     },
     {
@@ -205,28 +213,19 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0 570 1979 18",
+      "detail": "Published phone: 0.119.98 2026-",
       "source": "https://cec.gov.lk/web/index.php?lang=ta",
       "data": {
-        "value": "0 570 1979 18"
+        "value": "0.119.98 2026-"
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0.161.70.68 20",
+      "detail": "Published phone: 0285 1880 10",
       "source": "https://cec.gov.lk/web/index.php?lang=ta",
       "data": {
-        "value": "0.161.70.68 20"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2396208 ",
-      "source": "https://cec.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 11 2396208 "
+        "value": "0285 1880 10"
       }
     },
     {
@@ -241,10 +240,19 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0 1980 18028",
+      "detail": "Published phone: +94 11 2396208 ",
       "source": "https://cec.gov.lk/web/index.php?lang=en",
       "data": {
-        "value": "0 1980 18028"
+        "value": "+94 11 2396208 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.119.98 2026-",
+      "source": "https://cec.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0.119.98 2026-"
       }
     },
     {
@@ -259,28 +267,10 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0.161.70.68 20",
+      "detail": "Published phone: 0285 1881 10",
       "source": "https://cec.gov.lk/web/index.php?lang=en",
       "data": {
-        "value": "0.161.70.68 20"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0223 185149 ",
-      "source": "https://cec.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "0223 185149 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2396208 ",
-      "source": "https://cec.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 11 2396208 "
+        "value": "0285 1881 10"
       }
     },
     {
@@ -313,17 +303,17 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0 1981 18028",
-      "source": "https://cec.gov.lk/web/index.php?lang=en",
+      "detail": "Published phone: +94 11 2396208 ",
+      "source": "https://cec.gov.lk/web/index.php?lang=si",
       "data": {
-        "value": "0 1981 18028"
+        "value": "+94 11 2396208 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
       "detail": "Published phone: +94 11 2396206 ",
-      "source": "https://cec.gov.lk/web/index.php?lang=en",
+      "source": "https://cec.gov.lk/web/index.php?lang=si",
       "data": {
         "value": "+94 11 2396206 "
       }
@@ -331,10 +321,73 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0.161.70.68 20",
-      "source": "https://cec.gov.lk/web/index.php?lang=en",
+      "detail": "Published phone: 0.119.98 2026-",
+      "source": "https://cec.gov.lk/web/index.php?lang=si",
       "data": {
-        "value": "0.161.70.68 20"
+        "value": "0.119.98 2026-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0285 1882 10",
+      "source": "https://cec.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0285 1882 10"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cec.gov1@gmail.com",
+      "source": "https://cec.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "cec.gov1@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2396208 ",
+      "source": "https://cec.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "+94 11 2396208 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2396206 ",
+      "source": "https://cec.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "+94 11 2396206 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.119.98 2026-",
+      "source": "https://cec.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0.119.98 2026-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0285 1883 10",
+      "source": "https://cec.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0285 1883 10"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cec.gov1@gmail.com",
+      "source": "https://cec.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "cec.gov1@gmail.com"
       }
     },
     {
@@ -349,10 +402,28 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0223 185150 ",
+      "detail": "Published phone: +94 11 2396206 ",
       "source": "https://cec.gov.lk/web/index.php?lang=en",
       "data": {
-        "value": "0223 185150 "
+        "value": "+94 11 2396206 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.119.98 2026-",
+      "source": "https://cec.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0.119.98 2026-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0285 1884 10",
+      "source": "https://cec.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0285 1884 10"
       }
     },
     {
@@ -385,17 +456,26 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0223 185151 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "detail": "Published phone: 0285 1885 10",
+      "source": "https://cec.gov.lk/web/index.php?lang=en",
       "data": {
-        "value": "0223 185151 "
+        "value": "0285 1885 10"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2396208 ",
+      "source": "https://cec.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "+94 11 2396208 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
       "detail": "Published phone: +94 11 2396206 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "source": "https://cec.gov.lk/web/index.php?lang=en",
       "data": {
         "value": "+94 11 2396206 "
       }
@@ -403,10 +483,37 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0.161.70.68 20",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "detail": "Published phone: 0.119.98 2026-",
+      "source": "https://cec.gov.lk/web/index.php?lang=en",
       "data": {
-        "value": "0.161.70.68 20"
+        "value": "0.119.98 2026-"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cec.gov1@gmail.com",
+      "source": "https://cec.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "cec.gov1@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://cec.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: circular",
+      "source": "https://cec.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "circular"
       }
     },
     {
@@ -421,10 +528,46 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0 1982 18028",
+      "detail": "Published phone: +94 11 2396206 ",
       "source": "https://cec.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
       "data": {
-        "value": "0 1982 18028"
+        "value": "+94 11 2396206 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.119.98 2026-",
+      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "data": {
+        "value": "0.119.98 2026-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0223 185649 ",
+      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "data": {
+        "value": "0223 185649 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0916424698",
+      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "data": {
+        "value": "0916424698"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 180285 188",
+      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "data": {
+        "value": "0 180285 188"
       }
     },
     {
@@ -439,10 +582,19 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0 1983 18028",
+      "detail": "Published phone: +94 11 2396208 ",
       "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=56&Itemid=219&lang=si",
       "data": {
-        "value": "0 1983 18028"
+        "value": "+94 11 2396208 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0285 1887 10",
+      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=56&Itemid=219&lang=si",
+      "data": {
+        "value": "0285 1887 10"
       }
     },
     {
@@ -457,28 +609,10 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0.161.70.68 20",
+      "detail": "Published phone: 0.119.98 2026-",
       "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=56&Itemid=219&lang=si",
       "data": {
-        "value": "0.161.70.68 20"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0223 185152 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=56&Itemid=219&lang=si",
-      "data": {
-        "value": "0223 185152 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2396208 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=56&Itemid=219&lang=si",
-      "data": {
-        "value": "+94 11 2396208 "
+        "value": "0.119.98 2026-"
       }
     },
     {
@@ -493,10 +627,10 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0 1984 18028",
+      "detail": "Published phone: +94 11 2396208 ",
       "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=57&Itemid=220&lang=si",
       "data": {
-        "value": "0 1984 18028"
+        "value": "+94 11 2396208 "
       }
     },
     {
@@ -511,28 +645,19 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0 10223 1851",
+      "detail": "Published phone: 0.119.98 2026-",
       "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=57&Itemid=220&lang=si",
       "data": {
-        "value": "0 10223 1851"
+        "value": "0.119.98 2026-"
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0.161.70.68 20",
+      "detail": "Published phone: 0285 1888 10",
       "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=57&Itemid=220&lang=si",
       "data": {
-        "value": "0.161.70.68 20"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2396208 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=57&Itemid=220&lang=si",
-      "data": {
-        "value": "+94 11 2396208 "
+        "value": "0285 1888 10"
       }
     },
     {
@@ -540,168 +665,6 @@
       "status": "pass",
       "detail": "Published email: cec.gov1@gmail.com",
       "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=57&Itemid=220&lang=si",
-      "data": {
-        "value": "cec.gov1@gmail.com"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2396206 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=58&Itemid=221&lang=si",
-      "data": {
-        "value": "+94 11 2396206 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.161.70.68 20",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=58&Itemid=221&lang=si",
-      "data": {
-        "value": "0.161.70.68 20"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0 1985 18028",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=58&Itemid=221&lang=si",
-      "data": {
-        "value": "0 1985 18028"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2396208 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=58&Itemid=221&lang=si",
-      "data": {
-        "value": "+94 11 2396208 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0223 185154 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=58&Itemid=221&lang=si",
-      "data": {
-        "value": "0223 185154 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: cec.gov1@gmail.com",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=58&Itemid=221&lang=si",
-      "data": {
-        "value": "cec.gov1@gmail.com"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0 1986 18028",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=59&Itemid=223&lang=si",
-      "data": {
-        "value": "0 1986 18028"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0223 185155 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=59&Itemid=223&lang=si",
-      "data": {
-        "value": "0223 185155 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2396206 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=59&Itemid=223&lang=si",
-      "data": {
-        "value": "+94 11 2396206 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.161.70.68 20",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=59&Itemid=223&lang=si",
-      "data": {
-        "value": "0.161.70.68 20"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2396208 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=59&Itemid=223&lang=si",
-      "data": {
-        "value": "+94 11 2396208 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: cec.gov1@gmail.com",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=59&Itemid=223&lang=si",
-      "data": {
-        "value": "cec.gov1@gmail.com"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0223 185156 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=60&Itemid=224&lang=si",
-      "data": {
-        "value": "0223 185156 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0 1987 18028",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=60&Itemid=224&lang=si",
-      "data": {
-        "value": "0 1987 18028"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2396206 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=60&Itemid=224&lang=si",
-      "data": {
-        "value": "+94 11 2396206 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.161.70.68 20",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=60&Itemid=224&lang=si",
-      "data": {
-        "value": "0.161.70.68 20"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2396208 ",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=60&Itemid=224&lang=si",
-      "data": {
-        "value": "+94 11 2396208 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: cec.gov1@gmail.com",
-      "source": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=60&Itemid=224&lang=si",
       "data": {
         "value": "cec.gov1@gmail.com"
       }
@@ -709,7 +672,7 @@
     {
       "check": "page_text",
       "status": "pass",
-      "detail": "Substantive page content: 3161 visible characters across 11 pages",
+      "detail": "Substantive page content: 3163 visible characters across 14 pages",
       "source": "https://cec.gov.lk/"
     }
   ],
@@ -730,45 +693,72 @@
     },
     {
       "host": "cec.gov.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "timed out"
+      "status": "valid",
+      "expires_at": "2027-02-22T05:09:28+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://cec.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://cec.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
-    },
-    {
-      "url": "http://cec.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
-    },
-    {
-      "url": "https://cec.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "_ssl.c:994: The handshake operation timed out"
+      "elapsed_ms": 261,
+      "content_type": "text/html",
+      "error": null
     },
     {
       "url": "http://cec.gov.lk/",
       "status_code": 200,
       "final_url": "http://cec.gov.lk/",
       "redirects": [],
-      "elapsed_ms": 278,
+      "elapsed_ms": 16,
       "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://cec.gov.lk/",
+      "status_code": 200,
+      "final_url": "https://cec.gov.lk/",
+      "redirects": [],
+      "elapsed_ms": 252,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "http://cec.gov.lk/",
+      "status_code": 200,
+      "final_url": "http://cec.gov.lk/",
+      "redirects": [],
+      "elapsed_ms": 558,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://cec.gov.lk/web/index.php?lang=si",
+      "status_code": 200,
+      "final_url": "https://cec.gov.lk/web/index.php?lang=si",
+      "redirects": [],
+      "elapsed_ms": 1084,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://cec.gov.lk/web/index.php?lang=ta",
+      "status_code": 200,
+      "final_url": "https://cec.gov.lk/web/index.php?lang=ta",
+      "redirects": [],
+      "elapsed_ms": 341,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://cec.gov.lk/web/index.php?lang=en",
+      "status_code": 200,
+      "final_url": "https://cec.gov.lk/web/index.php?lang=en",
+      "redirects": [],
+      "elapsed_ms": 342,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
@@ -778,7 +768,7 @@
       "redirects": [
         "https://cec.gov.lk/web/index.php?lang=si"
       ],
-      "elapsed_ms": 452,
+      "elapsed_ms": 445,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -789,7 +779,7 @@
       "redirects": [
         "https://cec.gov.lk/web/index.php?lang=ta"
       ],
-      "elapsed_ms": 88,
+      "elapsed_ms": 331,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -800,7 +790,7 @@
       "redirects": [
         "https://cec.gov.lk/web/index.php?lang=en"
       ],
-      "elapsed_ms": 95,
+      "elapsed_ms": 107,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -811,7 +801,7 @@
       "redirects": [
         "https://cec.gov.lk/web/index.php?lang=en"
       ],
-      "elapsed_ms": 341,
+      "elapsed_ms": 88,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -820,7 +810,7 @@
       "status_code": 200,
       "final_url": "https://cec.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
       "redirects": [],
-      "elapsed_ms": 96,
+      "elapsed_ms": 103,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -829,7 +819,7 @@
       "status_code": 200,
       "final_url": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=56&Itemid=219&lang=si",
       "redirects": [],
-      "elapsed_ms": 411,
+      "elapsed_ms": 96,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -838,104 +828,95 @@
       "status_code": 200,
       "final_url": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=57&Itemid=220&lang=si",
       "redirects": [],
-      "elapsed_ms": 662,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=58&Itemid=221&lang=si",
-      "status_code": 200,
-      "final_url": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=58&Itemid=221&lang=si",
-      "redirects": [],
-      "elapsed_ms": 94,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=59&Itemid=223&lang=si",
-      "status_code": 200,
-      "final_url": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=59&Itemid=223&lang=si",
-      "redirects": [],
-      "elapsed_ms": 99,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=60&Itemid=224&lang=si",
-      "status_code": 200,
-      "final_url": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=60&Itemid=224&lang=si",
-      "redirects": [],
-      "elapsed_ms": 97,
+      "elapsed_ms": 86,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     }
   ],
   "snapshots": [
     {
+      "url": "https://cec.gov.lk/",
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-01-9538afb46879.html",
+      "sha256": "9538afb4687926828777e570d2ffae006b98972f5d3aab58d7880f02fe0a5cd6",
+      "bytes": 2548
+    },
+    {
       "url": "http://cec.gov.lk/",
-      "path": "audit.output/cec.gov.lk/20261204.0654/snapshots/page-01-9538afb46879.html",
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-02-9538afb46879.html",
+      "sha256": "9538afb4687926828777e570d2ffae006b98972f5d3aab58d7880f02fe0a5cd6",
+      "bytes": 2548
+    },
+    {
+      "url": "https://cec.gov.lk/",
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-03-9538afb46879.html",
+      "sha256": "9538afb4687926828777e570d2ffae006b98972f5d3aab58d7880f02fe0a5cd6",
+      "bytes": 2548
+    },
+    {
+      "url": "http://cec.gov.lk/",
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-04-9538afb46879.html",
       "sha256": "9538afb4687926828777e570d2ffae006b98972f5d3aab58d7880f02fe0a5cd6",
       "bytes": 2548
     },
     {
       "url": "https://cec.gov.lk/web/index.php?lang=si",
-      "path": "audit.output/cec.gov.lk/20261204.0654/snapshots/page-02-c1488a1cf6a1.html",
-      "sha256": "c1488a1cf6a1bb7575261f06cc53c3da3fc0cd3fc6f294a6bffa8e01ee5c311e",
-      "bytes": 41404
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-05-736f2bd7cc02.html",
+      "sha256": "736f2bd7cc02624e47aec40415ac45a7e7475b222fe490e4f9130a149ab2590a",
+      "bytes": 41406
     },
     {
       "url": "https://cec.gov.lk/web/index.php?lang=ta",
-      "path": "audit.output/cec.gov.lk/20261204.0654/snapshots/page-03-01c4ddaa1c74.html",
-      "sha256": "01c4ddaa1c74505e4ac3cfbdebac8b253e5c0676b9ffe83c5b29702c1b5028fd",
-      "bytes": 42448
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-06-f006d14e12ee.html",
+      "sha256": "f006d14e12ee7d3a9196b8851b6300c576759686845aa85ffa375a33fbd805be",
+      "bytes": 42450
     },
     {
       "url": "https://cec.gov.lk/web/index.php?lang=en",
-      "path": "audit.output/cec.gov.lk/20261204.0654/snapshots/page-04-506b22e8ff29.html",
-      "sha256": "506b22e8ff2974d240a80959dc85e67d90bd5d6b00d96338e2e51fc056bdc8c7",
-      "bytes": 38255
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-07-ea911fa94f69.html",
+      "sha256": "ea911fa94f69343c3895e29e74e830799bc34b3da22d326ceac1d7ff0439ef62",
+      "bytes": 38257
+    },
+    {
+      "url": "https://cec.gov.lk/web/index.php?lang=si",
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-08-8c657bdea027.html",
+      "sha256": "8c657bdea027ceb69565390a576d28a3adbfe85ddf6ffba8af64117eb84ad4dc",
+      "bytes": 41406
+    },
+    {
+      "url": "https://cec.gov.lk/web/index.php?lang=ta",
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-09-f4b9f4c108c9.html",
+      "sha256": "f4b9f4c108c95641a1f0d056041dd896f90183cdbfaca374eb172311ba8d4aec",
+      "bytes": 42450
     },
     {
       "url": "https://cec.gov.lk/web/index.php?lang=en",
-      "path": "audit.output/cec.gov.lk/20261204.0654/snapshots/page-05-a307bdacfe22.html",
-      "sha256": "a307bdacfe22aa2d506198ab79c9298f07ac8e8640521041165ab8919ffdc035",
-      "bytes": 38255
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-10-90d4236edc06.html",
+      "sha256": "90d4236edc063a6240f346a0145b102bb25c161b85f5e2eb4c7d69efad5d2f42",
+      "bytes": 38257
+    },
+    {
+      "url": "https://cec.gov.lk/web/index.php?lang=en",
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-11-68086d230715.html",
+      "sha256": "68086d2307159595f53e94195217a43b621065b7ada566d5a299e169e8429bb2",
+      "bytes": 38257
     },
     {
       "url": "https://cec.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "path": "audit.output/cec.gov.lk/20261204.0654/snapshots/page-06-bd9fe0a564f6.html",
-      "sha256": "bd9fe0a564f61008fefe9632e84ef947b21cb7e60a17607ba27606752d32808a",
-      "bytes": 41678
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-12-f02887436934.html",
+      "sha256": "f028874369349c9efbe02f1d4c6c00d60fb2a6dbed8c22b38a673db70ae4015e",
+      "bytes": 41680
     },
     {
       "url": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=56&Itemid=219&lang=si",
-      "path": "audit.output/cec.gov.lk/20261204.0654/snapshots/page-07-a27d78826397.html",
-      "sha256": "a27d7882639739313bc669ee888f4224820753508aa03e41b8b2e50c515aceca",
-      "bytes": 41121
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-13-d8a008d9a2b0.html",
+      "sha256": "d8a008d9a2b071ee38abd78396059d41ccfd12ce223d3e00f11b90af372db114",
+      "bytes": 41123
     },
     {
       "url": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=57&Itemid=220&lang=si",
-      "path": "audit.output/cec.gov.lk/20261204.0654/snapshots/page-08-9eb67324045d.html",
-      "sha256": "9eb67324045d0968340f05a53614ba8642db13ffd52bd312a2924a9d6f771f11",
-      "bytes": 36752
-    },
-    {
-      "url": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=58&Itemid=221&lang=si",
-      "path": "audit.output/cec.gov.lk/20261204.0654/snapshots/page-09-36dc83782cc6.html",
-      "sha256": "36dc83782cc660b4e8aa673f5c04bb1d688b88e829fd00ad3a870373d5c8e196",
-      "bytes": 42885
-    },
-    {
-      "url": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=59&Itemid=223&lang=si",
-      "path": "audit.output/cec.gov.lk/20261204.0654/snapshots/page-10-5208bcc28f67.html",
-      "sha256": "5208bcc28f67bbb6b459a68bef40a96588e40aafd31b06bdcddba0f4d6831ffd",
-      "bytes": 39969
-    },
-    {
-      "url": "https://cec.gov.lk/web/index.php?option=com_content&view=article&id=60&Itemid=224&lang=si",
-      "path": "audit.output/cec.gov.lk/20261204.0654/snapshots/page-11-a525aec06489.html",
-      "sha256": "a525aec064892e639c1be80f4ef6b484b26ccd3f5e3019f67ca3785acd93c2b5",
-      "bytes": 39544
+      "path": "audit.output/cec.gov.lk/20261205.0730/snapshots/page-14-9479cf738493.html",
+      "sha256": "9479cf73849372543c9e49065da27a268593d2fd0f2e90e995eb74ebdfad7636",
+      "bytes": 36754
     }
   ],
   "reviewer_decisions": [],
@@ -951,8 +932,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "timed out; timed out",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -989,7 +970,7 @@
           "name": "http_available",
           "level": 1,
           "status": "pass",
-          "reason": "HTTPS probes passed; failing variants: https://cec.gov.lk/: Probe 1: timed out; http://cec.gov.lk/: Probe 2: timed out; https://cec.gov.lk/: Probe 3: _ssl.c:994: The handshake operation timed out"
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
@@ -1006,14 +987,14 @@
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
@@ -1021,9 +1002,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing postal address evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No passing postal address evidence found"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: +94 11 2396208 (16 phone numbers found); Email: cec.gov1@gmail.com"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: department"
+        }
+      ]
     },
     {
       "level": 3,
@@ -1051,7 +1051,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "20.161.70.68",
+    "egress_ip": "172.190.119.98",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

@@ -1,8 +1,8 @@
 # Website Audit: https://emb-manama.gov.lk/
 
-- Completed: 2026-12-04 06:36
+- Completed: 2026-12-05 07:12
 - Overall result: 🟢 Level 3
-- Vantage: 20.161.70.68 (US, github-actions)
+- Vantage: 172.190.119.98 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: and Contact Information\",\"page\":\"/address-and-contact-information\",\"order\":3,\"hasSubItems\":false,\"subItems\":[; Phone: +97317008410 (3 phone numbers found); Email: slemb.bahrain@mfa.gov.lk (2 email addresses found); Published named responsibility: division
+Published postal address: and Contact Information\",\"page\":\"/address-and-contact-information\",\"order\":3,\"hasSubItems\":false,\"subItems\":[; Phone: 0887277863 (3 phone numbers found); Email: slemb.bahrain@mfa.gov.lk (2 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: and Contact Information\",\"page\":\"/address-and-contact-information\",\"order\":3,\"hasSubItems\":false,\"subItems\":[ |
-| reachable_contacts | ✅ | Phone: +97317008410 (3 phone numbers found); Email: slemb.bahrain@mfa.gov.lk (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0887277863 (3 phone numbers found); Email: slemb.bahrain@mfa.gov.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ✅

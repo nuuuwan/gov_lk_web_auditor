@@ -1,8 +1,8 @@
 # Website Audit: https://www.pulathisipurancoe.edu.lk/
 
-- Completed: 2026-12-04 06:21
+- Completed: 2026-12-05 06:56
 - Overall result: 🔴 Level 1
-- Vantage: 20.161.70.68 (US, github-actions)
+- Vantage: 172.190.119.98 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

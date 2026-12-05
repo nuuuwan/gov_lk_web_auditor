@@ -1,15 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "75e33f21-b167-422d-868a-dc139788e98a",
+  "audit_id": "7067e695-2b15-4dd9-8952-2fdd3474ffd0",
   "url": "https://www.army.lk/",
   "normalized_url": "https://www.army.lk/",
-  "started_at": "2026-12-04T06:12:33.670559+05:30",
-  "completed_at": "2026-12-04T06:12:41.033578+05:30",
+  "started_at": "2026-12-05T06:42:33.393223+05:30",
+  "completed_at": "2026-12-05T06:43:21.303766+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "http_available: Every repeated HTTP probe failed: [500, 500, 500, 500]"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -17,59 +26,1347 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-04T06:12:34.144427+05:30"
+      "observed_at": "2026-12-05T06:42:33.560132+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-04T06:12:34.144447+05:30"
+      "observed_at": "2026-12-05T06:42:33.560152+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-04T06:12:34.165449+05:30"
+      "observed_at": "2026-12-05T06:42:33.574074+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 1: HTTP 500 at https://www.army.lk/",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://www.army.lk/",
       "source": "https://www.army.lk/",
-      "observed_at": "2026-12-04T06:12:41.032580+05:30"
+      "observed_at": "2026-12-05T06:43:20.679176+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 2: HTTP 500 at https://www.army.lk/",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://www.army.lk/",
       "source": "http://www.army.lk/",
-      "observed_at": "2026-12-04T06:12:41.032600+05:30"
+      "observed_at": "2026-12-05T06:43:20.679194+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 3: HTTP 500 at https://www.army.lk/",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://www.army.lk/",
       "source": "https://www.army.lk/",
-      "observed_at": "2026-12-04T06:12:41.032603+05:30"
+      "observed_at": "2026-12-05T06:43:20.679197+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 4: HTTP 500 at https://www.army.lk/",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://www.army.lk/",
       "source": "http://www.army.lk/",
-      "observed_at": "2026-12-04T06:12:41.032605+05:30"
+      "observed_at": "2026-12-05T06:43:20.679217+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://www.army.lk/service",
+      "source": "https://www.army.lk/service",
+      "observed_at": "2026-12-05T06:43:20.679221+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://www.army.lk/officer",
+      "source": "https://www.army.lk/officer",
+      "observed_at": "2026-12-05T06:43:20.679223+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://www.army.lk/contact-us",
+      "source": "https://www.army.lk/contact-us",
+      "observed_at": "2026-12-05T06:43:20.679225+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-quartermaster-general",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-quartermaster-general",
+      "observed_at": "2026-12-05T06:43:20.679227+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-senior-officer-2",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-senior-officer-2",
+      "observed_at": "2026-12-05T06:43:20.679229+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://www.army.lk/si",
+      "source": "https://www.army.lk/si",
+      "observed_at": "2026-12-05T06:43:20.679231+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://www.army.lk/ta",
+      "source": "https://www.army.lk/ta",
+      "observed_at": "2026-12-05T06:43:20.679234+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://www.army.lk/commander",
+      "source": "https://www.army.lk/commander",
+      "observed_at": "2026-12-05T06:43:20.679236+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://www.army.lk/army_flag",
+      "source": "https://www.army.lk/army_flag",
+      "observed_at": "2026-12-05T06:43:20.679238+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://www.army.lk/army_song",
+      "source": "https://www.army.lk/army_song",
+      "observed_at": "2026-12-05T06:43:20.679240+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 9 DAYS",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "9 DAYS"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 9 DAYS",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "9 DAYS"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 9 DAYS",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "9 DAYS"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 9 DAYS",
+      "source": "https://www.army.lk/",
+      "data": {
+        "value": "9 DAYS"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/service",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/service",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/service",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/service",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/service",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/service",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/service",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.army.lk/service",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/officer",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/officer",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/officer",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/officer",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/officer",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/officer",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/officer",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.army.lk/officer",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://www.army.lk/sites/default/files/2026-11/degree_intake_97_applications.pdf",
+      "source": "https://www.army.lk/officer",
+      "data": {
+        "value": "https://www.army.lk/sites/default/files/2026-11/degree_intake_97_applications.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112086003 ",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "0112086003 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112086009 ",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "0112086009 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 57381 5738",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "0 57381 5738"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94766907749 ",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "+94766907749 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112086010 ",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "0112086010 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112086007 ",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "0112086007 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112432682-",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "+94112432682-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112086002 ",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "0112086002 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112076967 ",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "+94112076967 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112086008 ",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "0112086008 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112086006 ",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "0112086006 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112086001 ",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "0112086001 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112086005 ",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "0112086005 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112086004 ",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "0112086004 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slarmymedia@gmail.com",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "slarmymedia@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: psyops@army.lk",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "psyops@army.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.army.lk/contact-us",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-quartermaster-general",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-quartermaster-general",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-quartermaster-general",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-quartermaster-general",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-quartermaster-general",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-quartermaster-general",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-quartermaster-general",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-quartermaster-general",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-senior-officer-2",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-senior-officer-2",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-senior-officer-2",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-senior-officer-2",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-senior-officer-2",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-senior-officer-2",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-senior-officer-2",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-senior-officer-2",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 026-12-01 202",
+      "source": "https://www.army.lk/si",
+      "data": {
+        "value": "026-12-01 202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/si",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/si",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/si",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/si",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/si",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/si",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/si",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/ta",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/ta",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/ta",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/ta",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/ta",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/ta",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/ta",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/commander",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/commander",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/commander",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/commander",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/commander",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/commander",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/commander",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.army.lk/commander",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/army_flag",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/army_flag",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/army_flag",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/army_flag",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/army_flag",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/army_flag",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/army_flag",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.army.lk/army_flag",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 690 7749",
+      "source": "https://www.army.lk/army_song",
+      "data": {
+        "value": "+94 76 690 7749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 2682 - ",
+      "source": "https://www.army.lk/army_song",
+      "data": {
+        "value": "+94 11 243 2682 - "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967",
+      "source": "https://www.army.lk/army_song",
+      "data": {
+        "value": "+94 11 207 6967"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@army.lk",
+      "source": "https://www.army.lk/army_song",
+      "data": {
+        "value": "info@army.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.army.lk/army_song",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.army.lk/army_song",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.army.lk/army_song",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.army.lk/army_song",
+      "data": {
+        "value": "rs,"
+      }
     },
     {
       "check": "page_text",
-      "status": "fail",
-      "detail": "Only 61 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "detail": "Substantive page content: 11158 visible characters across 14 pages",
       "source": "https://www.army.lk/"
-    },
-    {
-      "check": "persistent_http_failure",
-      "status": "fail",
-      "detail": "Every repeated HTTP probe failed: [500, 500, 500, 500]",
-      "observed_at": "2026-12-04T06:12:41.033049+05:30"
     }
   ],
   "observations": [
@@ -99,41 +1396,131 @@
     },
     {
       "url": "https://www.army.lk/",
-      "status_code": 500,
+      "status_code": 200,
       "final_url": "https://www.army.lk/",
       "redirects": [],
-      "elapsed_ms": 1191,
+      "elapsed_ms": 1609,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://www.army.lk/",
-      "status_code": 500,
+      "status_code": 200,
       "final_url": "https://www.army.lk/",
       "redirects": [
         "https://www.army.lk/"
       ],
-      "elapsed_ms": 1226,
+      "elapsed_ms": 480,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "https://www.army.lk/",
-      "status_code": 500,
+      "status_code": 200,
       "final_url": "https://www.army.lk/",
       "redirects": [],
-      "elapsed_ms": 1223,
+      "elapsed_ms": 1584,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://www.army.lk/",
-      "status_code": 500,
+      "status_code": 200,
       "final_url": "https://www.army.lk/",
       "redirects": [
         "https://www.army.lk/"
       ],
-      "elapsed_ms": 1206,
+      "elapsed_ms": 8578,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.army.lk/service",
+      "status_code": 200,
+      "final_url": "https://www.army.lk/service",
+      "redirects": [],
+      "elapsed_ms": 1314,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.army.lk/officer",
+      "status_code": 200,
+      "final_url": "https://www.army.lk/officer",
+      "redirects": [],
+      "elapsed_ms": 3662,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.army.lk/contact-us",
+      "status_code": 200,
+      "final_url": "https://www.army.lk/contact-us",
+      "redirects": [],
+      "elapsed_ms": 438,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-quartermaster-general",
+      "status_code": 200,
+      "final_url": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-quartermaster-general",
+      "redirects": [],
+      "elapsed_ms": 2230,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-senior-officer-2",
+      "status_code": 200,
+      "final_url": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-senior-officer-2",
+      "redirects": [],
+      "elapsed_ms": 437,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.army.lk/si",
+      "status_code": 200,
+      "final_url": "https://www.army.lk/si",
+      "redirects": [],
+      "elapsed_ms": 4627,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.army.lk/ta",
+      "status_code": 200,
+      "final_url": "https://www.army.lk/ta",
+      "redirects": [],
+      "elapsed_ms": 4691,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.army.lk/commander",
+      "status_code": 200,
+      "final_url": "https://www.army.lk/commander",
+      "redirects": [],
+      "elapsed_ms": 6421,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.army.lk/army_flag",
+      "status_code": 200,
+      "final_url": "https://www.army.lk/army_flag",
+      "redirects": [],
+      "elapsed_ms": 5976,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.army.lk/army_song",
+      "status_code": 200,
+      "final_url": "https://www.army.lk/army_song",
+      "redirects": [],
+      "elapsed_ms": 1266,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     }
@@ -141,27 +1528,87 @@
   "snapshots": [
     {
       "url": "https://www.army.lk/",
-      "path": "audit.output/www.army.lk/20261204.0612/snapshots/page-01-36f72d74ee2b.html",
-      "sha256": "36f72d74ee2ba6c0d09e4893d4d7a4b8bdc310bd40ba2ae885c08faa7acc4dc2",
-      "bytes": 67
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-01-cc70dbd250ae.html",
+      "sha256": "cc70dbd250ae2cd323fed384efc62d6588ceadd8ebf2d2bea38623b8b140149c",
+      "bytes": 120664
     },
     {
       "url": "https://www.army.lk/",
-      "path": "audit.output/www.army.lk/20261204.0612/snapshots/page-02-36f72d74ee2b.html",
-      "sha256": "36f72d74ee2ba6c0d09e4893d4d7a4b8bdc310bd40ba2ae885c08faa7acc4dc2",
-      "bytes": 67
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-02-fb9c40e567e8.html",
+      "sha256": "fb9c40e567e84ac5f08183992a786d9643ee27b6c1d7fe169c51f5f696dad9be",
+      "bytes": 120664
     },
     {
       "url": "https://www.army.lk/",
-      "path": "audit.output/www.army.lk/20261204.0612/snapshots/page-03-36f72d74ee2b.html",
-      "sha256": "36f72d74ee2ba6c0d09e4893d4d7a4b8bdc310bd40ba2ae885c08faa7acc4dc2",
-      "bytes": 67
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-03-21052c75f4a2.html",
+      "sha256": "21052c75f4a2799005fa7c2d7ba2c47c93edf247563308ce004e430435f91a20",
+      "bytes": 120664
     },
     {
       "url": "https://www.army.lk/",
-      "path": "audit.output/www.army.lk/20261204.0612/snapshots/page-04-36f72d74ee2b.html",
-      "sha256": "36f72d74ee2ba6c0d09e4893d4d7a4b8bdc310bd40ba2ae885c08faa7acc4dc2",
-      "bytes": 67
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-04-9bd2edc92764.html",
+      "sha256": "9bd2edc92764795f6a045884faec0ed9c11a990540712a9f79f3be810aa73bf0",
+      "bytes": 120664
+    },
+    {
+      "url": "https://www.army.lk/service",
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-05-a1eaac2edba2.html",
+      "sha256": "a1eaac2edba21a5ae81e32ec793c29fe38722f8541635a7373ec07c8a21b1b1f",
+      "bytes": 70296
+    },
+    {
+      "url": "https://www.army.lk/officer",
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-06-7fd4311acfda.html",
+      "sha256": "7fd4311acfda49a462b1ae99b4ed7a5cd03df7e6de4e9059ec3bc78f03b8d0a5",
+      "bytes": 85103
+    },
+    {
+      "url": "https://www.army.lk/contact-us",
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-07-5d4c09907805.html",
+      "sha256": "5d4c0990780509359066c9c07d119812372d18e7cfb31d5a4e31b75bf9a3e177",
+      "bytes": 77937
+    },
+    {
+      "url": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-quartermaster-general",
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-08-2bec54f5f1c9.html",
+      "sha256": "2bec54f5f1c978c02e5cb0dd0edd53c98f9fbb1cd5a5a7fa4cc033a7fe214c15",
+      "bytes": 88049
+    },
+    {
+      "url": "https://www.army.lk/news/commander-army-commends-distinguished-service-retiring-senior-officer-2",
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-09-999006618d44.html",
+      "sha256": "999006618d444325f9ad9eead0d3cd7b2e4babf9330d4dc4d154dbdf6651fefa",
+      "bytes": 87332
+    },
+    {
+      "url": "https://www.army.lk/si",
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-10-873e467a5256.html",
+      "sha256": "873e467a5256fb4b347c310cbf0f920fc17b7308366965112838bf0e7c25942e",
+      "bytes": 146656
+    },
+    {
+      "url": "https://www.army.lk/ta",
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-11-bda5011d576f.html",
+      "sha256": "bda5011d576fe5d9eed97d7e7dcddf461b6238e950023e1aefcc46d6e7a2c669",
+      "bytes": 146790
+    },
+    {
+      "url": "https://www.army.lk/commander",
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-12-7163b334f1d8.html",
+      "sha256": "7163b334f1d8a6792ce89b2d855991676169f20a7dad453608dfe0836edd8f68",
+      "bytes": 74397
+    },
+    {
+      "url": "https://www.army.lk/army_flag",
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-13-ada2868bf753.html",
+      "sha256": "ada2868bf7538b78d611f62c56d8d35c2f6ffb196313c2d597e762b8c654c101",
+      "bytes": 71598
+    },
+    {
+      "url": "https://www.army.lk/army_song",
+      "path": "audit.output/www.army.lk/20261205.0642/snapshots/page-14-4f11016dbbb5.html",
+      "sha256": "4f11016dbbb5ad7abb48ddc55fd800162ad3846b708a21ef93b76b87841905d9",
+      "bytes": 69799
     }
   ],
   "reviewer_decisions": [],
@@ -177,8 +1624,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Every repeated HTTP probe failed: [500, 500, 500, 500]",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -190,44 +1637,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 61 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 61 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 61 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 61 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "fail",
-          "reason": "Every repeated HTTP probe failed: [500, 500, 500, 500]"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
@@ -246,18 +1693,80 @@
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "status": "pass",
+      "reason": "Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman; Phone: +94 76 690 7749 (18 phone numbers found); Email: info@army.lk (3 email addresses found); Published named responsibility: director",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: +94 76 690 7749 (18 phone numbers found); Email: info@army.lk (3 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "Not run because Level 2 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing required documents evidence found; No passing published update date evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "eligibility_criteria",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published eligibility criteria: eligibility"
+        },
+        {
+          "name": "required_documents",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing required documents evidence found"
+        },
+        {
+          "name": "fees_and_payment",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published fees and payment: rs,"
+        },
+        {
+          "name": "legal_basis",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published legal basis: regulations"
+        },
+        {
+          "name": "processing_time",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published processing time: 9 DAYS"
+        },
+        {
+          "name": "downloadable_form",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published downloadable form: https://www.army.lk/sites/default/files/2026-11/degree_intake_97_applications.pdf"
+        },
+        {
+          "name": "published_update_date",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing published update date evidence found"
+        }
+      ]
     },
     {
       "level": 4,
@@ -277,7 +1786,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "20.161.70.68",
+    "egress_ip": "172.190.119.98",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

@@ -1,8 +1,8 @@
 # Website Audit: https://emb-bucharest.gov.lk/
 
-- Completed: 2026-12-04 06:35
+- Completed: 2026-12-05 07:10
 - Overall result: 🟠 Level 2
-- Vantage: 20.161.70.68 (US, github-actions)
+- Vantage: 172.190.119.98 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Strada General Constantin Budișteanu 28, 030167 București, Romania Email: consular.bucharest@mfa.gov.lk Facebook : https; Phone: 0350099823 (10 phone numbers found); Email: john@example.com (2 email addresses found); Published named responsibility: director
+Published postal address: Strada General Constantin Budișteanu 28, 030167 București, Romania Email: consular.bucharest@mfa.gov.lk Facebook : https; Phone: 0 31 433 8200 (10 phone numbers found); Email: consular.bucharest@mfa.gov.lk (2 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Strada General Constantin Budișteanu 28, 030167 București, Romania Email: consular.bucharest@mfa.gov.lk Facebook : https |
-| reachable_contacts | ✅ | Phone: 0350099823 (10 phone numbers found); Email: john@example.com (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0 31 433 8200 (10 phone numbers found); Email: consular.bucharest@mfa.gov.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

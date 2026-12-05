@@ -1,8 +1,8 @@
 # Website Audit: https://spmc.gov.lk/
 
-- Completed: 2026-12-04 06:41
+- Completed: 2026-12-05 07:16
 - Overall result: 🟠 Level 2
-- Vantage: 20.161.70.68 (US, github-actions)
+- Vantage: 172.190.119.98 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: No.11, Sir John Kotelawala Mawatha, Kandawala Estate, Ratmalana, Sri Lanka.; Phone: (+94) 011 2634771 (14 phone numbers found); Email: info@spmc.gov.lk; Published named responsibility: director
+Published postal address: No.11, Sir John Kotelawala Mawatha, Kandawala Estate, Ratmalana, Sri Lanka.; Phone: (+94) 011 2636967 (14 phone numbers found); Email: info@spmc.gov.lk; Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: No.11, Sir John Kotelawala Mawatha, Kandawala Estate, Ratmalana, Sri Lanka. |
-| reachable_contacts | ✅ | Phone: (+94) 011 2634771 (14 phone numbers found); Email: info@spmc.gov.lk |
+| reachable_contacts | ✅ | Phone: (+94) 011 2636967 (14 phone numbers found); Email: info@spmc.gov.lk |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
