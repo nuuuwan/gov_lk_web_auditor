@@ -1,8 +1,8 @@
 # Website Audit: https://www.treasury.gov.lk/
 
-- Completed: 2026-12-05 07:03
+- Completed: 2026-12-06 06:17
 - Overall result: 🟠 Level 2
-- Vantage: 172.190.119.98 (US, github-actions)
+- Vantage: 20.171.51.220 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: u003eThe Secretariat, Colombo 01, Sri Lanka; Phone: 0-9895-52123 (270 phone numbers found); Email: bokanda.bwgvv@fpd.treasury.gov.lk (214 email addresses found); Published named responsibility: department
+Published postal address: u003eThe Secretariat, Colombo 01, Sri Lanka; Phone: 0-9895-52123 (270 phone numbers found); Email: madushanka.mas@fpd.treasury.gov.lk (214 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: u003eThe Secretariat, Colombo 01, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 0-9895-52123 (270 phone numbers found); Email: bokanda.bwgvv@fpd.treasury.gov.lk (214 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0-9895-52123 (270 phone numbers found); Email: madushanka.mas@fpd.treasury.gov.lk (214 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

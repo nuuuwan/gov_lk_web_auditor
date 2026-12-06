@@ -1,8 +1,8 @@
 # Website Audit: https://www.climatefund.lk/
 
-- Completed: 2026-12-05 06:59
+- Completed: 2026-12-06 06:13
 - Overall result: 🟠 Level 2
-- Vantage: 172.190.119.98 (US, github-actions)
+- Vantage: 20.171.51.220 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

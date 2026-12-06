@@ -1,16 +1,18 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "ee89ba3f-425b-4909-b0ee-3205185bcd1c",
+  "audit_id": "a9594a25-2932-402c-90e5-9940af797c71",
   "url": "https://www.cida.gov.lk/",
   "normalized_url": "https://www.cida.gov.lk/",
-  "started_at": "2026-12-05T07:17:02.136078+05:30",
-  "completed_at": "2026-12-05T07:17:07.515309+05:30",
+  "started_at": "2026-12-06T06:29:22.466847+05:30",
+  "completed_at": "2026-12-06T06:29:28.161226+05:30",
   "result": {
-    "status": "fail",
-    "confidence": 1.0,
+    "status": "inconclusive",
+    "confidence": 0.5,
     "reasons": [
-      "tls_browser_trusted: Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
-      "tls_not_expired: TLS certificate has expired"
+      "domain_not_parked: Insufficient substantive page content: Only 33 visible characters across 2 pages; below substance threshold 200",
+      "site_not_defaced: Insufficient substantive page content: Only 33 visible characters across 2 pages; below substance threshold 200",
+      "content_relevant: Insufficient substantive page content: Only 33 visible characters across 2 pages; below substance threshold 200",
+      "hosting_configured: Insufficient substantive page content: Only 33 visible characters across 2 pages; below substance threshold 200"
     ]
   },
   "evidence": [
@@ -18,47 +20,53 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-05T07:17:02.538319+05:30"
+      "observed_at": "2026-12-06T06:29:22.790713+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-05T07:17:02.538335+05:30"
+      "observed_at": "2026-12-06T06:29:22.790746+05:30"
     },
     {
-      "check": "tls_expired",
-      "status": "fail",
-      "detail": "TLS certificate has expired",
-      "observed_at": "2026-12-05T07:17:03.524033+05:30"
+      "check": "tls",
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-06T06:29:23.753393+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://www.cida.gov.lk/",
       "source": "https://www.cida.gov.lk/",
-      "observed_at": "2026-12-05T07:17:07.515122+05:30"
+      "observed_at": "2026-12-06T06:29:28.160008+05:30"
     },
     {
       "check": "http",
       "status": "error",
       "detail": "Probe 2: Server disconnected without sending a response.",
       "source": "http://www.cida.gov.lk/",
-      "observed_at": "2026-12-05T07:17:07.515144+05:30"
+      "observed_at": "2026-12-06T06:29:28.160029+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 3: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://www.cida.gov.lk/",
       "source": "https://www.cida.gov.lk/",
-      "observed_at": "2026-12-05T07:17:07.515148+05:30"
+      "observed_at": "2026-12-06T06:29:28.160034+05:30"
     },
     {
       "check": "http",
       "status": "error",
       "detail": "Probe 4: Server disconnected without sending a response.",
       "source": "http://www.cida.gov.lk/",
-      "observed_at": "2026-12-05T07:17:07.515151+05:30"
+      "observed_at": "2026-12-06T06:29:28.160038+05:30"
+    },
+    {
+      "check": "page_text",
+      "status": "fail",
+      "detail": "Only 33 visible characters across 2 pages; below substance threshold 200",
+      "source": "https://www.cida.gov.lk/"
     }
   ],
   "observations": [
@@ -78,19 +86,19 @@
     },
     {
       "host": "www.cida.gov.lk",
-      "status": "expired",
-      "expires_at": "2026-12-05T05:29:59+05:30",
+      "status": "valid",
+      "expires_at": "2027-06-21T05:29:59+05:30",
       "hostname_valid": true,
-      "detail": "TLS certificate has expired"
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://www.cida.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://www.cida.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "elapsed_ms": 1233,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://www.cida.gov.lk/",
@@ -103,12 +111,12 @@
     },
     {
       "url": "https://www.cida.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://www.cida.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "elapsed_ms": 990,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://www.cida.gov.lk/",
@@ -120,7 +128,20 @@
       "error": "Server disconnected without sending a response."
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://www.cida.gov.lk/",
+      "path": "audit.output/www.cida.gov.lk/20261206.0629/snapshots/page-01-581cab2ecfa6.html",
+      "sha256": "581cab2ecfa67c22bfae54a348c16e4ae0615dc4a0c8e2ee23c42b16068aca61",
+      "bytes": 694
+    },
+    {
+      "url": "https://www.cida.gov.lk/",
+      "path": "audit.output/www.cida.gov.lk/20261206.0629/snapshots/page-02-581cab2ecfa6.html",
+      "sha256": "581cab2ecfa67c22bfae54a348c16e4ae0615dc4a0c8e2ee23c42b16068aca61",
+      "bytes": 694
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -134,8 +155,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011); TLS certificate has expired",
+      "status": "inconclusive",
+      "reason": "Insufficient substantive page content: Only 33 visible characters across 2 pages; below substance threshold 200; Insufficient substantive page content: Only 33 visible characters across 2 pages; below substance threshold 200; Insufficient substantive page content: Only 33 visible characters across 2 pages; below substance threshold 200; Insufficient substantive page content: Only 33 visible characters across 2 pages; below substance threshold 200",
       "executed": true,
       "checks": [
         {
@@ -148,55 +169,55 @@
           "name": "domain_not_parked",
           "level": 1,
           "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "reason": "Insufficient substantive page content: Only 33 visible characters across 2 pages; below substance threshold 200"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
           "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "reason": "Insufficient substantive page content: Only 33 visible characters across 2 pages; below substance threshold 200"
         },
         {
           "name": "content_relevant",
           "level": 1,
           "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "reason": "Insufficient substantive page content: Only 33 visible characters across 2 pages; below substance threshold 200"
         },
         {
           "name": "hosting_configured",
           "level": 1,
           "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "reason": "Insufficient substantive page content: Only 33 visible characters across 2 pages; below substance threshold 200"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTPS probes passed; failing variants: http://www.cida.gov.lk/: Probe 2: Server disconnected without sending a response.; http://www.cida.gov.lk/: Probe 4: Server disconnected without sending a response."
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "fail",
-          "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "fail",
-          "reason": "TLS certificate has expired"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "TLS hostname check did not run"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
@@ -234,7 +255,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "172.190.119.98",
+    "egress_ip": "20.171.51.220",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

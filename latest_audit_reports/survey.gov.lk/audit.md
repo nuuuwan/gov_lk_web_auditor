@@ -1,8 +1,8 @@
 # Website Audit: https://survey.gov.lk/
 
-- Completed: 2026-12-05 06:38
+- Completed: 2026-12-06 05:57
 - Overall result: 🟠 Level 2
-- Vantage: 172.190.119.98 (US, github-actions)
+- Vantage: 20.171.51.220 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: survey.gov.lk No 150, Bernad Soysa Road, Narahenpita, Colombo 05, Sri Lanka; Phone: 011 2369015 (4 phone numbers found); Email: # (4 email addresses found); Published named responsibility: department
+Published postal address: survey.gov.lk No 150, Bernad Soysa Road, Narahenpita, Colombo 05, Sri Lanka; Phone: +9411 2 36 9011 (4 phone numbers found); Email: sureydepartment.csc.@gmail.com (4 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: survey.gov.lk No 150, Bernad Soysa Road, Narahenpita, Colombo 05, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 011 2369015 (4 phone numbers found); Email: # (4 email addresses found) |
+| reachable_contacts | ✅ | Phone: +9411 2 36 9011 (4 phone numbers found); Email: sureydepartment.csc.@gmail.com (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
