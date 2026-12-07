@@ -1,8 +1,8 @@
 # Website Audit: https://www.slbc.lk/
 
-- Completed: 2026-12-06 06:28
+- Completed: 2026-12-07 06:29
 - Overall result: ⚫ Level 0
-- Vantage: 20.171.51.220 (US, github-actions)
+- Vantage: 74.235.149.146 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -14,15 +14,15 @@ Baseline website grade
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-Insufficient substantive page content: Only 186 visible characters across 6 pages; below substance threshold 200; Insufficient substantive page content: Only 186 visible characters across 6 pages; below substance threshold 200; Insufficient substantive page content: Only 186 visible characters across 6 pages; below substance threshold 200; Insufficient substantive page content: Only 186 visible characters across 6 pages; below substance threshold 200
+Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200
 
 | Test | Result | Details |
 | --- | --- | --- |
 | dns_resolves | ✅ | Public DNS resolved |
-| domain_not_parked | ❓ | Insufficient substantive page content: Only 186 visible characters across 6 pages; below substance threshold 200 |
-| site_not_defaced | ❓ | Insufficient substantive page content: Only 186 visible characters across 6 pages; below substance threshold 200 |
-| content_relevant | ❓ | Insufficient substantive page content: Only 186 visible characters across 6 pages; below substance threshold 200 |
-| hosting_configured | ❓ | Insufficient substantive page content: Only 186 visible characters across 6 pages; below substance threshold 200 |
+| domain_not_parked | ❓ | Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200 |
+| site_not_defaced | ❓ | Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200 |
+| content_relevant | ❓ | Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200 |
+| hosting_configured | ❓ | Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200 |
 | http_available | ✅ | HTTP probes did not all fail |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ✅ | No browser-blocking TLS error found |

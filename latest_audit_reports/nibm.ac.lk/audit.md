@@ -1,8 +1,8 @@
 # Website Audit: https://nibm.ac.lk/
 
-- Completed: 2026-12-06 06:10
+- Completed: 2026-12-07 06:11
 - Overall result: 🟠 Level 2
-- Vantage: 20.171.51.220 (US, github-actions)
+- Vantage: 74.235.149.146 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Mawatha, Colombo 07, Sri Lanka; Phone: 0654712370 (99 phone numbers found); Email: nadeesha@nibm.lk (38 email addresses found); Published named responsibility: director
+Published postal address: Mawatha, Colombo 07, Sri Lanka; Phone: 041 412 2333 (99 phone numbers found); Email: buddhima@nibm.lk (38 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Mawatha, Colombo 07, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 0654712370 (99 phone numbers found); Email: nadeesha@nibm.lk (38 email addresses found) |
+| reachable_contacts | ✅ | Phone: 041 412 2333 (99 phone numbers found); Email: buddhima@nibm.lk (38 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
