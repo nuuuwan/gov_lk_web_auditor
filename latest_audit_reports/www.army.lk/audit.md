@@ -1,8 +1,8 @@
 # Website Audit: https://www.army.lk/
 
-- Completed: 2026-12-07 06:02
+- Completed: 2026-12-08 06:00
 - Overall result: 🟠 Level 2
-- Vantage: 74.235.149.146 (US, github-actions)
+- Vantage: 20.161.62.140 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,19 +33,19 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman; Phone: +94 11 207 6967 (18 phone numbers found); Email: info@army.lk (3 email addresses found); Published named responsibility: director
+Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman; Phone: 026 2026-12-0 (18 phone numbers found); Email: info@army.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman |
-| reachable_contacts | ✅ | Phone: +94 11 207 6967 (18 phone numbers found); Email: info@army.lk (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: 026 2026-12-0 (18 phone numbers found); Email: info@army.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
-## 🟢 Level 3: ❓
+## 🟢 Level 3: ❌
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing required documents evidence found
+Published published update date: 28 July 2006
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -55,4 +55,4 @@ No passing required documents evidence found
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ✅ | Published processing time: 9 DAYS |
 | downloadable_form | ✅ | Published downloadable form: https://www.army.lk/sites/default/files/2026-11/degree_intake_97_applications.pdf |
-| published_update_date | ✅ | Published published update date: 2026-12-02 |
+| published_update_date | ❌ | Published published update date: 28 July 2006 |

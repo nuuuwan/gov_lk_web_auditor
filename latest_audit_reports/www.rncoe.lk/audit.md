@@ -1,8 +1,8 @@
 # Website Audit: https://www.rncoe.lk/
 
-- Completed: 2026-12-07 06:10
+- Completed: 2026-12-08 06:08
 - Overall result: 🔴 Level 1
-- Vantage: 74.235.149.146 (US, github-actions)
+- Vantage: 20.161.62.140 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing named responsibility evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Password Remember Me Selecting "Remember Me" increases the length of time until you’re asked to log in again on this dev |
-| reachable_contacts | ✅ | Phone: +94452273019 (2 phone numbers found); Email: info@rncoe.lk |
+| reachable_contacts | ✅ | Phone: 045 227 3019 (2 phone numbers found); Email: info@rncoe.lk |
 | named_responsibility | ❓ | No passing named responsibility evidence found |
 
 ## 🟢 Level 3: ❓

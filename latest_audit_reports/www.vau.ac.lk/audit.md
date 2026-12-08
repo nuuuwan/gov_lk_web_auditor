@@ -1,8 +1,8 @@
 # Website Audit: http://www.vau.ac.lk/
 
-- Completed: 2026-12-07 06:07
+- Completed: 2026-12-08 06:05
 - Overall result: 🟠 Level 2
-- Vantage: 74.235.149.146 (US, github-actions)
+- Vantage: 20.161.62.140 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,19 +33,19 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: by the Vice \u2013 Chancellor ,University of Vavuniya Inauguration Ceremony UOV \u2013 University of Vavuniya The Inaugu; Phone: 013 11.01.202 (67 phone numbers found); Email: vcoffice@vau.ac.lk (57 email addresses found); Published named responsibility: director
+Published postal address: by the Vice \u2013 Chancellor ,University of Vavuniya Inauguration Ceremony UOV \u2013 University of Vavuniya The Inaugu; Phone: 0069378401 (67 phone numbers found); Email: vcoffice@vau.ac.lk (57 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: by the Vice \u2013 Chancellor ,University of Vavuniya Inauguration Ceremony UOV \u2013 University of Vavuniya The Inaugu |
-| reachable_contacts | ✅ | Phone: 013 11.01.202 (67 phone numbers found); Email: vcoffice@vau.ac.lk (57 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0069378401 (67 phone numbers found); Email: vcoffice@vau.ac.lk (57 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing required documents evidence found
+No passing eligibility criteria evidence found; No passing required documents evidence found; No passing published update date evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -55,4 +55,4 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | legal_basis | ✅ | Published legal basis: circular |
 | processing_time | ✅ | Published processing time: 2 months |
 | downloadable_form | ✅ | Published downloadable form: https://www.vau.ac.lk/wp-content/uploads/2026/07/Application-Form-of-Category-01-Chinese-Ambassadors-Scholarship.pdf |
-| published_update_date | ✅ | Published published update date: 15/12/2026 |
+| published_update_date | ❓ | No passing published update date evidence found |

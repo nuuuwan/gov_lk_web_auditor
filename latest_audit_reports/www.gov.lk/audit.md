@@ -1,8 +1,8 @@
 # Website Audit: https://www.gov.lk/
 
-- Completed: 2026-12-07 06:10
+- Completed: 2026-12-08 06:03
 - Overall result: 🔴 Level 1
-- Vantage: 74.235.149.146 (US, github-actions)
+- Vantage: 20.161.62.140 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 11 268 9341 (168 phone numbers found); Email: info@meteo.gov.lk (76 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (177 phone numbers found); Email: hindudir@yahoo.com (68 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

@@ -1,8 +1,8 @@
 # Website Audit: https://emb-hague.gov.lk/
 
-- Completed: 2026-12-07 06:24
+- Completed: 2026-12-08 06:23
 - Overall result: 🟠 Level 2
-- Vantage: 74.235.149.146 (US, github-actions)
+- Vantage: 20.161.62.140 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Javastraat 2C, 2585 AM, The Hague, The Netherlands Register as a Sri Lankan Abroad If you are a Sri Lankan living abroad; Phone: 070 365 5910 (15 phone numbers found); Email: john@example.com (3 email addresses found); Published named responsibility: director
+Published postal address: Javastraat 2C, 2585 AM, The Hague, The Netherlands Register as a Sri Lankan Abroad If you are a Sri Lankan living abroad; Phone: 0.797562967 (15 phone numbers found); Email: slemb.hague@mfa.gov.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Javastraat 2C, 2585 AM, The Hague, The Netherlands Register as a Sri Lankan Abroad If you are a Sri Lankan living abroad |
-| reachable_contacts | ✅ | Phone: 070 365 5910 (15 phone numbers found); Email: john@example.com (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0.797562967 (15 phone numbers found); Email: slemb.hague@mfa.gov.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

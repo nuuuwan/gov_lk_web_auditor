@@ -1,8 +1,8 @@
 # Website Audit: https://cg-toronto.gov.lk/
 
-- Completed: 2026-12-07 06:24
+- Completed: 2026-12-08 06:24
 - Overall result: 🟠 Level 2
-- Vantage: 74.235.149.146 (US, github-actions)
+- Vantage: 20.161.62.140 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 1 Eglinton Avenue East - Suite 501, Toronto, Ontario M4P 3A1 Tel: +1 (416) 323-9133 Email: slcg.toronto@mfa.gov.lk Regis; Phone: 0623533885 (18 phone numbers found); Email: slcg.toronto@mfa.gov.lk (3 email addresses found); Published named responsibility: director
+Published postal address: 1 Eglinton Avenue East - Suite 501, Toronto, Ontario M4P 3A1 Tel: +1 (416) 323-9133 Email: slcg.toronto@mfa.gov.lk Regis; Phone: +14163239133 (18 phone numbers found); Email: slcg.toronto@mfa.gov.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 1 Eglinton Avenue East - Suite 501, Toronto, Ontario M4P 3A1 Tel: +1 (416) 323-9133 Email: slcg.toronto@mfa.gov.lk Regis |
-| reachable_contacts | ✅ | Phone: 0623533885 (18 phone numbers found); Email: slcg.toronto@mfa.gov.lk (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: +14163239133 (18 phone numbers found); Email: slcg.toronto@mfa.gov.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

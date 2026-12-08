@@ -1,8 +1,8 @@
 # Website Audit: https://nldb.gov.lk/
 
-- Completed: 2026-12-07 05:57
+- Completed: 2026-12-08 05:55
 - Overall result: 🟠 Level 2
-- Vantage: 74.235.149.146 (US, github-actions)
+- Vantage: 20.161.62.140 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
