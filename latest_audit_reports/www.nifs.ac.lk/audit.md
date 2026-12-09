@@ -1,8 +1,8 @@
 # Website Audit: https://www.nifs.ac.lk/
 
-- Completed: 2026-12-08 06:41
+- Completed: 2026-12-09 06:37
 - Overall result: 🟠 Level 2
-- Vantage: 20.161.62.140 (US, github-actions)
+- Vantage: 3.41.210.136 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: service in Sri Lanka. Contact NIFS English Hantana, Kandy, Sri Lanka; Phone: +94 81 223 2002 (33 phone numbers found); Email: info@nifs.ac.lk (21 email addresses found); Published named responsibility: director
+Published postal address: Headquarters National Institute of Fundamental Studies Hanthana Road, Kandy, Sri Lanka; Phone: +94 81 223 2002 (33 phone numbers found); Email: info@nifs.ac.lk (7 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: service in Sri Lanka. Contact NIFS English Hantana, Kandy, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 81 223 2002 (33 phone numbers found); Email: info@nifs.ac.lk (21 email addresses found) |
+| postal_address | ✅ | Published postal address: Headquarters National Institute of Fundamental Studies Hanthana Road, Kandy, Sri Lanka |
+| reachable_contacts | ✅ | Phone: +94 81 223 2002 (33 phone numbers found); Email: info@nifs.ac.lk (7 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
@@ -52,7 +52,7 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
 | required_documents | ❓ | No passing required documents evidence found |
 | fees_and_payment | ❓ | No passing fees and payment evidence found |
-| legal_basis | ✅ | Published legal basis: regulations |
+| legal_basis | ✅ | Published legal basis: circular |
 | processing_time | ❓ | No passing processing time evidence found |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ❓ | No passing published update date evidence found |

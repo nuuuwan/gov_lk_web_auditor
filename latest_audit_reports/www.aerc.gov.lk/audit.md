@@ -1,8 +1,8 @@
 # Website Audit: https://www.aerc.gov.lk/
 
-- Completed: 2026-12-08 06:42
+- Completed: 2026-12-09 06:37
 - Overall result: 🔴 Level 1
-- Vantage: 20.161.62.140 (US, github-actions)
+- Vantage: 3.41.210.136 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

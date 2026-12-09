@@ -1,8 +1,8 @@
 # Website Audit: https://mcb.gov.lk/
 
-- Completed: 2026-12-08 05:54
+- Completed: 2026-12-09 05:54
 - Overall result: 🟠 Level 2
-- Vantage: 20.161.62.140 (US, github-actions)
+- Vantage: 3.41.210.136 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
