@@ -1,23 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "ed20e129-b9c9-41f0-b3a2-ebb1873fd28f",
+  "audit_id": "bee6520a-332f-48f2-87c0-ba33c7ac97b9",
   "url": "https://thjaffna.lk/",
   "normalized_url": "https://thjaffna.lk/",
-  "started_at": "2026-12-09T06:22:39.899351+05:30",
-  "completed_at": "2026-12-09T06:27:00.453550+05:30",
+  "started_at": "2026-12-10T06:27:53.087176+05:30",
+  "completed_at": "2026-12-10T06:28:16.256374+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: An HTTP probe was transient",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: [Errno 101] Network is unreachable",
-      "tls_hostname_matches: [Errno 101] Network is unreachable"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -25,57 +26,322 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-09T06:22:39.970276+05:30"
+      "observed_at": "2026-12-10T06:27:53.667827+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-09T06:22:39.970293+05:30"
+      "observed_at": "2026-12-10T06:27:53.667847+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "[Errno 101] Network is unreachable",
-      "observed_at": "2026-12-09T06:22:59.991214+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-10T06:27:53.702860+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: [Errno 101] Network is unreachable",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://thjaffna.lk/",
       "source": "https://thjaffna.lk/",
-      "observed_at": "2026-12-09T06:27:00.453410+05:30"
+      "observed_at": "2026-12-10T06:28:15.911598+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 2: [Errno 101] Network is unreachable",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://thjaffna.lk/",
       "source": "http://thjaffna.lk/",
-      "observed_at": "2026-12-09T06:27:00.453432+05:30"
+      "observed_at": "2026-12-10T06:28:15.911618+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 3: [Errno 101] Network is unreachable",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://thjaffna.lk/",
       "source": "https://thjaffna.lk/",
-      "observed_at": "2026-12-09T06:27:00.453435+05:30"
+      "observed_at": "2026-12-10T06:28:15.911622+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 4: [Errno 101] Network is unreachable",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://thjaffna.lk/",
       "source": "http://thjaffna.lk/",
-      "observed_at": "2026-12-09T06:27:00.453437+05:30"
+      "observed_at": "2026-12-10T06:28:15.911625+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://thjaffna.lk/services/",
+      "source": "https://thjaffna.lk/services/",
+      "observed_at": "2026-12-10T06:28:15.911628+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://thjaffna.lk/contact/",
+      "source": "https://thjaffna.lk/contact/",
+      "observed_at": "2026-12-10T06:28:15.911631+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://thjaffna.lk/services/ophthalmology/",
+      "source": "https://thjaffna.lk/services/ophthalmology/",
+      "observed_at": "2026-12-10T06:28:15.911634+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://thjaffna.lk/services/physiotherapy/",
+      "source": "https://thjaffna.lk/services/physiotherapy/",
+      "observed_at": "2026-12-10T06:28:15.911637+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://thjaffna.lk/services/opd/",
+      "source": "https://thjaffna.lk/services/opd/",
+      "observed_at": "2026-12-10T06:28:15.911639+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://thjaffna.lk/services/icu/",
+      "source": "https://thjaffna.lk/services/icu/",
+      "observed_at": "2026-12-10T06:28:15.911642+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://thjaffna.lk/services/dermatology/",
+      "source": "https://thjaffna.lk/services/dermatology/",
+      "observed_at": "2026-12-10T06:28:15.911645+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://thjaffna.lk/services/nicu/",
+      "source": "https://thjaffna.lk/services/nicu/",
+      "observed_at": "2026-12-10T06:28:15.911648+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://thjaffna.lk/services/clinic/",
+      "source": "https://thjaffna.lk/services/clinic/",
+      "observed_at": "2026-12-10T06:28:15.911651+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://thjaffna.lk/services/wards/",
+      "source": "https://thjaffna.lk/services/wards/",
+      "observed_at": "2026-12-10T06:28:15.911654+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01.01.2025 - 31.",
+      "source": "https://thjaffna.lk/",
+      "data": {
+        "value": "01.01.2025 - 31."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 071 2345 ",
+      "source": "https://thjaffna.lk/",
+      "data": {
+        "value": "071 071 2345 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://thjaffna.lk/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01.01.2025 - 31.",
+      "source": "https://thjaffna.lk/",
+      "data": {
+        "value": "01.01.2025 - 31."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 071 2345 ",
+      "source": "https://thjaffna.lk/",
+      "data": {
+        "value": "071 071 2345 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://thjaffna.lk/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01.01.2025 - 31.",
+      "source": "https://thjaffna.lk/",
+      "data": {
+        "value": "01.01.2025 - 31."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 071 2345 ",
+      "source": "https://thjaffna.lk/",
+      "data": {
+        "value": "071 071 2345 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://thjaffna.lk/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01.01.2025 - 31.",
+      "source": "https://thjaffna.lk/",
+      "data": {
+        "value": "01.01.2025 - 31."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 071 2345 ",
+      "source": "https://thjaffna.lk/",
+      "data": {
+        "value": "071 071 2345 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://thjaffna.lk/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: * Phone Number * Service Interested In Select a service General Inquiries Cardiology Neurology Oncology Orthopedics Opht",
+      "source": "https://thjaffna.lk/contact/",
+      "data": {
+        "value": "* Phone Number * Service Interested In Select a service General Inquiries Cardiology Neurology Oncology Orthopedics Opht"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: evidence gaps, particularly in low- and middle-income countries. The following research activities are being carried out",
+      "source": "https://thjaffna.lk/services/ophthalmology/",
+      "data": {
+        "value": "evidence gaps, particularly in low- and middle-income countries. The following research activities are being carried out"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://thjaffna.lk/services/ophthalmology/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://thjaffna.lk/services/physiotherapy/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://thjaffna.lk/services/opd/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://thjaffna.lk/services/dermatology/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 27 weeks",
+      "source": "https://thjaffna.lk/services/nicu/",
+      "data": {
+        "value": "27 weeks"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://thjaffna.lk/services/clinic/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://thjaffna.lk/services/wards/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 4704 visible characters across 14 pages",
+      "source": "https://thjaffna.lk/"
     }
   ],
   "observations": [
     {
       "host": "thjaffna.lk",
       "addresses": [
-        "195.35.60.20",
-        "212.1.212.40",
-        "2a02:4780:1e:798a:d645:9d2d:aaff:f559",
-        "2a02:4780:22:88e1:85d1:1b55:1:aa01"
+        "145.223.124.186",
+        "2a02:4780:4a:8e27:3946:cf4:2d7a:30d4",
+        "2a02:4780:4b:5734:636b:329c:380a:9a50",
+        "88.223.87.135"
       ],
       "status": "resolved",
       "detail": "Public DNS resolved"
@@ -88,49 +354,228 @@
     },
     {
       "host": "thjaffna.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "[Errno 101] Network is unreachable"
+      "status": "valid",
+      "expires_at": "2027-02-16T11:23:59+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://thjaffna.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 101] Network is unreachable"
+      "elapsed_ms": 291,
+      "content_type": "text/html",
+      "error": null
     },
     {
       "url": "http://thjaffna.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 101] Network is unreachable"
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/",
+      "redirects": [
+        "https://thjaffna.lk/"
+      ],
+      "elapsed_ms": 284,
+      "content_type": "text/html",
+      "error": null
     },
     {
       "url": "https://thjaffna.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 101] Network is unreachable"
+      "elapsed_ms": 421,
+      "content_type": "text/html",
+      "error": null
     },
     {
       "url": "http://thjaffna.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/",
+      "redirects": [
+        "https://thjaffna.lk/"
+      ],
+      "elapsed_ms": 468,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://thjaffna.lk/services/",
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/services/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 101] Network is unreachable"
+      "elapsed_ms": 1821,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://thjaffna.lk/contact/",
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/contact/",
+      "redirects": [],
+      "elapsed_ms": 3492,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://thjaffna.lk/services/ophthalmology/",
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/services/ophthalmology/",
+      "redirects": [],
+      "elapsed_ms": 3299,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://thjaffna.lk/services/physiotherapy/",
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/services/physiotherapy/",
+      "redirects": [],
+      "elapsed_ms": 482,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://thjaffna.lk/services/opd/",
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/services/opd/",
+      "redirects": [],
+      "elapsed_ms": 534,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://thjaffna.lk/services/icu/",
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/services/icu/",
+      "redirects": [],
+      "elapsed_ms": 531,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://thjaffna.lk/services/dermatology/",
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/services/dermatology/",
+      "redirects": [],
+      "elapsed_ms": 279,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://thjaffna.lk/services/nicu/",
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/services/nicu/",
+      "redirects": [],
+      "elapsed_ms": 294,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://thjaffna.lk/services/clinic/",
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/services/clinic/",
+      "redirects": [],
+      "elapsed_ms": 275,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://thjaffna.lk/services/wards/",
+      "status_code": 200,
+      "final_url": "https://thjaffna.lk/services/wards/",
+      "redirects": [],
+      "elapsed_ms": 256,
+      "content_type": "text/html",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://thjaffna.lk/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-01-4e3c76815351.html",
+      "sha256": "4e3c768153517c50a7d1b4bcad5cf736eac7cad4aee04cad6f2ffc0f14dd59bf",
+      "bytes": 79788
+    },
+    {
+      "url": "https://thjaffna.lk/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-02-4e3c76815351.html",
+      "sha256": "4e3c768153517c50a7d1b4bcad5cf736eac7cad4aee04cad6f2ffc0f14dd59bf",
+      "bytes": 79788
+    },
+    {
+      "url": "https://thjaffna.lk/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-03-4e3c76815351.html",
+      "sha256": "4e3c768153517c50a7d1b4bcad5cf736eac7cad4aee04cad6f2ffc0f14dd59bf",
+      "bytes": 79788
+    },
+    {
+      "url": "https://thjaffna.lk/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-04-4e3c76815351.html",
+      "sha256": "4e3c768153517c50a7d1b4bcad5cf736eac7cad4aee04cad6f2ffc0f14dd59bf",
+      "bytes": 79788
+    },
+    {
+      "url": "https://thjaffna.lk/services/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-05-4d94c3534870.html",
+      "sha256": "4d94c3534870c4eec2d1cbff065c7a7501153f6c437cbae87a4314bc0d90d849",
+      "bytes": 50229
+    },
+    {
+      "url": "https://thjaffna.lk/contact/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-06-4e6332e2a625.html",
+      "sha256": "4e6332e2a625c574d84b62b7f4eb79cdf8554f2244524452f074f1e73db6b05d",
+      "bytes": 31181
+    },
+    {
+      "url": "https://thjaffna.lk/services/ophthalmology/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-07-bcb2553d69a7.html",
+      "sha256": "bcb2553d69a797764c081cc57141a8a6b95eb18671e308a4aa2c6310e974c6ae",
+      "bytes": 69272
+    },
+    {
+      "url": "https://thjaffna.lk/services/physiotherapy/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-08-056426ddfab3.html",
+      "sha256": "056426ddfab3fd631d30a5ed9305ee655ca4545e80fd514ce7c0ea6a7ced5a01",
+      "bytes": 33466
+    },
+    {
+      "url": "https://thjaffna.lk/services/opd/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-09-273a13819a59.html",
+      "sha256": "273a13819a59c22255b3e35f95035ce70c78e1cad9878bdb207243a9140be556",
+      "bytes": 38972
+    },
+    {
+      "url": "https://thjaffna.lk/services/icu/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-10-2d605234389d.html",
+      "sha256": "2d605234389d82b9349308a243f0ea019d0248ba6c5187ea66479180f4f399e1",
+      "bytes": 31807
+    },
+    {
+      "url": "https://thjaffna.lk/services/dermatology/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-11-04648671c061.html",
+      "sha256": "04648671c06134cfd959f18804bbf50f91018d40cdc6f8448ff85ed7270aa87f",
+      "bytes": 34242
+    },
+    {
+      "url": "https://thjaffna.lk/services/nicu/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-12-600979424e91.html",
+      "sha256": "600979424e912ac0f79ed1c32678f6f7c40ce682fe476de54182845b2f54f55a",
+      "bytes": 33841
+    },
+    {
+      "url": "https://thjaffna.lk/services/clinic/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-13-c5adaec9af31.html",
+      "sha256": "c5adaec9af310a733e36305e353da7126bde71ef34d354ec124e072e8e68f899",
+      "bytes": 74160
+    },
+    {
+      "url": "https://thjaffna.lk/services/wards/",
+      "path": "audit.output/thjaffna.lk/20261210.0627/snapshots/page-14-d10e542e7187.html",
+      "sha256": "d10e542e7187bf10af7413bd8fb080fd4123ef0bb927e74a325a69df4d0326cc",
+      "bytes": 48168
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -144,8 +589,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; [Errno 101] Network is unreachable; [Errno 101] Network is unreachable",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -157,56 +602,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "[Errno 101] Network is unreachable"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "[Errno 101] Network is unreachable"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
@@ -214,9 +659,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No email evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: * Phone Number * Service Interested In Select a service General Inquiries Cardiology Neurology Oncology Orthopedics Opht"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No email evidence found"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: department"
+        }
+      ]
     },
     {
       "level": 3,
@@ -244,7 +708,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.41.210.136",
+    "egress_ip": "48.217.147.170",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

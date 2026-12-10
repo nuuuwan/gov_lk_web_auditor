@@ -1,8 +1,8 @@
 # Website Audit: https://www.nysc.lk/
 
-- Completed: 2026-12-09 06:42
+- Completed: 2026-12-10 06:50
 - Overall result: 🟠 Level 2
-- Vantage: 3.41.210.136 (US, github-actions)
+- Vantage: 48.217.147.170 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Subscribe 2026 National Youth Council Designed By TEAM IT-NYSC | All rights reserved. var siteUrl = 'https://www.nysc.lk; Phone: 0112850986 (23 phone numbers found); Email: info@nysc.lk (3 email addresses found); Published named responsibility: director
+Published postal address: Subscribe 2026 National Youth Council Designed By TEAM IT-NYSC | All rights reserved. var siteUrl = 'https://www.nysc.lk; Phone: +94 112 850 986 (23 phone numbers found); Email: info@nysc.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Subscribe 2026 National Youth Council Designed By TEAM IT-NYSC \| All rights reserved. var siteUrl = 'https://www.nysc.lk |
-| reachable_contacts | ✅ | Phone: 0112850986 (23 phone numbers found); Email: info@nysc.lk (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 112 850 986 (23 phone numbers found); Email: info@nysc.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

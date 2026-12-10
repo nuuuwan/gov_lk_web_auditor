@@ -1,8 +1,8 @@
 # Website Audit: https://milco.lk/
 
-- Completed: 2026-12-09 05:55
+- Completed: 2026-12-10 05:58
 - Overall result: 🔴 Level 1
-- Vantage: 3.41.210.136 (US, github-actions)
+- Vantage: 48.217.147.170 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

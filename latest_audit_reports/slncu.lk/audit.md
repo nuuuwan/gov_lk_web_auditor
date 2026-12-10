@@ -1,8 +1,8 @@
 # Website Audit: https://slncu.lk/
 
-- Completed: 2026-12-09 06:07
+- Completed: 2026-12-10 06:12
 - Overall result: 🟠 Level 2
-- Vantage: 3.41.210.136 (US, github-actions)
+- Vantage: 48.217.147.170 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Leave this field empty if you're human: Facebook Instagram Twitter Linkedin Copyright © 2025 Sri Lanka National Commissi; Phone: +9411217007; Email: slncu@slt.lk (10 email addresses found); Published named responsibility: director
+Published postal address: Leave this field empty if you're human: Facebook Instagram Twitter Linkedin Copyright © 2025 Sri Lanka National Commissi; Phone: +9411217007 (3 phone numbers found); Email: slncu@slt.lk (10 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Leave this field empty if you're human: Facebook Instagram Twitter Linkedin Copyright © 2025 Sri Lanka National Commissi |
-| reachable_contacts | ✅ | Phone: +9411217007; Email: slncu@slt.lk (10 email addresses found) |
+| reachable_contacts | ✅ | Phone: +9411217007 (3 phone numbers found); Email: slncu@slt.lk (10 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

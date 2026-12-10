@@ -1,8 +1,8 @@
 # Website Audit: https://nspd.gov.lk/
 
-- Completed: 2026-12-09 06:36
+- Completed: 2026-12-10 06:41
 - Overall result: 🟠 Level 2
-- Vantage: 3.41.210.136 (US, github-actions)
+- Vantage: 48.217.147.170 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

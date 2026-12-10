@@ -1,8 +1,8 @@
 # Website Audit: https://nilis.cmb.ac.lk/home/
 
-- Completed: 2026-12-09 06:04
+- Completed: 2026-12-10 06:09
 - Overall result: 🟠 Level 2
-- Vantage: 3.41.210.136 (US, github-actions)
+- Vantage: 48.217.147.170 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: NILIS, University of Colombo, Sri Lanka; Phone: +94 11 250 71 50 (7 phone numbers found); Email: Published email: (8 email addresses found); Published named responsibility: director
+Published postal address: University of Colombo Colombo 07, Sri Lanka Email info@nilis.cmb.ac.lk Disclaimer TOP @ National Institute of Library an; Phone: +94 11 250 7150 (13 phone numbers found); Email: info@nilis.cmb.ac.lk (8 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: NILIS, University of Colombo, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 11 250 71 50 (7 phone numbers found); Email: Published email: (8 email addresses found) |
+| postal_address | ✅ | Published postal address: University of Colombo Colombo 07, Sri Lanka Email info@nilis.cmb.ac.lk Disclaimer TOP @ National Institute of Library an |
+| reachable_contacts | ✅ | Phone: +94 11 250 7150 (13 phone numbers found); Email: info@nilis.cmb.ac.lk (8 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

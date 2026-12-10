@@ -1,24 +1,15 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "993170ed-c812-4650-9275-0ec655cc6821",
+  "audit_id": "26ee900a-fd19-452d-983e-54868063ebec",
   "url": "https://slpc.lk/",
   "normalized_url": "https://slpc.lk/",
-  "started_at": "2026-12-09T06:24:49.648109+05:30",
-  "completed_at": "2026-12-09T06:24:52.868136+05:30",
+  "started_at": "2026-12-10T06:29:51.774957+05:30",
+  "completed_at": "2026-12-10T06:30:04.060116+05:30",
   "result": {
-    "status": "pass",
+    "status": "fail",
     "confidence": 1.0,
     "reasons": [
-      "dns_resolves: Public DNS resolved",
-      "domain_not_parked: No parked-domain marker found",
-      "site_not_defaced: No defacement marker found",
-      "content_relevant: No unrelated-content marker found",
-      "hosting_configured: No generic-hosting marker found",
-      "http_available: HTTP probes did not all fail",
-      "redirect_related: No unrelated redirect found",
-      "tls_browser_trusted: No browser-blocking TLS error found",
-      "tls_not_expired: TLS certificate valid",
-      "tls_hostname_matches: TLS certificate valid"
+      "http_available: Every repeated HTTP probe failed: [404, 404, 404, 404]"
     ]
   },
   "evidence": [
@@ -26,47 +17,95 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-09T06:24:49.697618+05:30"
+      "observed_at": "2026-12-10T06:29:52.236348+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-09T06:24:49.697632+05:30"
+      "observed_at": "2026-12-10T06:29:52.236370+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-09T06:24:49.802557+05:30"
+      "observed_at": "2026-12-10T06:29:53.458154+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 1: HTTP 200 at https://slpc.lk/",
+      "status": "fail",
+      "detail": "Probe 1: HTTP 404 at https://slpc.lk/english/",
       "source": "https://slpc.lk/",
-      "observed_at": "2026-12-09T06:24:52.867940+05:30"
+      "observed_at": "2026-12-10T06:30:04.057983+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at http://slpc.lk/",
+      "status": "fail",
+      "detail": "Probe 2: HTTP 404 at https://slpc.lk/english/",
       "source": "http://slpc.lk/",
-      "observed_at": "2026-12-09T06:24:52.867958+05:30"
+      "observed_at": "2026-12-10T06:30:04.058003+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://slpc.lk/",
+      "status": "fail",
+      "detail": "Probe 3: HTTP 404 at https://slpc.lk/english/",
       "source": "https://slpc.lk/",
-      "observed_at": "2026-12-09T06:24:52.867962+05:30"
+      "observed_at": "2026-12-10T06:30:04.058007+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at http://slpc.lk/",
+      "status": "fail",
+      "detail": "Probe 4: HTTP 404 at https://slpc.lk/english/",
       "source": "http://slpc.lk/",
-      "observed_at": "2026-12-09T06:24:52.867964+05:30"
+      "observed_at": "2026-12-10T06:30:04.058011+05:30"
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Apache Server at slpc.lk Port 443",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "Apache Server at slpc.lk Port 443"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Apache Server at slpc.lk Port 443",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "Apache Server at slpc.lk Port 443"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Apache Server at slpc.lk Port 443",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "Apache Server at slpc.lk Port 443"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Apache Server at slpc.lk Port 443",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "Apache Server at slpc.lk Port 443"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "fail",
+      "detail": "Only 115 visible characters across 4 pages; below substance threshold 200",
+      "source": "https://slpc.lk/"
+    },
+    {
+      "check": "persistent_http_failure",
+      "status": "fail",
+      "detail": "Every repeated HTTP probe failed: [404, 404, 404, 404]",
+      "observed_at": "2026-12-10T06:30:04.059427+05:30"
     }
   ],
   "observations": [
@@ -93,42 +132,77 @@
     },
     {
       "url": "https://slpc.lk/",
-      "status_code": 200,
-      "final_url": "https://slpc.lk/",
-      "redirects": [],
-      "elapsed_ms": 183,
-      "content_type": "text/html; charset=UTF-8",
+      "status_code": 404,
+      "final_url": "https://slpc.lk/english/",
+      "redirects": [
+        "https://slpc.lk/english/"
+      ],
+      "elapsed_ms": 533,
+      "content_type": "text/html; charset=iso-8859-1",
       "error": null
     },
     {
       "url": "http://slpc.lk/",
-      "status_code": 200,
-      "final_url": "http://slpc.lk/",
-      "redirects": [],
-      "elapsed_ms": 125,
-      "content_type": "text/html; charset=UTF-8",
+      "status_code": 404,
+      "final_url": "https://slpc.lk/english/",
+      "redirects": [
+        "https://slpc.lk/",
+        "https://slpc.lk/english/"
+      ],
+      "elapsed_ms": 129,
+      "content_type": "text/html; charset=iso-8859-1",
       "error": null
     },
     {
       "url": "https://slpc.lk/",
-      "status_code": 200,
-      "final_url": "https://slpc.lk/",
-      "redirects": [],
-      "elapsed_ms": 125,
-      "content_type": "text/html; charset=UTF-8",
+      "status_code": 404,
+      "final_url": "https://slpc.lk/english/",
+      "redirects": [
+        "https://slpc.lk/english/"
+      ],
+      "elapsed_ms": 107,
+      "content_type": "text/html; charset=iso-8859-1",
       "error": null
     },
     {
       "url": "http://slpc.lk/",
-      "status_code": 200,
-      "final_url": "http://slpc.lk/",
-      "redirects": [],
-      "elapsed_ms": 61,
-      "content_type": "text/html; charset=UTF-8",
+      "status_code": 404,
+      "final_url": "https://slpc.lk/english/",
+      "redirects": [
+        "https://slpc.lk/",
+        "https://slpc.lk/english/"
+      ],
+      "elapsed_ms": 106,
+      "content_type": "text/html; charset=iso-8859-1",
       "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://slpc.lk/english/",
+      "path": "audit.output/slpc.lk/20261210.0629/snapshots/page-01-28a46841ba9d.html",
+      "sha256": "28a46841ba9da123fcb69106d8da7f1eca6577d077eaa9b715efb7fd34bdb073",
+      "bytes": 264
+    },
+    {
+      "url": "https://slpc.lk/english/",
+      "path": "audit.output/slpc.lk/20261210.0629/snapshots/page-02-28a46841ba9d.html",
+      "sha256": "28a46841ba9da123fcb69106d8da7f1eca6577d077eaa9b715efb7fd34bdb073",
+      "bytes": 264
+    },
+    {
+      "url": "https://slpc.lk/english/",
+      "path": "audit.output/slpc.lk/20261210.0629/snapshots/page-03-28a46841ba9d.html",
+      "sha256": "28a46841ba9da123fcb69106d8da7f1eca6577d077eaa9b715efb7fd34bdb073",
+      "bytes": 264
+    },
+    {
+      "url": "https://slpc.lk/english/",
+      "path": "audit.output/slpc.lk/20261210.0629/snapshots/page-04-28a46841ba9d.html",
+      "sha256": "28a46841ba9da123fcb69106d8da7f1eca6577d077eaa9b715efb7fd34bdb073",
+      "bytes": 264
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -142,8 +216,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "pass",
-      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
+      "status": "fail",
+      "reason": "Every repeated HTTP probe failed: [404, 404, 404, 404]",
       "executed": true,
       "checks": [
         {
@@ -155,44 +229,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "pass",
-          "reason": "No parked-domain marker found"
+          "status": "inconclusive",
+          "reason": "Insufficient substantive page content: Only 115 visible characters across 4 pages; below substance threshold 200"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "pass",
-          "reason": "No defacement marker found"
+          "status": "inconclusive",
+          "reason": "Insufficient substantive page content: Only 115 visible characters across 4 pages; below substance threshold 200"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated-content marker found"
+          "status": "inconclusive",
+          "reason": "Insufficient substantive page content: Only 115 visible characters across 4 pages; below substance threshold 200"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "pass",
-          "reason": "No generic-hosting marker found"
+          "status": "inconclusive",
+          "reason": "Insufficient substantive page content: Only 115 visible characters across 4 pages; below substance threshold 200"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "fail",
+          "reason": "Every repeated HTTP probe failed: [404, 404, 404, 404]"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "pass",
-          "reason": "No browser-blocking TLS error found"
+          "status": "inconclusive",
+          "reason": "Browser TLS check did not complete"
         },
         {
           "name": "tls_not_expired",
@@ -212,28 +286,9 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "No passing postal address evidence found; No phone or email evidence found; No passing named responsibility evidence found",
-      "executed": true,
-      "checks": [
-        {
-          "name": "postal_address",
-          "level": 2,
-          "status": "inconclusive",
-          "reason": "No passing postal address evidence found"
-        },
-        {
-          "name": "reachable_contacts",
-          "level": 2,
-          "status": "inconclusive",
-          "reason": "No phone or email evidence found"
-        },
-        {
-          "name": "named_responsibility",
-          "level": 2,
-          "status": "inconclusive",
-          "reason": "No passing named responsibility evidence found"
-        }
-      ]
+      "reason": "Not run because Level 1 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 3,
@@ -261,7 +316,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.41.210.136",
+    "egress_ip": "48.217.147.170",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

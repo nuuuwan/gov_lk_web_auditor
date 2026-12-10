@@ -1,8 +1,8 @@
 # Website Audit: https://lrh.health.gov.lk/
 
-- Completed: 2026-12-09 06:23
+- Completed: 2026-12-10 06:28
 - Overall result: 🔴 Level 1
-- Vantage: 3.41.210.136 (US, github-actions)
+- Vantage: 48.217.147.170 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

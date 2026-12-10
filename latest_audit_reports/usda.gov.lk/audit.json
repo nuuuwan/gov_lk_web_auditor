@@ -1,23 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "a2088b1f-1d51-4c7e-9c27-6ad179477d89",
+  "audit_id": "dd94f34b-ae2c-44c0-9577-a78ed3000c1a",
   "url": "https://usda.gov.lk/",
   "normalized_url": "https://usda.gov.lk/",
-  "started_at": "2026-12-09T06:41:59.356172+05:30",
-  "completed_at": "2026-12-09T06:44:10.034425+05:30",
+  "started_at": "2026-12-10T06:48:22.397062+05:30",
+  "completed_at": "2026-12-10T06:48:48.478362+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: An HTTP probe was transient",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: timed out",
-      "tls_hostname_matches: timed out"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -25,47 +26,465 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-09T06:41:59.879803+05:30"
+      "observed_at": "2026-12-10T06:48:22.967262+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-09T06:41:59.879828+05:30"
+      "observed_at": "2026-12-10T06:48:22.967280+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "timed out",
-      "observed_at": "2026-12-09T06:42:09.890658+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-10T06:48:23.699505+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: timed out",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://usda.gov.lk/",
       "source": "https://usda.gov.lk/",
-      "observed_at": "2026-12-09T06:44:10.034290+05:30"
+      "observed_at": "2026-12-10T06:48:45.556670+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 2: timed out",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://usda.gov.lk/",
       "source": "http://usda.gov.lk/",
-      "observed_at": "2026-12-09T06:44:10.034302+05:30"
+      "observed_at": "2026-12-10T06:48:45.556689+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 3: timed out",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://usda.gov.lk/",
       "source": "https://usda.gov.lk/",
-      "observed_at": "2026-12-09T06:44:10.034305+05:30"
+      "observed_at": "2026-12-10T06:48:45.556693+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 4: timed out",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://usda.gov.lk/",
       "source": "http://usda.gov.lk/",
-      "observed_at": "2026-12-09T06:44:10.034308+05:30"
+      "observed_at": "2026-12-10T06:48:45.556696+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://usda.gov.lk/home-2/",
+      "source": "https://usda.gov.lk/index.php/home-2/",
+      "observed_at": "2026-12-10T06:48:45.556699+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://usda.gov.lk/contact-us-2/",
+      "source": "https://usda.gov.lk/contact-us-2/",
+      "observed_at": "2026-12-10T06:48:45.556702+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://usda.gov.lk/who-we-are/",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "observed_at": "2026-12-10T06:48:45.556704+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://usda.gov.lk/project/",
+      "source": "https://usda.gov.lk/project/",
+      "observed_at": "2026-12-10T06:48:45.556707+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://usda.gov.lk/social-development-programme/",
+      "source": "https://usda.gov.lk/social-development-programme/",
+      "observed_at": "2026-12-10T06:48:45.556709+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://usda.gov.lk/news-release/",
+      "source": "https://usda.gov.lk/news-release/",
+      "observed_at": "2026-12-10T06:48:45.556712+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://usda.gov.lk/photos-gallery/",
+      "source": "https://usda.gov.lk/photos-gallery/",
+      "observed_at": "2026-12-10T06:48:45.556715+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://usda.gov.lk/video-gallery/",
+      "source": "https://usda.gov.lk/video-gallery/",
+      "observed_at": "2026-12-10T06:48:45.556718+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://usda.gov.lk/events/",
+      "source": "https://usda.gov.lk/events/",
+      "observed_at": "2026-12-10T06:48:45.556720+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://usda.gov.lk/registration-of-suppliers/",
+      "source": "https://usda.gov.lk/registration-of-suppliers/",
+      "observed_at": "2026-12-10T06:48:45.556723+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112865215 ",
+      "source": "https://usda.gov.lk/home-2/",
+      "data": {
+        "value": "+94112865215 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: CONTACT US 9th Floor, Stage I, Sethsiripaya, Battaramulla, Colombo, Sri Lanka",
+      "source": "https://usda.gov.lk/home-2/",
+      "data": {
+        "value": "CONTACT US 9th Floor, Stage I, Sethsiripaya, Battaramulla, Colombo, Sri Lanka"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112-865215 ",
+      "source": "https://usda.gov.lk/contact-us-2/",
+      "data": {
+        "value": "0112-865215 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112-865215 (",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "0112-865215 ("
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 3037950 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "071 3037950 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 0707809 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "071 0707809 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 3749367 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "071 3749367 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 9742149 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "078 9742149 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 076 3201841 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "076 3201841 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 077 8608486 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "077 8608486 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 4445981 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "071 4445981 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 4485637 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "071 4485637 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 6037427 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "071 6037427 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 077 0101997 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "077 0101997 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 6774901 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "071 6774901 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 077 4972245 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "077 4972245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 077 0102001 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "077 0102001 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 077 5040798 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "077 5040798 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112-865215 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "0112-865215 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 865215 (",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "0112 865215 ("
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112-872282 ",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "0112-872282 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://usda.gov.lk/who-we-are/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112865215 ",
+      "source": "https://usda.gov.lk/project/",
+      "data": {
+        "value": "+94112865215 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Development Authority, 9th Floor, Stage I, Sethsiripaya, Battaramulla, Colombo, Sri Lanka",
+      "source": "https://usda.gov.lk/project/",
+      "data": {
+        "value": "Development Authority, 9th Floor, Stage I, Sethsiripaya, Battaramulla, Colombo, Sri Lanka"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112-865215 ",
+      "source": "https://usda.gov.lk/social-development-programme/",
+      "data": {
+        "value": "0112-865215 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 2 71 2 71 71 1",
+      "source": "https://usda.gov.lk/social-development-programme/",
+      "data": {
+        "value": "0 2 71 2 71 71 1"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://usda.gov.lk/social-development-programme/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://usda.gov.lk/social-development-programme/",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://usda.gov.lk/social-development-programme/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112-865215 ",
+      "source": "https://usda.gov.lk/news-release/",
+      "data": {
+        "value": "0112-865215 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://usda.gov.lk/news-release/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112-865215 ",
+      "source": "https://usda.gov.lk/photos-gallery/",
+      "data": {
+        "value": "0112-865215 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112-865215 ",
+      "source": "https://usda.gov.lk/video-gallery/",
+      "data": {
+        "value": "0112-865215 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0679295232",
+      "source": "https://usda.gov.lk/events/",
+      "data": {
+        "value": "0679295232"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112-865215 ",
+      "source": "https://usda.gov.lk/events/",
+      "data": {
+        "value": "0112-865215 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0281336553",
+      "source": "https://usda.gov.lk/events/",
+      "data": {
+        "value": "0281336553"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://usda.gov.lk/events/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112-865215 ",
+      "source": "https://usda.gov.lk/registration-of-suppliers/",
+      "data": {
+        "value": "0112-865215 "
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 48015 visible characters across 14 pages",
+      "source": "https://usda.gov.lk/"
     }
   ],
   "observations": [
@@ -85,49 +504,230 @@
     },
     {
       "host": "usda.gov.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "timed out"
+      "status": "valid",
+      "expires_at": "2027-02-26T17:29:20+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://usda.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1311,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://usda.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/",
+      "redirects": [
+        "https://usda.gov.lk/"
+      ],
+      "elapsed_ms": 1227,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "https://usda.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1231,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://usda.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/",
+      "redirects": [
+        "https://usda.gov.lk/"
+      ],
+      "elapsed_ms": 1001,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://usda.gov.lk/index.php/home-2/",
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/home-2/",
+      "redirects": [
+        "https://usda.gov.lk/home-2/"
+      ],
+      "elapsed_ms": 1276,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://usda.gov.lk/contact-us-2/",
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/contact-us-2/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1011,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://usda.gov.lk/who-we-are/",
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/who-we-are/",
+      "redirects": [],
+      "elapsed_ms": 999,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://usda.gov.lk/project/",
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/project/",
+      "redirects": [],
+      "elapsed_ms": 1262,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://usda.gov.lk/social-development-programme/",
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/social-development-programme/",
+      "redirects": [],
+      "elapsed_ms": 1128,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://usda.gov.lk/news-release/",
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/news-release/",
+      "redirects": [],
+      "elapsed_ms": 1084,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://usda.gov.lk/photos-gallery/",
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/photos-gallery/",
+      "redirects": [],
+      "elapsed_ms": 1295,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://usda.gov.lk/video-gallery/",
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/video-gallery/",
+      "redirects": [],
+      "elapsed_ms": 1268,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://usda.gov.lk/events/",
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/events/",
+      "redirects": [],
+      "elapsed_ms": 1255,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://usda.gov.lk/registration-of-suppliers/",
+      "status_code": 200,
+      "final_url": "https://usda.gov.lk/registration-of-suppliers/",
+      "redirects": [],
+      "elapsed_ms": 1249,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://usda.gov.lk/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-01-9426f5efdeee.html",
+      "sha256": "9426f5efdeee6752f9634123e2b25a127b69d7d3fca07bfddd7e7da9cd55beae",
+      "bytes": 208175
+    },
+    {
+      "url": "https://usda.gov.lk/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-02-9426f5efdeee.html",
+      "sha256": "9426f5efdeee6752f9634123e2b25a127b69d7d3fca07bfddd7e7da9cd55beae",
+      "bytes": 208175
+    },
+    {
+      "url": "https://usda.gov.lk/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-03-9426f5efdeee.html",
+      "sha256": "9426f5efdeee6752f9634123e2b25a127b69d7d3fca07bfddd7e7da9cd55beae",
+      "bytes": 208175
+    },
+    {
+      "url": "https://usda.gov.lk/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-04-9426f5efdeee.html",
+      "sha256": "9426f5efdeee6752f9634123e2b25a127b69d7d3fca07bfddd7e7da9cd55beae",
+      "bytes": 208175
+    },
+    {
+      "url": "https://usda.gov.lk/home-2/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-05-ac736947464c.html",
+      "sha256": "ac736947464c924aed731dafa76f9bac2496161a0dacd04cd0ccae8b8911f344",
+      "bytes": 266932
+    },
+    {
+      "url": "https://usda.gov.lk/contact-us-2/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-06-114ae3852ae0.html",
+      "sha256": "114ae3852ae02b3d4b22fe039e53fc950cf9015b64928d71126df7179a40d901",
+      "bytes": 230299
+    },
+    {
+      "url": "https://usda.gov.lk/who-we-are/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-07-0667973c5df4.html",
+      "sha256": "0667973c5df454bdb6536dc30b754f863eec79b21ae13d185e4d1d99f6bcbd47",
+      "bytes": 258140
+    },
+    {
+      "url": "https://usda.gov.lk/project/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-08-7f61db3e409a.html",
+      "sha256": "7f61db3e409af78e1c0e6f205c558573d3c27d31f2f951edd4c7a3b5cf06e595",
+      "bytes": 282686
+    },
+    {
+      "url": "https://usda.gov.lk/social-development-programme/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-09-2874e9467a3b.html",
+      "sha256": "2874e9467a3b30f6e9a3081a8c7b5a7c4a94a1f2a7ddabcd01614a970cbd5dfe",
+      "bytes": 371101
+    },
+    {
+      "url": "https://usda.gov.lk/news-release/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-10-ef61f0bd93d5.html",
+      "sha256": "ef61f0bd93d5fbdb00f9046300cc0f16e2f395b59c19f9147a8a9b848f24560a",
+      "bytes": 285855
+    },
+    {
+      "url": "https://usda.gov.lk/photos-gallery/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-11-66f6fade95b7.html",
+      "sha256": "66f6fade95b7abd15ad2c0b338090e691e7db3c5f21cd6b7198b372c2d177ccd",
+      "bytes": 239869
+    },
+    {
+      "url": "https://usda.gov.lk/video-gallery/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-12-c3c7e11ba6d7.html",
+      "sha256": "c3c7e11ba6d74ea1d6a2452654dc91ae79385cf7551255f79f057324790cbe3c",
+      "bytes": 236540
+    },
+    {
+      "url": "https://usda.gov.lk/events/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-13-c85063cd7d7d.html",
+      "sha256": "c85063cd7d7d6deb8a28b818a1b3913fb68703b58ad2136247f532704df65f34",
+      "bytes": 815613
+    },
+    {
+      "url": "https://usda.gov.lk/registration-of-suppliers/",
+      "path": "audit.output/usda.gov.lk/20261210.0648/snapshots/page-14-416317f3766f.html",
+      "sha256": "416317f3766ff7d290f93cfcb3c3d9b692c17b638de0721ba3cba48be46f48da",
+      "bytes": 230554
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -141,8 +741,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -154,56 +754,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
@@ -211,9 +811,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No email evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: CONTACT US 9th Floor, Stage I, Sethsiripaya, Battaramulla, Colombo, Sri Lanka"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No email evidence found"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
@@ -241,7 +860,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.41.210.136",
+    "egress_ip": "48.217.147.170",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

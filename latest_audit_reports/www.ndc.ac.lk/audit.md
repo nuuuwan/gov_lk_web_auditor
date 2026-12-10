@@ -1,8 +1,8 @@
 # Website Audit: http://www.ndc.ac.lk/
 
-- Completed: 2026-12-09 05:58
+- Completed: 2026-12-10 06:02
 - Overall result: ⚫ Level 0
-- Vantage: 3.41.210.136 (US, github-actions)
+- Vantage: 48.217.147.170 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

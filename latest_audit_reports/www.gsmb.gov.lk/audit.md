@@ -1,8 +1,8 @@
 # Website Audit: https://www.gsmb.gov.lk/
 
-- Completed: 2026-12-09 06:27
+- Completed: 2026-12-10 06:31
 - Overall result: 🟠 Level 2
-- Vantage: 3.41.210.136 (US, github-actions)
+- Vantage: 48.217.147.170 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

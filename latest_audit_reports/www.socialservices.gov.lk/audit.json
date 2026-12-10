@@ -1,24 +1,23 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "861e1e33-4b61-47aa-bd84-a4a6564c04bc",
+  "audit_id": "b0e2e49b-e39e-4c59-b957-fdb47ba16b79",
   "url": "https://www.socialservices.gov.lk/",
   "normalized_url": "https://www.socialservices.gov.lk/",
-  "started_at": "2026-12-09T06:35:24.953666+05:30",
-  "completed_at": "2026-12-09T06:35:43.039229+05:30",
+  "started_at": "2026-12-10T06:40:01.616191+05:30",
+  "completed_at": "2026-12-10T06:42:14.025884+05:30",
   "result": {
-    "status": "pass",
-    "confidence": 1.0,
+    "status": "inconclusive",
+    "confidence": 0.5,
     "reasons": [
-      "dns_resolves: Public DNS resolved",
-      "domain_not_parked: No parked-domain marker found",
-      "site_not_defaced: No defacement marker found",
-      "content_relevant: No unrelated-content marker found",
-      "hosting_configured: No generic-hosting marker found",
-      "http_available: HTTP probes did not all fail",
-      "redirect_related: No unrelated redirect found",
-      "tls_browser_trusted: No browser-blocking TLS error found",
-      "tls_not_expired: TLS certificate valid",
-      "tls_hostname_matches: TLS certificate valid"
+      "domain_not_parked: No usable page was inspected",
+      "site_not_defaced: No usable page was inspected",
+      "content_relevant: No usable page was inspected",
+      "hosting_configured: No usable page was inspected",
+      "http_available: An HTTP probe was transient",
+      "redirect_related: No redirect result was available",
+      "tls_browser_trusted: Browser TLS check did not complete",
+      "tls_not_expired: timed out",
+      "tls_hostname_matches: timed out"
     ]
   },
   "evidence": [
@@ -26,1113 +25,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-09T06:35:25.265418+05:30"
+      "observed_at": "2026-12-10T06:40:01.886690+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-09T06:35:25.265437+05:30"
+      "observed_at": "2026-12-10T06:40:01.886707+05:30"
     },
     {
       "check": "tls",
-      "status": "pass",
-      "detail": "TLS certificate valid",
-      "observed_at": "2026-12-09T06:35:25.271407+05:30"
+      "status": "error",
+      "detail": "timed out",
+      "observed_at": "2026-12-10T06:40:12.139682+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 1: HTTP 200 at https://www.socialservices.gov.lk/",
+      "status": "error",
+      "detail": "Probe 1: timed out",
       "source": "https://www.socialservices.gov.lk/",
-      "observed_at": "2026-12-09T06:35:42.137734+05:30"
+      "observed_at": "2026-12-10T06:42:14.015410+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at https://www.socialservices.gov.lk/",
+      "status": "error",
+      "detail": "Probe 2: timed out",
       "source": "http://www.socialservices.gov.lk/",
-      "observed_at": "2026-12-09T06:35:42.137753+05:30"
+      "observed_at": "2026-12-10T06:42:14.015435+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://www.socialservices.gov.lk/",
+      "status": "error",
+      "detail": "Probe 3: timed out",
       "source": "https://www.socialservices.gov.lk/",
-      "observed_at": "2026-12-09T06:35:42.137756+05:30"
+      "observed_at": "2026-12-10T06:42:14.015441+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at https://www.socialservices.gov.lk/",
+      "status": "error",
+      "detail": "Probe 4: timed out",
       "source": "http://www.socialservices.gov.lk/",
-      "observed_at": "2026-12-09T06:35:42.137759+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 5: HTTP 200 at https://www.socialservices.gov.lk/web/index.php?lang=si",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=si",
-      "observed_at": "2026-12-09T06:35:42.137761+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 6: HTTP 200 at https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "observed_at": "2026-12-09T06:35:42.137764+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 7: HTTP 200 at https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "observed_at": "2026-12-09T06:35:42.137766+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 8: HTTP 200 at https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "observed_at": "2026-12-09T06:35:42.137768+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 9: HTTP 200 at https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/Annual-Transfer_Social-Services-Officers.pdf",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/Annual-Transfer_Social-Services-Officers.pdf",
-      "observed_at": "2026-12-09T06:35:42.137770+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 10: HTTP 200 at https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "source": "https://www.socialservices.gov.lk/web/index.php",
-      "observed_at": "2026-12-09T06:35:42.137772+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 11: HTTP 200 at https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "observed_at": "2026-12-09T06:35:42.137774+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 12: HTTP 200 at https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "observed_at": "2026-12-09T06:35:42.137776+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 13: HTTP 200 at https://www.socialservices.gov.lk/web/index.php?option=com_users&view=login&Itemid=199&lang=si",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_users&view=login&Itemid=199&lang=si",
-      "observed_at": "2026-12-09T06:35:42.137778+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 14: HTTP 200 at https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "observed_at": "2026-12-09T06:35:42.137781+05:30"
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://www.socialservices.gov.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://www.socialservices.gov.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://www.socialservices.gov.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://www.socialservices.gov.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 053 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 187 053 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 059 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 187 059 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112186275 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "0112186275 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 058 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 187 058 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 179 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 186 179 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112187050 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "0112187050 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 279 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 186 279 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 040 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 187 040 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 053 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 187 053 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 059 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 187 059 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112186275 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "0112186275 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 179 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 186 179 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 058 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 187 058 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112187050 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "0112187050 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 279 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 186 279 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 040 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 187 040 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 026 -... 15.10.202",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "026 -... 15.10.202"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 053 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 053 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 059 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 059 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112186275 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "0112186275 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 058 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 058 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 179 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 186 179 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112187050 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "0112187050 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 279 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 186 279 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 040 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 040 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: itadmin@socialservices.gov.lk",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "itadmin@socialservices.gov.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: director@socialservices.gov.lk",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "director@socialservices.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "published_update_date",
-      "status": "pass",
-      "detail": "Published published update date: 27 November 2026",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "27 November 2026"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000293303 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000293303 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000293434 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000293434 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000440608 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000440608 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000561596 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000561596 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000561703 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000561703 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000139510 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000139510 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000440715 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000440715 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000000256 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000000256 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000142387 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000142387 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000000022 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000000022 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000660262 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000660262 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000142222 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000142222 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000293541 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000293541 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000440806 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000440806 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000142492 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000142492 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000293632 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000293632 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000142257 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000142257 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000000345 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000000345 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000142583 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000142583 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000000152 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000000152 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000660102 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000660102 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0230911081",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0230911081"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000561794 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000561794 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000561465 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000561465 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000660212 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000660212 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0 26 0000000",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0 26 0000000"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0000440477 ",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "0000440477 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 053 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 053 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 059 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 059 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112186275 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "0112186275 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 058 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 058 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 179 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 186 179 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112187050 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "0112187050 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 279 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 186 279 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 040 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 040 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: itadmin@socialservices.gov.lk",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "itadmin@socialservices.gov.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: director@socialservices.gov.lk",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "director@socialservices.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "published_update_date",
-      "status": "pass",
-      "detail": "Published published update date: 27 November 2026",
-      "source": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "27 November 2026"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 053 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "data": {
-        "value": "+94 112 187 053 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 059 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "data": {
-        "value": "+94 112 187 059 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112186275 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "data": {
-        "value": "0112186275 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 179 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "data": {
-        "value": "+94 112 186 179 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 058 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "data": {
-        "value": "+94 112 187 058 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112187050 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "data": {
-        "value": "0112187050 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 279 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "data": {
-        "value": "+94 112 186 279 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 040 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "data": {
-        "value": "+94 112 187 040 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 026 -... 15.10.202",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "data": {
-        "value": "026 -... 15.10.202"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 053 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "+94 112 187 053 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 059 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "+94 112 187 059 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112186275 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "0112186275 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 058 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "+94 112 187 058 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 179 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "+94 112 186 179 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112187050 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "0112187050 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 279 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "+94 112 186 279 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 040 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "+94 112 187 040 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: itadmin@socialservices.gov.lk",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "itadmin@socialservices.gov.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: director@socialservices.gov.lk",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "director@socialservices.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "published_update_date",
-      "status": "pass",
-      "detail": "Published published update date: 27 November 2026",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "27 November 2026"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0123456789",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_users&view=login&Itemid=199&lang=si",
-      "data": {
-        "value": "0123456789"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112186275 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_users&view=login&Itemid=199&lang=si",
-      "data": {
-        "value": "0112186275 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112187050 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_users&view=login&Itemid=199&lang=si",
-      "data": {
-        "value": "0112187050 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 053 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "+94 112 187 053 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 059 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "+94 112 187 059 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112186275 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "0112186275 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 058 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "+94 112 187 058 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 179 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "+94 112 186 179 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112187050 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "0112187050 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 279 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "+94 112 186 279 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 040 ",
-      "source": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "+94 112 187 040 "
-      }
-    },
-    {
-      "check": "page_text",
-      "status": "pass",
-      "detail": "Substantive page content: 514672 visible characters across 14 pages",
-      "source": "https://www.socialservices.gov.lk/"
+      "observed_at": "2026-12-10T06:42:14.015446+05:30"
     }
   ],
   "observations": [
@@ -1152,230 +85,49 @@
     },
     {
       "host": "www.socialservices.gov.lk",
-      "status": "valid",
-      "expires_at": "2027-03-09T01:40:10+05:30",
-      "hostname_valid": true,
-      "detail": "TLS certificate valid"
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "timed out"
     },
     {
       "url": "https://www.socialservices.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 10,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://www.socialservices.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/",
-      "redirects": [
-        "https://www.socialservices.gov.lk/"
-      ],
-      "elapsed_ms": 13,
-      "content_type": "text/html",
-      "error": null
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "https://www.socialservices.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 11,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://www.socialservices.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/",
-      "redirects": [
-        "https://www.socialservices.gov.lk/"
-      ],
-      "elapsed_ms": 34,
-      "content_type": "text/html",
-      "error": null
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?lang=si",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/web/index.php?lang=si",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 1019,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "redirects": [],
-      "elapsed_ms": 616,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "redirects": [],
-      "elapsed_ms": 688,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "redirects": [],
-      "elapsed_ms": 27,
-      "content_type": "application/pdf",
-      "error": null
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/Annual-Transfer_Social-Services-Officers.pdf",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/Annual-Transfer_Social-Services-Officers.pdf",
-      "redirects": [],
-      "elapsed_ms": 26,
-      "content_type": "application/pdf",
-      "error": null
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "redirects": [
-        "https://www.socialservices.gov.lk/web/index.php?lang=en"
-      ],
-      "elapsed_ms": 859,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "redirects": [],
-      "elapsed_ms": 638,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "redirects": [],
-      "elapsed_ms": 715,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?option=com_users&view=login&Itemid=199&lang=si",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/web/index.php?option=com_users&view=login&Itemid=199&lang=si",
-      "redirects": [],
-      "elapsed_ms": 278,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "status_code": 200,
-      "final_url": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "redirects": [],
-      "elapsed_ms": 802,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     }
   ],
-  "snapshots": [
-    {
-      "url": "https://www.socialservices.gov.lk/",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-01-6d9ba78f1a24.html",
-      "sha256": "6d9ba78f1a241f9351f603e9870073b26f9d46c3745577072a74584fc9ca782b",
-      "bytes": 4532
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-02-6d9ba78f1a24.html",
-      "sha256": "6d9ba78f1a241f9351f603e9870073b26f9d46c3745577072a74584fc9ca782b",
-      "bytes": 4532
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-03-6d9ba78f1a24.html",
-      "sha256": "6d9ba78f1a241f9351f603e9870073b26f9d46c3745577072a74584fc9ca782b",
-      "bytes": 4532
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-04-6d9ba78f1a24.html",
-      "sha256": "6d9ba78f1a241f9351f603e9870073b26f9d46c3745577072a74584fc9ca782b",
-      "bytes": 4532
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?lang=si",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-05-827dfa3f9699.html",
-      "sha256": "827dfa3f9699d5f6318551f5d94691a02a5d5fc199d5840d4a5026deed786845",
-      "bytes": 102504
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?lang=ta",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-06-c2ca95619284.html",
-      "sha256": "c2ca95619284cce042167905a2b14f687940349c975a0a9d1257d05e411994fc",
-      "bytes": 106252
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-07-edde31964fb0.html",
-      "sha256": "edde31964fb0db72323a67ab9a6737ae12067858e569fb78a4fe4958dcf19059",
-      "bytes": 95102
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/DEPARTMENT-OF-SOCIAL-SERVICES_TRANSFER_ATTENDENT.pdf",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-08-92735e0856d7.html",
-      "sha256": "92735e0856d7d906d38ddb746562fd33651eeb62b13825d2d721e8d85cb9f9d6",
-      "bytes": 1190058
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/images/AnnualTransfer2024/Annual-Transfer_Social-Services-Officers.pdf",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-09-6c59a50aa7a4.html",
-      "sha256": "6c59a50aa7a4d1386ea8a698caac3414213cff2661d4c896a60c014fc864d3c6",
-      "bytes": 1775602
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?lang=en",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-10-ed8789ce39ff.html",
-      "sha256": "ed8789ce39ff16fa8233ecfe674e2a5916573cb1c1c5401ba1a02a1b8ca2d4b9",
-      "bytes": 95102
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=ta",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-11-ff9978b53675.html",
-      "sha256": "ff9978b5367536960ebe6a9640cd10935a19316f3eae7ed8f28de3022da1bab8",
-      "bytes": 106482
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-12-dc4f514bc75c.html",
-      "sha256": "dc4f514bc75c0b232566c042ba55cca01d2a2f8edd04ea5c407e55601a394299",
-      "bytes": 95376
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?option=com_users&view=login&Itemid=199&lang=si",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-13-fe405dffd517.html",
-      "sha256": "fe405dffd517f35a4db4f04557fcf89e4fe7bd19a43939fdbe6bb691353aea2c",
-      "bytes": 58397
-    },
-    {
-      "url": "https://www.socialservices.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "path": "audit.output/www.socialservices.gov.lk/20261209.0635/snapshots/page-14-a58795da12b9.html",
-      "sha256": "a58795da12b983fe5c0bbbd2a879d242a46c0a5efe815b78eae86dea8430c135",
-      "bytes": 102734
-    }
-  ],
+  "snapshots": [],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -1389,8 +141,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "pass",
-      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
+      "status": "inconclusive",
+      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
       "executed": true,
       "checks": [
         {
@@ -1402,56 +154,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "pass",
-          "reason": "No parked-domain marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "pass",
-          "reason": "No defacement marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated-content marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "pass",
-          "reason": "No generic-hosting marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "pass",
-          "reason": "No browser-blocking TLS error found"
+          "status": "inconclusive",
+          "reason": "Browser TLS check did not complete"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         }
       ]
     },
@@ -1459,28 +211,9 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "No passing postal address evidence found",
-      "executed": true,
-      "checks": [
-        {
-          "name": "postal_address",
-          "level": 2,
-          "status": "inconclusive",
-          "reason": "No passing postal address evidence found"
-        },
-        {
-          "name": "reachable_contacts",
-          "level": 2,
-          "status": "pass",
-          "reason": "Phone: +94 112 187 053 (37 phone numbers found); Email: itadmin@socialservices.gov.lk (2 email addresses found)"
-        },
-        {
-          "name": "named_responsibility",
-          "level": 2,
-          "status": "pass",
-          "reason": "Published named responsibility: department"
-        }
-      ]
+      "reason": "Not run because Level 1 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 3,
@@ -1508,7 +241,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.41.210.136",
+    "egress_ip": "48.217.147.170",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

@@ -1,23 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "9b143884-360d-43a1-91e6-dad1120d002e",
+  "audit_id": "2042da29-0290-4692-9976-c7bb53ffdabf",
   "url": "https://ovdc.lk/",
   "normalized_url": "https://ovdc.lk/",
-  "started_at": "2026-12-09T06:25:47.924110+05:30",
-  "completed_at": "2026-12-09T06:30:08.210516+05:30",
+  "started_at": "2026-12-10T06:30:44.662874+05:30",
+  "completed_at": "2026-12-10T06:31:12.723692+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: An HTTP probe was transient",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: [Errno 101] Network is unreachable",
-      "tls_hostname_matches: [Errno 101] Network is unreachable"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -25,57 +26,1609 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-09T06:25:47.967636+05:30"
+      "observed_at": "2026-12-10T06:30:46.254301+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-09T06:25:47.967648+05:30"
+      "observed_at": "2026-12-10T06:30:46.254321+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "[Errno 101] Network is unreachable",
-      "observed_at": "2026-12-09T06:26:07.988763+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-10T06:30:47.526488+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: [Errno 101] Network is unreachable",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://ovdc.lk/",
       "source": "https://ovdc.lk/",
-      "observed_at": "2026-12-09T06:30:08.210346+05:30"
+      "observed_at": "2026-12-10T06:31:09.541257+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 2: [Errno 101] Network is unreachable",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://ovdc.lk/",
       "source": "http://ovdc.lk/",
-      "observed_at": "2026-12-09T06:30:08.210370+05:30"
+      "observed_at": "2026-12-10T06:31:09.541276+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 3: [Errno 101] Network is unreachable",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://ovdc.lk/",
       "source": "https://ovdc.lk/",
-      "observed_at": "2026-12-09T06:30:08.210373+05:30"
+      "observed_at": "2026-12-10T06:31:09.541280+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 4: [Errno 101] Network is unreachable",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://ovdc.lk/",
       "source": "http://ovdc.lk/",
-      "observed_at": "2026-12-09T06:30:08.210376+05:30"
+      "observed_at": "2026-12-10T06:31:09.541283+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://ovdc.lk/services/",
+      "source": "https://ovdc.lk/services/",
+      "observed_at": "2026-12-10T06:31:09.541286+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://ovdc.lk/contact-us/",
+      "source": "https://ovdc.lk/contact-us/",
+      "observed_at": "2026-12-10T06:31:09.541288+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://ovdc.lk/services/",
+      "source": "https://ovdc.lk/index.php/services/",
+      "observed_at": "2026-12-10T06:31:09.541291+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://ovdc.lk/about-us/",
+      "source": "https://ovdc.lk/about-us/",
+      "observed_at": "2026-12-10T06:31:09.541294+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://ovdc.lk/projects/",
+      "source": "https://ovdc.lk/projects/",
+      "observed_at": "2026-12-10T06:31:09.541297+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://ovdc.lk/projects/",
+      "source": "https://ovdc.lk/index.php/projects/",
+      "observed_at": "2026-12-10T06:31:09.541299+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://ovdc.lk/news-events/",
+      "source": "https://ovdc.lk/news-events/",
+      "observed_at": "2026-12-10T06:31:09.541302+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://ovdc.lk/public_information/",
+      "source": "https://ovdc.lk/public_information/",
+      "observed_at": "2026-12-10T06:31:09.541305+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://ovdc.lk/careers/",
+      "source": "https://ovdc.lk/careers/",
+      "observed_at": "2026-12-10T06:31:09.541307+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://ovdc.lk/about-us/",
+      "source": "https://ovdc.lk/index.php/about-us/",
+      "observed_at": "2026-12-10T06:31:09.541310+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: { margin: 0 0 8px 0; font-size: 13px; color: #666; line-height: 1.5; } .map-info-window .description { margin: 0; font-s",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "{ margin: 0 0 8px 0; font-size: 13px; color: #666; line-height: 1.5; } .map-info-window .description { margin: 0; font-s"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: { margin: 0 0 8px 0; font-size: 13px; color: #666; line-height: 1.5; } .map-info-window .description { margin: 0; font-s",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "{ margin: 0 0 8px 0; font-size: 13px; color: #666; line-height: 1.5; } .map-info-window .description { margin: 0; font-s"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: { margin: 0 0 8px 0; font-size: 13px; color: #666; line-height: 1.5; } .map-info-window .description { margin: 0; font-s",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "{ margin: 0 0 8px 0; font-size: 13px; color: #666; line-height: 1.5; } .map-info-window .description { margin: 0; font-s"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: { margin: 0 0 8px 0; font-size: 13px; color: #666; line-height: 1.5; } .map-info-window .description { margin: 0; font-s",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "{ margin: 0 0 8px 0; font-size: 13px; color: #666; line-height: 1.5; } .map-info-window .description { margin: 0; font-s"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ovdc.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: is not allowed.\",\"val_number\":\"Please enter a valid number.\",\"val_number_positive\":\"Please enter a valid positive number",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "is not allowed.\",\"val_number\":\"Please enter a valid number.\",\"val_number_positive\":\"Please enter a valid positive number"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/contact-us/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/contact-us/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/contact-us/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/contact-us/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/contact-us/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/contact-us/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/contact-us/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/contact-us/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/contact-us/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/contact-us/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: is not allowed.\",\"val_number\":\"Please enter a valid number.\",\"val_number_positive\":\"Please enter a valid positive number",
+      "source": "https://ovdc.lk/contact-us/",
+      "data": {
+        "value": "is not allowed.\",\"val_number\":\"Please enter a valid number.\",\"val_number_positive\":\"Please enter a valid positive number"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: is not allowed.\",\"val_number\":\"Please enter a valid number.\",\"val_number_positive\":\"Please enter a valid positive number",
+      "source": "https://ovdc.lk/services/",
+      "data": {
+        "value": "is not allowed.\",\"val_number\":\"Please enter a valid number.\",\"val_number_positive\":\"Please enter a valid positive number"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: is not allowed.\",\"val_number\":\"Please enter a valid number.\",\"val_number_positive\":\"Please enter a valid positive number",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "is not allowed.\",\"val_number\":\"Please enter a valid number.\",\"val_number_positive\":\"Please enter a valid positive number"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: circular",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "circular"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: is not allowed.\",\"val_number\":\"Please enter a valid number.\",\"val_number_positive\":\"Please enter a valid positive number",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "is not allowed.\",\"val_number\":\"Please enter a valid number.\",\"val_number_positive\":\"Please enter a valid positive number"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: circular",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "circular"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://ovdc.lk/projects/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/news-events/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112058090",
+      "source": "https://ovdc.lk/news-events/",
+      "data": {
+        "value": "0112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0776210466 ",
+      "source": "https://ovdc.lk/news-events/",
+      "data": {
+        "value": "0776210466 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/news-events/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/news-events/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/news-events/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/news-events/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/news-events/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/news-events/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/news-events/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/news-events/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/news-events/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/public_information/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/public_information/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/public_information/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/public_information/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/public_information/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/public_information/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/public_information/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/public_information/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/public_information/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/public_information/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ovdc.lk/public_information/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/careers/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/careers/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/careers/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/careers/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/careers/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/careers/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/careers/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/careers/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/careers/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/careers/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 8090 ",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "+94 11 205 8090 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 20 58 260 ",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "+94 11 20 58 260 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 94112058090",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "94112058090"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 88 ",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "+94 70 499 11 88 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 499 11 77 ",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "+94 70 499 11 77 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 7496 ",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "+94 11 250 7496 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0007844837",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "0007844837"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ovdc123@sltnet.lk",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "ovdc123@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ovdc.lk",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "info@ovdc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: marketing@ovdc.lk",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "marketing@ovdc.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://ovdc.lk/about-us/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 8221 visible characters across 14 pages",
+      "source": "https://ovdc.lk/"
     }
   ],
   "observations": [
     {
       "host": "ovdc.lk",
       "addresses": [
-        "217.65.159.162",
-        "2a02:4780:42:7c46:16fd:8c56:c75c:4ed8",
-        "2a02:4780:80:e813:d223:93c5:c913:5f29",
-        "92.113.16.33"
+        "217.65.159.254",
+        "2a02:4780:43:6c81:e44f:489d:1999:5e6",
+        "2a02:4780:80:c14c:a8f7:5727:d7d:80cb",
+        "92.113.16.36"
       ],
       "status": "resolved",
       "detail": "Public DNS resolved"
@@ -88,49 +1641,234 @@
     },
     {
       "host": "ovdc.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "[Errno 101] Network is unreachable"
+      "status": "valid",
+      "expires_at": "2027-01-14T14:05:28+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://ovdc.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 101] Network is unreachable"
+      "elapsed_ms": 1024,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://ovdc.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 101] Network is unreachable"
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/",
+      "redirects": [
+        "https://ovdc.lk/"
+      ],
+      "elapsed_ms": 483,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "https://ovdc.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 101] Network is unreachable"
+      "elapsed_ms": 447,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://ovdc.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/",
+      "redirects": [
+        "https://ovdc.lk/"
+      ],
+      "elapsed_ms": 434,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ovdc.lk/services/",
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/services/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 101] Network is unreachable"
+      "elapsed_ms": 3576,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ovdc.lk/contact-us/",
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/contact-us/",
+      "redirects": [],
+      "elapsed_ms": 574,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ovdc.lk/index.php/services/",
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/services/",
+      "redirects": [
+        "https://ovdc.lk/services/"
+      ],
+      "elapsed_ms": 546,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ovdc.lk/about-us/",
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/about-us/",
+      "redirects": [],
+      "elapsed_ms": 586,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ovdc.lk/projects/",
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/projects/",
+      "redirects": [],
+      "elapsed_ms": 549,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ovdc.lk/index.php/projects/",
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/projects/",
+      "redirects": [
+        "https://ovdc.lk/projects/"
+      ],
+      "elapsed_ms": 414,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ovdc.lk/news-events/",
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/news-events/",
+      "redirects": [],
+      "elapsed_ms": 535,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ovdc.lk/public_information/",
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/public_information/",
+      "redirects": [],
+      "elapsed_ms": 565,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ovdc.lk/careers/",
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/careers/",
+      "redirects": [],
+      "elapsed_ms": 406,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ovdc.lk/index.php/about-us/",
+      "status_code": 200,
+      "final_url": "https://ovdc.lk/about-us/",
+      "redirects": [
+        "https://ovdc.lk/about-us/"
+      ],
+      "elapsed_ms": 407,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://ovdc.lk/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-01-aefac1dac059.html",
+      "sha256": "aefac1dac05937503b61e56ab866da16fb03a097a84eb44ba258ec5e5257d019",
+      "bytes": 362550
+    },
+    {
+      "url": "https://ovdc.lk/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-02-aefac1dac059.html",
+      "sha256": "aefac1dac05937503b61e56ab866da16fb03a097a84eb44ba258ec5e5257d019",
+      "bytes": 362550
+    },
+    {
+      "url": "https://ovdc.lk/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-03-aefac1dac059.html",
+      "sha256": "aefac1dac05937503b61e56ab866da16fb03a097a84eb44ba258ec5e5257d019",
+      "bytes": 362550
+    },
+    {
+      "url": "https://ovdc.lk/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-04-aefac1dac059.html",
+      "sha256": "aefac1dac05937503b61e56ab866da16fb03a097a84eb44ba258ec5e5257d019",
+      "bytes": 362550
+    },
+    {
+      "url": "https://ovdc.lk/services/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-05-126c6381bc41.html",
+      "sha256": "126c6381bc412efcb0411e460270b6501019849036c2ce0cc5697ef6c9aacc2f",
+      "bytes": 266555
+    },
+    {
+      "url": "https://ovdc.lk/contact-us/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-06-e00b0c1c1bd8.html",
+      "sha256": "e00b0c1c1bd82bf1eb0c261c370b1543a197fd053819403335eff963ec15f688",
+      "bytes": 200926
+    },
+    {
+      "url": "https://ovdc.lk/services/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-07-126c6381bc41.html",
+      "sha256": "126c6381bc412efcb0411e460270b6501019849036c2ce0cc5697ef6c9aacc2f",
+      "bytes": 266555
+    },
+    {
+      "url": "https://ovdc.lk/about-us/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-08-a1822dcd35f9.html",
+      "sha256": "a1822dcd35f9ef572571d636c10cdc0d84d7388ed97b4bbba618c02b7d75b9ed",
+      "bytes": 304717
+    },
+    {
+      "url": "https://ovdc.lk/projects/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-09-cdcae3cff22f.html",
+      "sha256": "cdcae3cff22f93f76b506a0df47db5eee2d7ce0785d6b0133c6cffdb473712b6",
+      "bytes": 315635
+    },
+    {
+      "url": "https://ovdc.lk/projects/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-10-cdcae3cff22f.html",
+      "sha256": "cdcae3cff22f93f76b506a0df47db5eee2d7ce0785d6b0133c6cffdb473712b6",
+      "bytes": 315635
+    },
+    {
+      "url": "https://ovdc.lk/news-events/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-11-ed7d03095947.html",
+      "sha256": "ed7d030959474f9201ec5edaa1faddf9dbf283043af5a79d18ac0e78e4266e75",
+      "bytes": 194068
+    },
+    {
+      "url": "https://ovdc.lk/public_information/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-12-2c400d1e206a.html",
+      "sha256": "2c400d1e206a1cab4c90a50e2605353f14ed89ef41e310bbda2d013c1fec5372",
+      "bytes": 218446
+    },
+    {
+      "url": "https://ovdc.lk/careers/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-13-3fd90da192e1.html",
+      "sha256": "3fd90da192e1d66fdaba7cbd3fd516e00fceb9e93d3c9a45a141a2b1b5721908",
+      "bytes": 175325
+    },
+    {
+      "url": "https://ovdc.lk/about-us/",
+      "path": "audit.output/ovdc.lk/20261210.0630/snapshots/page-14-a1822dcd35f9.html",
+      "sha256": "a1822dcd35f9ef572571d636c10cdc0d84d7388ed97b4bbba618c02b7d75b9ed",
+      "bytes": 304717
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -144,8 +1882,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; [Errno 101] Network is unreachable; [Errno 101] Network is unreachable",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -157,74 +1895,136 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "[Errno 101] Network is unreachable"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "[Errno 101] Network is unreachable"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "status": "pass",
+      "reason": "Published postal address: { margin: 0 0 8px 0; font-size: 13px; color: #666; line-height: 1.5; } .map-info-window .description { margin: 0; font-s; Phone: +94 11 205 8090 (9 phone numbers found); Email: ovdc123@sltnet.lk (3 email addresses found); Published named responsibility: director",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: { margin: 0 0 8px 0; font-size: 13px; color: #666; line-height: 1.5; } .map-info-window .description { margin: 0; font-s"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: +94 11 205 8090 (9 phone numbers found); Email: ovdc123@sltnet.lk (3 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "Not run because Level 2 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing eligibility criteria evidence found; No passing required documents evidence found; No passing processing time evidence found; No passing downloadable form evidence found; No passing published update date evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "eligibility_criteria",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing eligibility criteria evidence found"
+        },
+        {
+          "name": "required_documents",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing required documents evidence found"
+        },
+        {
+          "name": "fees_and_payment",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published fees and payment: rs,"
+        },
+        {
+          "name": "legal_basis",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published legal basis: circular"
+        },
+        {
+          "name": "processing_time",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing processing time evidence found"
+        },
+        {
+          "name": "downloadable_form",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing downloadable form evidence found"
+        },
+        {
+          "name": "published_update_date",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing published update date evidence found"
+        }
+      ]
     },
     {
       "level": 4,
@@ -244,7 +2044,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.41.210.136",
+    "egress_ip": "48.217.147.170",
     "country": "US",
     "runner": "github-actions",
     "proxy": false
