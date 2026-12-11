@@ -1,8 +1,8 @@
 # Website Audit: https://www.cecb.lk/
 
-- Completed: 2026-12-10 05:56
+- Completed: 2026-12-11 05:56
 - Overall result: 🔴 Level 1
-- Vantage: 48.217.147.170 (US, github-actions)
+- Vantage: 135.119.239.130 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

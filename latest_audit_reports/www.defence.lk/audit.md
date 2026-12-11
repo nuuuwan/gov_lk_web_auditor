@@ -1,8 +1,8 @@
 # Website Audit: https://www.defence.lk/
 
-- Completed: 2026-12-10 06:51
+- Completed: 2026-12-11 06:53
 - Overall result: 🔴 Level 1
-- Vantage: 48.217.147.170 (US, github-actions)
+- Vantage: 135.119.239.130 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,8 +38,8 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 11 2340340 (2 phone numbers found); Email: kgdharmathilakage@gmail.com (18 email addresses found) |
-| named_responsibility | ✅ | Published named responsibility: director |
+| reachable_contacts | ✅ | Phone: +94 11 2354354 (2 phone numbers found); Email: knilupul@yahoo.com (18 email addresses found) |
+| named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓
 

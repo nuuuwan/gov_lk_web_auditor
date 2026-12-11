@@ -1,8 +1,8 @@
 # Website Audit: https://muslimaffairs.gov.lk/
 
-- Completed: 2026-12-10 06:01
+- Completed: 2026-12-11 06:01
 - Overall result: 🟠 Level 2
-- Vantage: 48.217.147.170 (US, github-actions)
+- Vantage: 135.119.239.130 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the historical and social significance of the traditional arts of Puttalam Muslims. More than 300 invitees, artists a; Phone: 0547332763 (9 phone numbers found); Email: Published email:; Published named responsibility: officer in charge
+Published postal address: on the historical and social significance of the traditional arts of Puttalam Muslims. More than 300 invitees, artists a; Phone: 0.461538461 (11 phone numbers found); Email: Published email:; Published named responsibility: officer in charge
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the historical and social significance of the traditional arts of Puttalam Muslims. More than 300 invitees, artists a |
-| reachable_contacts | ✅ | Phone: 0547332763 (9 phone numbers found); Email: Published email: |
+| reachable_contacts | ✅ | Phone: 0.461538461 (11 phone numbers found); Email: Published email: |
 | named_responsibility | ✅ | Published named responsibility: officer in charge |
 
 ## 🟢 Level 3: ❓

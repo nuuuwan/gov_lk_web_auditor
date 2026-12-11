@@ -1,8 +1,8 @@
 # Website Audit: https://hc-singapore.gov.lk/
 
-- Completed: 2026-12-10 06:22
+- Completed: 2026-12-11 06:26
 - Overall result: 🟠 Level 2
-- Vantage: 48.217.147.170 (US, github-actions)
+- Vantage: 135.119.239.130 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Line 2\",\"appointment_date\":\"Appointment Date\",\"validation_other_name_format\":\"Other name should contain only let; Phone: 0605-4670-82 (14 phone numbers found); Email: slhcs@lanka.com.sg (5 email addresses found); Published named responsibility: department
+Published postal address: Line 2\",\"appointment_date\":\"Appointment Date\",\"validation_other_name_format\":\"Other name should contain only let; Phone: +6562544597 (14 phone numbers found); Email: slemb.singapore@mfa.gov.lk (5 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Line 2\",\"appointment_date\":\"Appointment Date\",\"validation_other_name_format\":\"Other name should contain only let |
-| reachable_contacts | ✅ | Phone: 0605-4670-82 (14 phone numbers found); Email: slhcs@lanka.com.sg (5 email addresses found) |
+| reachable_contacts | ✅ | Phone: +6562544597 (14 phone numbers found); Email: slemb.singapore@mfa.gov.lk (5 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

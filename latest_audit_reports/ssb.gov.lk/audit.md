@@ -1,8 +1,8 @@
 # Website Audit: https://ssb.gov.lk/
 
-- Completed: 2026-12-10 06:41
+- Completed: 2026-12-11 06:44
 - Overall result: 🟠 Level 2
-- Vantage: 48.217.147.170 (US, github-actions)
+- Vantage: 135.119.239.130 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: No.18, "Samaja Arakshan Piyasa" Rajagiriya Road, Rajagiriya Phone Numbers +94 112 88 65 85 - 86 Hotline Numbers +94 112 ; Phone: +94112886088 (77 phone numbers found); Email: info@ssb.gov.lk (45 email addresses found); Published named responsibility: director
+Published postal address: No.18, "Samaja Arakshan Piyasa" Rajagiriya Road, Rajagiriya Phone Numbers +94 112 88 65 85 - 86 Hotline Numbers +94 112 ; Phone: +94 112 88 60 88 (77 phone numbers found); Email: info@ssb.gov.lk (45 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: No.18, "Samaja Arakshan Piyasa" Rajagiriya Road, Rajagiriya Phone Numbers +94 112 88 65 85 - 86 Hotline Numbers +94 112  |
-| reachable_contacts | ✅ | Phone: +94112886088 (77 phone numbers found); Email: info@ssb.gov.lk (45 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 112 88 60 88 (77 phone numbers found); Email: info@ssb.gov.lk (45 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

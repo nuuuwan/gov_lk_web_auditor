@@ -1,8 +1,8 @@
 # Website Audit: https://un-geneva.gov.lk/
 
-- Completed: 2026-12-10 06:24
+- Completed: 2026-12-11 06:28
 - Overall result: 🟠 Level 2
-- Vantage: 48.217.147.170 (US, github-actions)
+- Vantage: 135.119.239.130 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: (Optional)\",\"address_line_1_placeholder\":\"Address Line 1\",\"validation_surname_format\":\"Surname should contain on; Phone: 03.12424167 (9 phone numbers found); Email: john@example.com (4 email addresses found); Published named responsibility: director
+Published postal address: you as Chair of the Special Committee to Investigate Israeli Practices Affecting the Human Rights of the Palestinian Peo; Phone: 03.12424167 (9 phone numbers found); Email: trade@lankamission.org (4 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: (Optional)\",\"address_line_1_placeholder\":\"Address Line 1\",\"validation_surname_format\":\"Surname should contain on |
-| reachable_contacts | ✅ | Phone: 03.12424167 (9 phone numbers found); Email: john@example.com (4 email addresses found) |
+| postal_address | ✅ | Published postal address: you as Chair of the Special Committee to Investigate Israeli Practices Affecting the Human Rights of the Palestinian Peo |
+| reachable_contacts | ✅ | Phone: 03.12424167 (9 phone numbers found); Email: trade@lankamission.org (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
@@ -51,7 +51,7 @@ No passing eligibility criteria evidence found; No passing legal basis evidence 
 | --- | --- | --- |
 | eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
 | required_documents | ✅ | Published required documents: required documents |
-| fees_and_payment | ✅ | Published fees and payment: rs, |
+| fees_and_payment | ✅ | Published fees and payment: rS9 |
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
