@@ -1,8 +1,8 @@
 # Website Audit: https://labourdept.gov.lk/
 
-- Completed: 2026-12-11 06:39
+- Completed: 2026-12-12 06:42
 - Overall result: 🟠 Level 2
-- Vantage: 135.119.239.130 (US, github-actions)
+- Vantage: 20.109.36.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Contact Info Labour Secretariat Colombo 05 Sri Lanka; Phone: 0.461538461 (21 phone numbers found); Email: contacts@labourdept.gov.lk (2 email addresses found); Published named responsibility: director
+Published postal address: Contact Info Labour Secretariat Colombo 05 Sri Lanka; Phone: 0536626940 (21 phone numbers found); Email: contacts@labourdept.gov.lk (2 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Contact Info Labour Secretariat Colombo 05 Sri Lanka |
-| reachable_contacts | ✅ | Phone: 0.461538461 (21 phone numbers found); Email: contacts@labourdept.gov.lk (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0536626940 (21 phone numbers found); Email: contacts@labourdept.gov.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

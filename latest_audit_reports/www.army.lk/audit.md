@@ -1,8 +1,8 @@
 # Website Audit: https://www.army.lk/
 
-- Completed: 2026-12-11 06:03
+- Completed: 2026-12-12 06:03
 - Overall result: 🟠 Level 2
-- Vantage: 135.119.239.130 (US, github-actions)
+- Vantage: 20.109.36.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,19 +33,19 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: their concerns promptly and ensure their well-being through proper supervision, guidance and welfare-oriented initiative; Phone: +94 76 690 7749 (17 phone numbers found); Email: info@army.lk (3 email addresses found); Published named responsibility: director
+Published postal address: their concerns promptly and ensure their well-being through proper supervision, guidance and welfare-oriented initiative; Phone: 026 2026-12-1 (18 phone numbers found); Email: info@army.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: their concerns promptly and ensure their well-being through proper supervision, guidance and welfare-oriented initiative |
-| reachable_contacts | ✅ | Phone: +94 76 690 7749 (17 phone numbers found); Email: info@army.lk (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: 026 2026-12-1 (18 phone numbers found); Email: info@army.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing required documents evidence found; No passing published update date evidence found
+No passing required documents evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -55,4 +55,4 @@ No passing required documents evidence found; No passing published update date e
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ✅ | Published processing time: 9 DAYS |
 | downloadable_form | ✅ | Published downloadable form: https://www.army.lk/sites/default/files/2026-11/degree_intake_97_applications.pdf |
-| published_update_date | ❓ | No passing published update date evidence found |
+| published_update_date | ✅ | Published published update date: 2026-12-11 |

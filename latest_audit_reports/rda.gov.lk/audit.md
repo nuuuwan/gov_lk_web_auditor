@@ -1,8 +1,8 @@
 # Website Audit: https://rda.gov.lk/
 
-- Completed: 2026-12-11 06:51
+- Completed: 2026-12-12 06:54
 - Overall result: 🔴 Level 1
-- Vantage: 135.119.239.130 (US, github-actions)
+- Vantage: 20.109.36.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

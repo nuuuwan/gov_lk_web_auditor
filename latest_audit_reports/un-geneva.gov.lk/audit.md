@@ -1,8 +1,8 @@
 # Website Audit: https://un-geneva.gov.lk/
 
-- Completed: 2026-12-11 06:28
+- Completed: 2026-12-12 06:30
 - Overall result: 🟠 Level 2
-- Vantage: 135.119.239.130 (US, github-actions)
+- Vantage: 20.109.36.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: you as Chair of the Special Committee to Investigate Israeli Practices Affecting the Human Rights of the Palestinian Peo; Phone: 03.12424167 (9 phone numbers found); Email: trade@lankamission.org (4 email addresses found); Published named responsibility: director
+Published postal address: on the booking. Send verification code Our Commitment The Permanent Mission of Sri Lanka to the United Nations Office in; Phone: 0797173552 (9 phone numbers found); Email: slcgs.geneva@lankamission.org (4 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: you as Chair of the Special Committee to Investigate Israeli Practices Affecting the Human Rights of the Palestinian Peo |
-| reachable_contacts | ✅ | Phone: 03.12424167 (9 phone numbers found); Email: trade@lankamission.org (4 email addresses found) |
+| postal_address | ✅ | Published postal address: on the booking. Send verification code Our Commitment The Permanent Mission of Sri Lanka to the United Nations Office in |
+| reachable_contacts | ✅ | Phone: 0797173552 (9 phone numbers found); Email: slcgs.geneva@lankamission.org (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

@@ -1,8 +1,8 @@
 # Website Audit: https://www.fisheries.gov.lk/
 
-- Completed: 2026-12-11 06:55
+- Completed: 2026-12-12 06:58
 - Overall result: 🟠 Level 2
-- Vantage: 135.119.239.130 (US, github-actions)
+- Vantage: 20.109.36.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Contact & Support New Secretariat, Maligawatta, Colombo 10, Sri Lanka; Phone: +94 112 446 184 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found); Published named responsibility: director
+Published postal address: Contact & Support New Secretariat, Maligawatta, Colombo 10, Sri Lanka; Phone: +94112446183 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Contact & Support New Secretariat, Maligawatta, Colombo 10, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 112 446 184 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94112446183 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
@@ -55,4 +55,4 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ❓ | No passing processing time evidence found |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ✅ | Published published update date: 10 December 2026 |
+| published_update_date | ✅ | Published published update date: 11 December 2026 |

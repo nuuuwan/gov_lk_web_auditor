@@ -1,8 +1,8 @@
 # Website Audit: https://www.slpa.lk/
 
-- Completed: 2026-12-11 06:42
+- Completed: 2026-12-12 06:46
 - Overall result: 🟠 Level 2
-- Vantage: 135.119.239.130 (US, github-actions)
+- Vantage: 20.109.36.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -14,7 +14,7 @@ Baseline website grade
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid
+Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTPS probes passed; failing variants: http://www.slpa.lk/: Probe 2: timed out; http://www.slpa.lk/: Probe 4: timed out; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 | site_not_defaced | ✅ | No defacement marker found |
 | content_relevant | ✅ | No unrelated-content marker found |
 | hosting_configured | ✅ | No generic-hosting marker found |
-| http_available | ✅ | HTTP probes did not all fail |
+| http_available | ✅ | HTTPS probes passed; failing variants: http://www.slpa.lk/: Probe 2: timed out; http://www.slpa.lk/: Probe 4: timed out |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ✅ | No browser-blocking TLS error found |
 | tls_not_expired | ✅ | TLS certificate valid |
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: or at the address where the vehicle is ordinarily kept, notice that the Ports Authority has exercised the powers of this; Phone: +94-11 242 12 01 (34 phone numbers found); Email: info@slpa.lk (13 email addresses found); Published named responsibility: director
+Published postal address: or at the address where the vehicle is ordinarily kept, notice that the Ports Authority has exercised the powers of this; Phone: 1984 (34 phone numbers found); Email: info@slpa.lk (13 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: or at the address where the vehicle is ordinarily kept, notice that the Ports Authority has exercised the powers of this |
-| reachable_contacts | ✅ | Phone: +94-11 242 12 01 (34 phone numbers found); Email: info@slpa.lk (13 email addresses found) |
+| reachable_contacts | ✅ | Phone: 1984 (34 phone numbers found); Email: info@slpa.lk (13 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
