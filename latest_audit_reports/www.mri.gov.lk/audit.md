@@ -1,8 +1,8 @@
 # Website Audit: http://www.mri.gov.lk/
 
-- Completed: 2026-12-12 06:35
+- Completed: 2026-12-13 06:36
 - Overall result: 🟠 Level 2
-- Vantage: 20.109.36.228 (US, github-actions)
+- Vantage: 20.51.119.178 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Quality Control Laboratory, Department of Bacteriology Medical Research Institute, Dr. Danister de Silva Mawatha, Colomb; Phone: 0112-693 527 (7 phone numbers found); Email: info.mri@health.gov.lk (2 email addresses found); Published named responsibility: department
+Published postal address: Quality Control Laboratory, Department of Bacteriology Medical Research Institute, Dr. Danister de Silva Mawatha, Colomb; Phone: 0112-693 532- (7 phone numbers found); Email: info.mri@health.gov.lk (2 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Quality Control Laboratory, Department of Bacteriology Medical Research Institute, Dr. Danister de Silva Mawatha, Colomb |
-| reachable_contacts | ✅ | Phone: 0112-693 527 (7 phone numbers found); Email: info.mri@health.gov.lk (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0112-693 532- (7 phone numbers found); Email: info.mri@health.gov.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

@@ -1,15 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "21f0b003-42ec-4e56-9320-f0f908e863b0",
+  "audit_id": "7b1a533e-83d3-4703-9860-7127ca37c02e",
   "url": "https://www.slintec.lk/",
   "normalized_url": "https://www.slintec.lk/",
-  "started_at": "2026-12-12T06:49:36.313238+05:30",
-  "completed_at": "2026-12-12T06:49:43.125496+05:30",
+  "started_at": "2026-12-13T06:51:18.705580+05:30",
+  "completed_at": "2026-12-13T06:51:45.479600+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "http_available: Every repeated HTTP probe failed: [500, 500, 500, 500]"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -17,59 +26,636 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-12T06:49:37.490795+05:30"
+      "observed_at": "2026-12-13T06:51:28.795496+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
-      "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-12T06:49:37.490817+05:30"
+      "detail": "The read operation timed out",
+      "observed_at": "2026-12-13T06:51:28.795523+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-12T06:49:37.512605+05:30"
+      "observed_at": "2026-12-13T06:51:28.812581+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 1: HTTP 500 at https://www.slintec.lk/",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://www.slintec.lk/",
       "source": "https://www.slintec.lk/",
-      "observed_at": "2026-12-12T06:49:43.111442+05:30"
+      "observed_at": "2026-12-13T06:51:44.203558+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 2: HTTP 500 at https://www.slintec.lk/",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://www.slintec.lk/",
       "source": "http://www.slintec.lk/",
-      "observed_at": "2026-12-12T06:49:43.111465+05:30"
+      "observed_at": "2026-12-13T06:51:44.203578+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 3: HTTP 500 at https://www.slintec.lk/",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://www.slintec.lk/",
       "source": "https://www.slintec.lk/",
-      "observed_at": "2026-12-12T06:49:43.111472+05:30"
+      "observed_at": "2026-12-13T06:51:44.203582+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 4: HTTP 500 at https://www.slintec.lk/",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://www.slintec.lk/",
       "source": "http://www.slintec.lk/",
-      "observed_at": "2026-12-12T06:49:43.111477+05:30"
+      "observed_at": "2026-12-13T06:51:44.203584+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://www.slintec.lk/contacts/",
+      "source": "https://www.slintec.lk/contacts/",
+      "observed_at": "2026-12-13T06:51:44.203586+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://www.slintec.lk/contacts/industrial-inquiries/",
+      "source": "https://www.slintec.lk/contacts/industrial-inquiries/",
+      "observed_at": "2026-12-13T06:51:44.203588+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://www.slintec.lk/overview/",
+      "source": "https://www.slintec.lk/overview/",
+      "observed_at": "2026-12-13T06:51:44.203591+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://www.slintec.lk/our-partners/",
+      "source": "https://www.slintec.lk/our-partners/",
+      "observed_at": "2026-12-13T06:51:44.203593+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://www.slintec.lk/awards-achievements/",
+      "source": "https://www.slintec.lk/awards-achievements/",
+      "observed_at": "2026-12-13T06:51:44.203595+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://www.slintec.lk/leadership/",
+      "source": "https://www.slintec.lk/leadership/",
+      "observed_at": "2026-12-13T06:51:44.203597+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://www.slintec.lk/endowment/",
+      "source": "https://www.slintec.lk/endowment/",
+      "observed_at": "2026-12-13T06:51:44.203599+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://www.slintec.lk/careers/",
+      "source": "https://www.slintec.lk/careers/",
+      "observed_at": "2026-12-13T06:51:44.203601+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://www.slintec.lk/home/our-team/",
+      "source": "https://www.slintec.lk/home/our-team/",
+      "observed_at": "2026-12-13T06:51:44.203603+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://www.slintec.lk/energy-storage-2/",
+      "source": "https://www.slintec.lk/energy-storage-2/",
+      "observed_at": "2026-12-13T06:51:44.203605+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01-01-02-1-100",
+      "source": "https://www.slintec.lk/",
+      "data": {
+        "value": "01-01-02-1-100"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.slintec.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01-01-02-1-100",
+      "source": "https://www.slintec.lk/",
+      "data": {
+        "value": "01-01-02-1-100"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.slintec.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01-01-02-1-100",
+      "source": "https://www.slintec.lk/",
+      "data": {
+        "value": "01-01-02-1-100"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.slintec.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01-01-02-1-100",
+      "source": "https://www.slintec.lk/",
+      "data": {
+        "value": "01-01-02-1-100"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.slintec.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 086 5905",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 76 086 5905"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 465 0508",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 11 465 0508"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 114 650 517",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 114 650 517"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 465 0508 ",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 11 465 0508 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 127 4080 ",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 70 127 4080 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 77 275 8232 ",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 77 275 8232 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 76 086 5905 ",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 76 086 5905 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 77 275 8232",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 77 275 8232"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 703 705 689",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 703 705 689"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 465 0517 ",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 11 465 0517 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 114 650 533",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 114 650 533"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 465 0506 ",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 11 465 0506 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 77 106 1967",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 77 106 1967"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 465 0533 ",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 11 465 0533 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 127 4080",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 70 127 4080"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 114 650 557",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 114 650 557"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 465 0517",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 11 465 0517"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 465 0557 ",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 11 465 0557 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 465 0521",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 11 465 0521"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 465 0506",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 11 465 0506"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 370 5689 ",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 70 370 5689 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 77 994 5782",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 77 994 5782"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 465 0521 ",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 11 465 0521 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 77 994 5782 ",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 77 994 5782 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 77 106 1967 ",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "+94 77 106 1967 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Sri Lanka Institute of Nanotechnology Nanotechnology & Science Park Mahenwatta, Pitipana, Homagama 10200, Sri Lanka. TEL",
+      "source": "https://www.slintec.lk/contacts/",
+      "data": {
+        "value": "Sri Lanka Institute of Nanotechnology Nanotechnology & Science Park Mahenwatta, Pitipana, Homagama 10200, Sri Lanka. TEL"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/contacts/industrial-inquiries/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: industry-specific challenges through collaborative research projects. Gain access to our state-of-the-art facilities and",
+      "source": "https://www.slintec.lk/contacts/industrial-inquiries/",
+      "data": {
+        "value": "industry-specific challenges through collaborative research projects. Gain access to our state-of-the-art facilities and"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/overview/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.slintec.lk/overview/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/our-partners/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/awards-achievements/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/leadership/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: University of Colombo, Sri Lanka",
+      "source": "https://www.slintec.lk/leadership/",
+      "data": {
+        "value": "University of Colombo, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.slintec.lk/leadership/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.slintec.lk/leadership/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/endowment/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: Rs. 25",
+      "source": "https://www.slintec.lk/endowment/",
+      "data": {
+        "value": "Rs. 25"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/careers/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
+    },
+    {
+      "check": "required_documents",
+      "status": "pass",
+      "detail": "Published required documents: supporting documents",
+      "source": "https://www.slintec.lk/careers/",
+      "data": {
+        "value": "supporting documents"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/home/our-team/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: on his academic journey at the University of Colombo, Sri Lanka",
+      "source": "https://www.slintec.lk/home/our-team/",
+      "data": {
+        "value": "on his academic journey at the University of Colombo, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://www.slintec.lk/home/our-team/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4650500 ",
+      "source": "https://www.slintec.lk/energy-storage-2/",
+      "data": {
+        "value": "+94 11 4650500 "
+      }
     },
     {
       "check": "page_text",
-      "status": "fail",
-      "detail": "Only 110 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "detail": "Substantive page content: 10461 visible characters across 14 pages",
       "source": "https://www.slintec.lk/"
-    },
-    {
-      "check": "persistent_http_failure",
-      "status": "fail",
-      "detail": "Every repeated HTTP probe failed: [500, 500, 500, 500]",
-      "observed_at": "2026-12-12T06:49:43.123747+05:30"
     }
   ],
   "observations": [
@@ -88,7 +674,7 @@
       "domain": "slintec.lk",
       "status": "unknown",
       "expires_at": null,
-      "detail": "Domain is absent from RDAP"
+      "detail": "The read operation timed out"
     },
     {
       "host": "www.slintec.lk",
@@ -99,41 +685,131 @@
     },
     {
       "url": "https://www.slintec.lk/",
-      "status_code": 500,
+      "status_code": 200,
       "final_url": "https://www.slintec.lk/",
       "redirects": [],
-      "elapsed_ms": 624,
+      "elapsed_ms": 698,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://www.slintec.lk/",
-      "status_code": 500,
+      "status_code": 200,
       "final_url": "https://www.slintec.lk/",
       "redirects": [
         "https://www.slintec.lk/"
       ],
-      "elapsed_ms": 638,
+      "elapsed_ms": 375,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "https://www.slintec.lk/",
-      "status_code": 500,
+      "status_code": 200,
       "final_url": "https://www.slintec.lk/",
       "redirects": [],
-      "elapsed_ms": 357,
+      "elapsed_ms": 534,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://www.slintec.lk/",
-      "status_code": 500,
+      "status_code": 200,
       "final_url": "https://www.slintec.lk/",
       "redirects": [
         "https://www.slintec.lk/"
       ],
-      "elapsed_ms": 590,
+      "elapsed_ms": 770,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.slintec.lk/contacts/",
+      "status_code": 200,
+      "final_url": "https://www.slintec.lk/contacts/",
+      "redirects": [],
+      "elapsed_ms": 566,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.slintec.lk/contacts/industrial-inquiries/",
+      "status_code": 200,
+      "final_url": "https://www.slintec.lk/contacts/industrial-inquiries/",
+      "redirects": [],
+      "elapsed_ms": 549,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.slintec.lk/overview/",
+      "status_code": 200,
+      "final_url": "https://www.slintec.lk/overview/",
+      "redirects": [],
+      "elapsed_ms": 377,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.slintec.lk/our-partners/",
+      "status_code": 200,
+      "final_url": "https://www.slintec.lk/our-partners/",
+      "redirects": [],
+      "elapsed_ms": 373,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.slintec.lk/awards-achievements/",
+      "status_code": 200,
+      "final_url": "https://www.slintec.lk/awards-achievements/",
+      "redirects": [],
+      "elapsed_ms": 512,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.slintec.lk/leadership/",
+      "status_code": 200,
+      "final_url": "https://www.slintec.lk/leadership/",
+      "redirects": [],
+      "elapsed_ms": 375,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.slintec.lk/endowment/",
+      "status_code": 200,
+      "final_url": "https://www.slintec.lk/endowment/",
+      "redirects": [],
+      "elapsed_ms": 377,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.slintec.lk/careers/",
+      "status_code": 200,
+      "final_url": "https://www.slintec.lk/careers/",
+      "redirects": [],
+      "elapsed_ms": 562,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.slintec.lk/home/our-team/",
+      "status_code": 200,
+      "final_url": "https://www.slintec.lk/home/our-team/",
+      "redirects": [],
+      "elapsed_ms": 375,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.slintec.lk/energy-storage-2/",
+      "status_code": 200,
+      "final_url": "https://www.slintec.lk/energy-storage-2/",
+      "redirects": [],
+      "elapsed_ms": 370,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     }
@@ -141,27 +817,87 @@
   "snapshots": [
     {
       "url": "https://www.slintec.lk/",
-      "path": "audit.output/www.slintec.lk/20261212.0649/snapshots/page-01-c3e13067575e.html",
-      "sha256": "c3e13067575e0c0e1af7c339bddb0032f69ce9deb27becb939bf2f52eadfeff5",
-      "bytes": 2704
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-01-ede0656fa0c7.html",
+      "sha256": "ede0656fa0c7f2126ff45c752ec222ed55577d1e211c8c5ef2d6336ee35030c0",
+      "bytes": 265787
     },
     {
       "url": "https://www.slintec.lk/",
-      "path": "audit.output/www.slintec.lk/20261212.0649/snapshots/page-02-c3e13067575e.html",
-      "sha256": "c3e13067575e0c0e1af7c339bddb0032f69ce9deb27becb939bf2f52eadfeff5",
-      "bytes": 2704
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-02-834c57ae6539.html",
+      "sha256": "834c57ae6539f548ad0bb22267394f6e40d1f25896044bd95302e0e53afbfde8",
+      "bytes": 265787
     },
     {
       "url": "https://www.slintec.lk/",
-      "path": "audit.output/www.slintec.lk/20261212.0649/snapshots/page-03-c3e13067575e.html",
-      "sha256": "c3e13067575e0c0e1af7c339bddb0032f69ce9deb27becb939bf2f52eadfeff5",
-      "bytes": 2704
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-03-6ed0ae79e974.html",
+      "sha256": "6ed0ae79e97466a53d8a0b1153ec6b96f42ce38a67baa359db0141110f499908",
+      "bytes": 265787
     },
     {
       "url": "https://www.slintec.lk/",
-      "path": "audit.output/www.slintec.lk/20261212.0649/snapshots/page-04-c3e13067575e.html",
-      "sha256": "c3e13067575e0c0e1af7c339bddb0032f69ce9deb27becb939bf2f52eadfeff5",
-      "bytes": 2704
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-04-651acb7f24d3.html",
+      "sha256": "651acb7f24d37c84447d7a4eef1f8a15ea8f9e195d336654dab0581a9aacba3d",
+      "bytes": 265787
+    },
+    {
+      "url": "https://www.slintec.lk/contacts/",
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-05-8ceafd66daf7.html",
+      "sha256": "8ceafd66daf717c54fdf61bcb4f6c2facbb2f96a39e9562ec25695bdc8e02c75",
+      "bytes": 199383
+    },
+    {
+      "url": "https://www.slintec.lk/contacts/industrial-inquiries/",
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-06-e9e76cd222e2.html",
+      "sha256": "e9e76cd222e2a9d46876901d1d29a9e9e575c634077595764cc826e7bec021dd",
+      "bytes": 170888
+    },
+    {
+      "url": "https://www.slintec.lk/overview/",
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-07-4fc1b25b47d3.html",
+      "sha256": "4fc1b25b47d319ea76e753e17d2ff46354e52e58f55cfcc01fd931e45825c497",
+      "bytes": 186254
+    },
+    {
+      "url": "https://www.slintec.lk/our-partners/",
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-08-f33c28830928.html",
+      "sha256": "f33c28830928a2e3ffb2d591d5c5c01696c9369fad89ef8b2a620d5cf1d59823",
+      "bytes": 170896
+    },
+    {
+      "url": "https://www.slintec.lk/awards-achievements/",
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-09-85d7f1f98690.html",
+      "sha256": "85d7f1f98690fe9c86469452a4a406b7a2778328543708dd2fce25800aad4b1d",
+      "bytes": 182813
+    },
+    {
+      "url": "https://www.slintec.lk/leadership/",
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-10-bc9594efd69f.html",
+      "sha256": "bc9594efd69fb299586c231603a18ffa1db297d5abb9be99405e313ed096f1ee",
+      "bytes": 161777
+    },
+    {
+      "url": "https://www.slintec.lk/endowment/",
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-11-5b58a13e8157.html",
+      "sha256": "5b58a13e8157c10f39ebfe88e2e80431135a4109edba49691262020817ef389b",
+      "bytes": 168119
+    },
+    {
+      "url": "https://www.slintec.lk/careers/",
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-12-499bfda6b2e4.html",
+      "sha256": "499bfda6b2e4e089d8185cad13b3485bd1cfb84d07f0a02bec31a0b087f3a395",
+      "bytes": 173895
+    },
+    {
+      "url": "https://www.slintec.lk/home/our-team/",
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-13-8871f646a75d.html",
+      "sha256": "8871f646a75d262f2d3a5835b7f633e9cf5ac0ee3f559d9c85515263c580c20f",
+      "bytes": 203770
+    },
+    {
+      "url": "https://www.slintec.lk/energy-storage-2/",
+      "path": "audit.output/www.slintec.lk/20261213.0651/snapshots/page-14-a481d5deda53.html",
+      "sha256": "a481d5deda53461112180c769edb1da998d5eb3cb75fd37af81d0211c765977f",
+      "bytes": 163114
     }
   ],
   "reviewer_decisions": [],
@@ -177,8 +913,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Every repeated HTTP probe failed: [500, 500, 500, 500]",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -190,44 +926,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 110 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 110 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 110 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 110 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "fail",
-          "reason": "Every repeated HTTP probe failed: [500, 500, 500, 500]"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
@@ -247,9 +983,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No email evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: Sri Lanka Institute of Nanotechnology Nanotechnology & Science Park Mahenwatta, Pitipana, Homagama 10200, Sri Lanka. TEL"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No email evidence found"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
@@ -277,7 +1032,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "20.109.36.228",
+    "egress_ip": "20.51.119.178",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

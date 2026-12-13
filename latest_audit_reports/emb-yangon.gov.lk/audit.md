@@ -1,8 +1,8 @@
 # Website Audit: https://emb-yangon.gov.lk/
 
-- Completed: 2026-12-12 06:28
+- Completed: 2026-12-13 06:28
 - Overall result: 🟠 Level 2
-- Vantage: 20.109.36.228 (US, github-actions)
+- Vantage: 20.51.119.178 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -55,4 +55,4 @@ No passing eligibility criteria evidence found; No passing legal basis evidence 
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ✅ | Published processing time: 24 hours |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ✅ | Published published update date: 28 September 2026 |
+| published_update_date | ✅ | Published published update date: 25 August 2026 |

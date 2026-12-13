@@ -1,8 +1,8 @@
 # Website Audit: http://dambasncoe.sch.lk/
 
-- Completed: 2026-12-12 06:16
+- Completed: 2026-12-13 06:18
 - Overall result: ⚫ Level 0
-- Vantage: 20.109.36.228 (US, github-actions)
+- Vantage: 20.51.119.178 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -23,7 +23,7 @@ Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate
 | site_not_defaced | ✅ | No defacement marker found |
 | content_relevant | ✅ | No unrelated-content marker found |
 | hosting_configured | ✅ | No generic-hosting marker found |
-| http_available | ✅ | HTTP probes did not all fail |
+| http_available | ❓ | An HTTP probe was transient |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ❌ | Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011) |
 | tls_not_expired | ❓ | timed out |
