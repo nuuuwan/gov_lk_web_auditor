@@ -1,8 +1,8 @@
 # Website Audit: https://cleansrilanka.gov.lk/
 
-- Completed: 2026-12-13 07:06
+- Completed: 2026-12-14 07:09
 - Overall result: 🔴 Level 1
-- Vantage: 20.51.119.178 (US, github-actions)
+- Vantage: 13.87.231.101 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

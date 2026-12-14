@@ -1,8 +1,8 @@
 # Website Audit: https://doa.gov.lk/
 
-- Completed: 2026-12-13 05:59
+- Completed: 2026-12-14 05:59
 - Overall result: 🟠 Level 2
-- Vantage: 20.51.119.178 (US, github-actions)
+- Vantage: 13.87.231.101 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: info@doa.gov.lk / dgoffice@doa.gov.lk Office Address Department of Agriculture,P.O.Box.01, Peradeniya Home About Us Inst; Phone: +94 812 388 333 (57 phone numbers found); Email: dgoffice@doa.gov.lk (8 email addresses found); Published named responsibility: department
+Published postal address: info@doa.gov.lk / dgoffice@doa.gov.lk Office Address Department of Agriculture,P.O.Box.01, Peradeniya Home About Us Inst; Phone: 026.11.27) 202 (57 phone numbers found); Email: dgoffice@doa.gov.lk (8 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: info@doa.gov.lk / dgoffice@doa.gov.lk Office Address Department of Agriculture,P.O.Box.01, Peradeniya Home About Us Inst |
-| reachable_contacts | ✅ | Phone: +94 812 388 333 (57 phone numbers found); Email: dgoffice@doa.gov.lk (8 email addresses found) |
+| reachable_contacts | ✅ | Phone: 026.11.27) 202 (57 phone numbers found); Email: dgoffice@doa.gov.lk (8 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

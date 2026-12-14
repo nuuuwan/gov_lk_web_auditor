@@ -1,8 +1,8 @@
 # Website Audit: https://hc-victoria.gov.lk/
 
-- Completed: 2026-12-13 06:33
+- Completed: 2026-12-14 06:34
 - Overall result: 🟠 Level 2
-- Vantage: 20.51.119.178 (US, github-actions)
+- Vantage: 13.87.231.101 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code Our Commitment The High Commission of Sri Lanka in Seychelles is committed to pro; Phone: 0888474738 (5 phone numbers found); Email: john@example.com (2 email addresses found); Published named responsibility: department
+Published postal address: on the booking. Send verification code Our Commitment The High Commission of Sri Lanka in Seychelles is committed to pro; Phone: +2482813499 (5 phone numbers found); Email: slhc.seychelles@mfa.gov.lk (2 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code Our Commitment The High Commission of Sri Lanka in Seychelles is committed to pro |
-| reachable_contacts | ✅ | Phone: 0888474738 (5 phone numbers found); Email: john@example.com (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: +2482813499 (5 phone numbers found); Email: slhc.seychelles@mfa.gov.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

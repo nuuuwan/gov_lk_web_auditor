@@ -1,8 +1,8 @@
 # Website Audit: https://www.tc.esn.ac.lk/
 
-- Completed: 2026-12-13 06:12
+- Completed: 2026-12-14 06:11
 - Overall result: 🟠 Level 2
-- Vantage: 20.51.119.178 (US, github-actions)
+- Vantage: 13.87.231.101 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Rector, Trincomalee Campus, Eastern University, Sri Lanka, Konesapuri, Nilaveli-31010 Sri Lanka. Office: 026-2227410 Fax; Phone: 0262227410 (42 phone numbers found); Email: studentaffairs.tc@esn.ac.lk (29 email addresses found); Published named responsibility: division
+Published postal address: Rector, Trincomalee Campus, Eastern University, Sri Lanka, Konesapuri, Nilaveli-31010 Sri Lanka. Office: 026-2227410 Fax; Phone: 026-2227411 (42 phone numbers found); Email: studentaffairs.tc@esn.ac.lk (29 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Rector, Trincomalee Campus, Eastern University, Sri Lanka, Konesapuri, Nilaveli-31010 Sri Lanka. Office: 026-2227410 Fax |
-| reachable_contacts | ✅ | Phone: 0262227410 (42 phone numbers found); Email: studentaffairs.tc@esn.ac.lk (29 email addresses found) |
+| reachable_contacts | ✅ | Phone: 026-2227411 (42 phone numbers found); Email: studentaffairs.tc@esn.ac.lk (29 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

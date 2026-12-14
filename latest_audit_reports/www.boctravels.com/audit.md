@@ -1,8 +1,8 @@
 # Website Audit: https://www.boctravels.com/
 
-- Completed: 2026-12-13 06:20
+- Completed: 2026-12-14 06:20
 - Overall result: 🟠 Level 2
-- Vantage: 20.51.119.178 (US, github-actions)
+- Vantage: 13.87.231.101 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,19 +33,19 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: of Ceylon Super Grade Branch Building Baseline Road, Colombo 08, Sri Lanka; Phone: +94 112 688 154- (27 phone numbers found); Email: info@boctravels.com (2 email addresses found); Published named responsibility: director
+Published postal address: of Ceylon Super Grade Branch Building Baseline Road, Colombo 08, Sri Lanka; Phone: +94 703 942 858 - ( (27 phone numbers found); Email: info@boctravels.com (2 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: of Ceylon Super Grade Branch Building Baseline Road, Colombo 08, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 112 688 154- (27 phone numbers found); Email: info@boctravels.com (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 703 942 858 - ( (27 phone numbers found); Email: info@boctravels.com (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing required documents evidence found; No passing legal basis evidence found; No passing processing time evidence found; No passing downloadable form evidence found; No passing published update date evidence found
+No passing eligibility criteria evidence found; No passing required documents evidence found; No passing legal basis evidence found; No passing downloadable form evidence found; No passing published update date evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -53,6 +53,6 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | required_documents | ❓ | No passing required documents evidence found |
 | fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ❓ | No passing legal basis evidence found |
-| processing_time | ❓ | No passing processing time evidence found |
+| processing_time | ✅ | Published processing time: 09 Days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ❓ | No passing published update date evidence found |

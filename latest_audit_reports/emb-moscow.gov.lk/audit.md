@@ -1,8 +1,8 @@
 # Website Audit: https://emb-moscow.gov.lk/
 
-- Completed: 2026-12-13 06:30
+- Completed: 2026-12-14 06:31
 - Overall result: 🟠 Level 2
-- Vantage: 20.51.119.178 (US, github-actions)
+- Vantage: 13.87.231.101 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code Our Commitment The Embassy is dedicated to strengthening cooperation across polit; Phone: +74956881620 (9 phone numbers found); Email: john@example.com (2 email addresses found); Published named responsibility: division
+Published postal address: on the booking. Send verification code Our Commitment The Embassy is dedicated to strengthening cooperation across polit; Phone: 0075645604 (9 phone numbers found); Email: slemb.moscow@mfa.gov.lk (2 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code Our Commitment The Embassy is dedicated to strengthening cooperation across polit |
-| reachable_contacts | ✅ | Phone: +74956881620 (9 phone numbers found); Email: john@example.com (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0075645604 (9 phone numbers found); Email: slemb.moscow@mfa.gov.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

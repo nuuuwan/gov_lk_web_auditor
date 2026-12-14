@@ -1,8 +1,8 @@
 # Website Audit: https://www.defence.lk/
 
-- Completed: 2026-12-13 06:59
+- Completed: 2026-12-14 07:02
 - Overall result: 🟠 Level 2
-- Vantage: 20.51.119.178 (US, github-actions)
+- Vantage: 13.87.231.101 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Adverse Weather Conditions December 11, 2026 Final Group of Sri Lankan Personnel Leave for Haiti for UN Gang Suppression; Phone: +94 11 2340340 (2 phone numbers found); Email: modinternalaudit@gmail.com (18 email addresses found); Published named responsibility: division
+Published postal address: Adverse Weather Conditions December 11, 2026 Final Group of Sri Lankan Personnel Leave for Haiti for UN Gang Suppression; Phone: +94 11 2354354 (2 phone numbers found); Email: i.jayathilake@yahoo.com (18 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Adverse Weather Conditions December 11, 2026 Final Group of Sri Lankan Personnel Leave for Haiti for UN Gang Suppression |
-| reachable_contacts | ✅ | Phone: +94 11 2340340 (2 phone numbers found); Email: modinternalaudit@gmail.com (18 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 2354354 (2 phone numbers found); Email: i.jayathilake@yahoo.com (18 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

@@ -1,8 +1,8 @@
 # Website Audit: https://lankamineralsands.com/
 
-- Completed: 2026-12-13 06:40
+- Completed: 2026-12-14 06:40
 - Overall result: 🟠 Level 2
-- Vantage: 20.51.119.178 (US, github-actions)
+- Vantage: 13.87.231.101 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Lanka Mineral Sands Limited, 341 / 13, Sarana Mawatha, Rajagiriya, Sri Lanka. QUICK LINKS Company Management Gallery Env; Phone: +94 11 2882668 (5 phone numbers found); Email: # (3 email addresses found); Published named responsibility: department
+Published postal address: Lanka Mineral Sands Limited, 341 / 13, Sarana Mawatha, Rajagiriya, Sri Lanka. QUICK LINKS Company Management Gallery Env; Phone: +94 11 2883951 (5 phone numbers found); Email: # (3 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Lanka Mineral Sands Limited, 341 / 13, Sarana Mawatha, Rajagiriya, Sri Lanka. QUICK LINKS Company Management Gallery Env |
-| reachable_contacts | ✅ | Phone: +94 11 2882668 (5 phone numbers found); Email: # (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 2883951 (5 phone numbers found); Email: # (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
