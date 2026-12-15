@@ -1,8 +1,8 @@
 # Website Audit: https://energy.gov.lk/
 
-- Completed: 2026-12-14 06:19
+- Completed: 2026-12-15 06:13
 - Overall result: 🟠 Level 2
-- Vantage: 13.87.231.101 (US, github-actions)
+- Vantage: 3.42.157.131 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: delivered by Mr. Lahiru Sadaruwan, Development Officer of the Industrial Development Authority, who emphasized the impor; Phone: 0112575089 (41 phone numbers found); Email: info@energy.gov.lk (22 email addresses found); Published named responsibility: director
+Published postal address: delivered by Mr. Lahiru Sadaruwan, Development Officer of the Industrial Development Authority, who emphasized the impor; Phone: 0112575066 (41 phone numbers found); Email: info@energy.gov.lk (22 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: delivered by Mr. Lahiru Sadaruwan, Development Officer of the Industrial Development Authority, who emphasized the impor |
-| reachable_contacts | ✅ | Phone: 0112575089 (41 phone numbers found); Email: info@energy.gov.lk (22 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0112575066 (41 phone numbers found); Email: info@energy.gov.lk (22 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

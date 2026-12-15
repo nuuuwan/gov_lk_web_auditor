@@ -1,8 +1,8 @@
 # Website Audit: http://nacwc.gov.lk/
 
-- Completed: 2026-12-14 06:05
+- Completed: 2026-12-15 06:01
 - Overall result: 🟠 Level 2
-- Vantage: 13.87.231.101 (US, github-actions)
+- Vantage: 3.42.157.131 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Message Get connected with us on social networks: This is the official web site of the National Authority for Implementa; Phone: 011 2772538 (11 phone numbers found); Email: hasantha.dassanaike@gmail.com (10 email addresses found); Published named responsibility: director
+Published postal address: Message Get connected with us on social networks: This is the official web site of the National Authority for Implementa; Phone: +94 71 6888 530 - (11 phone numbers found); Email: induniw177@gmail.com (10 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Message Get connected with us on social networks: This is the official web site of the National Authority for Implementa |
-| reachable_contacts | ✅ | Phone: 011 2772538 (11 phone numbers found); Email: hasantha.dassanaike@gmail.com (10 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 71 6888 530 - (11 phone numbers found); Email: induniw177@gmail.com (10 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❌

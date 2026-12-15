@@ -1,8 +1,8 @@
 # Website Audit: https://hc-nairobi.gov.lk/
 
-- Completed: 2026-12-14 06:34
+- Completed: 2026-12-15 06:25
 - Overall result: 🟠 Level 2
-- Vantage: 13.87.231.101 (US, github-actions)
+- Vantage: 3.42.157.131 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,19 +33,19 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code Our Commitment The High Commission and Permanent Mission of Sri Lanka in Nairobi ; Phone: +254734387267 (8 phone numbers found); Email: slhc.nairobi@mfa.gov.lk (3 email addresses found); Published named responsibility: department
+Published postal address: on the booking. Send verification code Our Commitment The High Commission and Permanent Mission of Sri Lanka in Nairobi ; Phone: 0887277863 (8 phone numbers found); Email: slhc.nairobi@mfa.gov.lk (3 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code Our Commitment The High Commission and Permanent Mission of Sri Lanka in Nairobi  |
-| reachable_contacts | ✅ | Phone: +254734387267 (8 phone numbers found); Email: slhc.nairobi@mfa.gov.lk (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0887277863 (8 phone numbers found); Email: slhc.nairobi@mfa.gov.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing legal basis evidence found; No passing downloadable form evidence found; No passing published update date evidence found
+No passing legal basis evidence found; No passing downloadable form evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -55,4 +55,4 @@ No passing legal basis evidence found; No passing downloadable form evidence fou
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ✅ | Published processing time: 6 months |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ❓ | No passing published update date evidence found |
+| published_update_date | ✅ | Published published update date: 05 October 2026 |
