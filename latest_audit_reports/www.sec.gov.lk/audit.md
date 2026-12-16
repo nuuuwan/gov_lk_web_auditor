@@ -1,8 +1,8 @@
 # Website Audit: https://www.sec.gov.lk/
 
-- Completed: 2026-12-15 06:17
+- Completed: 2026-12-16 06:14
 - Overall result: 🔴 Level 1
-- Vantage: 3.42.157.131 (US, github-actions)
+- Vantage: 3.42.157.162 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

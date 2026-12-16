@@ -1,8 +1,8 @@
 # Website Audit: https://rall.lk/
 
-- Completed: 2026-12-15 06:02
-- Overall result: 🟠 Level 2
-- Vantage: 3.42.157.131 (US, github-actions)
+- Completed: 2026-12-16 05:59
+- Overall result: 🔴 Level 1
+- Vantage: 3.42.157.162 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -29,30 +29,20 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 | tls_not_expired | ✅ | TLS certificate valid |
 | tls_hostname_matches | ✅ | TLS certificate valid |
 
-## 🟠 Level 2: ✅
+## 🟠 Level 2: ❓
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: the unique needs of each client, offering effective and results-oriented solutions that achieve superior outcomes. We ar; Phone: +94 112 674 815 (15 phone numbers found); Email: info@rall.lk (9 email addresses found); Published named responsibility: department
+No phone or email evidence found; No passing named responsibility evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: the unique needs of each client, offering effective and results-oriented solutions that achieve superior outcomes. We ar |
-| reachable_contacts | ✅ | Phone: +94 112 674 815 (15 phone numbers found); Email: info@rall.lk (9 email addresses found) |
-| named_responsibility | ✅ | Published named responsibility: department |
+| postal_address | ✅ | Published postal address: has been temporarily blocked or flagged for unusual activity.", aside_subtitle: "What can I do?", item_visitor_title: "I |
+| reachable_contacts | ❓ | No phone or email evidence found |
+| named_responsibility | ❓ | No passing named responsibility evidence found |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing required documents evidence found; No passing legal basis evidence found; No passing processing time evidence found; No passing downloadable form evidence found; No passing published update date evidence found
-
-| Test | Result | Details |
-| --- | --- | --- |
-| eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
-| required_documents | ❓ | No passing required documents evidence found |
-| fees_and_payment | ✅ | Published fees and payment: Rs550,000 |
-| legal_basis | ❓ | No passing legal basis evidence found |
-| processing_time | ❓ | No passing processing time evidence found |
-| downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ❓ | No passing published update date evidence found |
+Not run because 🟠 Level 2 did not pass

@@ -1,21 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "d84ac41d-fc30-4e7b-bc41-f353efeb4a46",
+  "audit_id": "7196d19d-ffdc-4d1b-86f3-c83698a9bc0f",
   "url": "https://www.dba.gov.lk/",
   "normalized_url": "https://www.dba.gov.lk/",
-  "started_at": "2026-12-15T05:59:23.109335+05:30",
-  "completed_at": "2026-12-15T05:59:47.080684+05:30",
+  "started_at": "2026-12-16T05:55:54.034524+05:30",
+  "completed_at": "2026-12-16T05:56:24.804359+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: An HTTP probe was transient",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -23,47 +26,5244 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-15T05:59:23.846534+05:30"
+      "observed_at": "2026-12-16T05:55:54.564348+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-15T05:59:23.846559+05:30"
+      "observed_at": "2026-12-16T05:55:54.564371+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-15T05:59:24.308837+05:30"
+      "observed_at": "2026-12-16T05:55:55.013308+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: More than 10 redirects",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://www.dba.gov.lk/",
       "source": "https://www.dba.gov.lk/",
-      "observed_at": "2026-12-15T05:59:47.080513+05:30"
+      "observed_at": "2026-12-16T05:56:23.796353+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 2: More than 10 redirects",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://dba.gov.lk/",
       "source": "http://www.dba.gov.lk/",
-      "observed_at": "2026-12-15T05:59:47.080534+05:30"
+      "observed_at": "2026-12-16T05:56:23.796373+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 3: More than 10 redirects",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://www.dba.gov.lk/",
       "source": "https://www.dba.gov.lk/",
-      "observed_at": "2026-12-15T05:59:47.080538+05:30"
+      "observed_at": "2026-12-16T05:56:23.796376+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 4: More than 10 redirects",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://dba.gov.lk/",
       "source": "http://www.dba.gov.lk/",
-      "observed_at": "2026-12-15T05:59:47.080541+05:30"
+      "observed_at": "2026-12-16T05:56:23.796379+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "source": "https://dba.gov.lk/ta/home-தமிழ்",
+      "observed_at": "2026-12-16T05:56:23.796381+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://dba.gov.lk/home-english/",
+      "source": "https://dba.gov.lk/en/home-english",
+      "observed_at": "2026-12-16T05:56:23.796383+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://dba.gov.lk/ta/",
+      "source": "https://dba.gov.lk/ta/",
+      "observed_at": "2026-12-16T05:56:23.796385+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "observed_at": "2026-12-16T05:56:23.796386+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "observed_at": "2026-12-16T05:56:23.796388+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "observed_at": "2026-12-16T05:56:23.796390+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "observed_at": "2026-12-16T05:56:23.796392+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "observed_at": "2026-12-16T05:56:23.796394+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "observed_at": "2026-12-16T05:56:23.796395+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "observed_at": "2026-12-16T05:56:23.796397+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 13.3 10.7 24 2",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0 13.3 10.7 24 2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 9.7 3.3 11.4 8.1",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0 9.7 3.3 11.4 8.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.9 7.8-16.7 4.3-1",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0.9 7.8-16.7 4.3-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 24-10.7 24-24",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0 24-10.7 24-24"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-6.6 5.4-12 12-1",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0-6.6 5.4-12 12-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-24 10.7-24 24",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0-24 10.7-24 24"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-14-8.1-11.4-15.",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0-14-8.1-11.4-15."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-13.3-10.7-24-2",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0-13.3-10.7-24-2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 6.6-5.4 12-12 1",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0 6.6-5.4 12-12 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 14 17.4 20.9 ",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0.8 14 17.4 20.9 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.9 8.7-22.7 17.1-",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0.9 8.7-22.7 17.1-"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 13.3 10.7 24 2",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0 13.3 10.7 24 2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 9.7 3.3 11.4 8.1",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0 9.7 3.3 11.4 8.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.9 7.8-16.7 4.3-1",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0.9 7.8-16.7 4.3-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 24-10.7 24-24",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0 24-10.7 24-24"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-6.6 5.4-12 12-1",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0-6.6 5.4-12 12-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-24 10.7-24 24",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0-24 10.7-24 24"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-14-8.1-11.4-15.",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0-14-8.1-11.4-15."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-13.3-10.7-24-2",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0-13.3-10.7-24-2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 6.6-5.4 12-12 1",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0 6.6-5.4 12-12 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 14 17.4 20.9 ",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0.8 14 17.4 20.9 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.9 8.7-22.7 17.1-",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0.9 8.7-22.7 17.1-"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 13.3 10.7 24 2",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0 13.3 10.7 24 2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 9.7 3.3 11.4 8.1",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0 9.7 3.3 11.4 8.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.9 7.8-16.7 4.3-1",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0.9 7.8-16.7 4.3-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 24-10.7 24-24",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0 24-10.7 24-24"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-6.6 5.4-12 12-1",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0-6.6 5.4-12 12-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-24 10.7-24 24",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0-24 10.7-24 24"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-14-8.1-11.4-15.",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0-14-8.1-11.4-15."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-13.3-10.7-24-2",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0-13.3-10.7-24-2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 6.6-5.4 12-12 1",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0 6.6-5.4 12-12 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 14 17.4 20.9 ",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0.8 14 17.4 20.9 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.9 8.7-22.7 17.1-",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "0.9 8.7-22.7 17.1-"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.dba.gov.lk/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 13.3 10.7 24 2",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0 13.3 10.7 24 2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 9.7 3.3 11.4 8.1",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0 9.7 3.3 11.4 8.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.9 7.8-16.7 4.3-1",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0.9 7.8-16.7 4.3-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 24-10.7 24-24",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0 24-10.7 24-24"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-6.6 5.4-12 12-1",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0-6.6 5.4-12 12-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-24 10.7-24 24",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0-24 10.7-24 24"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-14-8.1-11.4-15.",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0-14-8.1-11.4-15."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-13.3-10.7-24-2",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0-13.3-10.7-24-2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 6.6-5.4 12-12 1",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0 6.6-5.4 12-12 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 14 17.4 20.9 ",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0.8 14 17.4 20.9 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.9 8.7-22.7 17.1-",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "0.9 8.7-22.7 17.1-"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://dba.gov.lk/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 16-7.16 16-16",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 16-7.16 16-16"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 9.23 7.79 16.5",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 9.23 7.79 16.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 07-47.63-13.66-",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "07-47.63-13.66-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.06 52.24-50.0",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.06 52.24-50.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-25.35 12.42-5",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-25.35 12.42-5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 26.5 21.5 48 4",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 26.5 21.5 48 4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 07-24.81 13.66-",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "07-24.81 13.66-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.79 75.64 43.8",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.79 75.64 43.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.274-44.832-4",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.274-44.832-4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 30.2-38.58 6",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "06 30.2-38.58 6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-80-35.82-80-8",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-80-35.82-80-8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-7.2 4.5-13.6 11.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-7.2 4.5-13.6 11."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 8.8 7.2 16 16 1",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 8.8 7.2 16 16 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 48-21.5 48-48",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 48-21.5 48-48"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-31.8-30.1-57.6-",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-31.8-30.1-57.6-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 10.9 3.7 21.5 1",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 10.9 3.7 21.5 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.79 105.84-43.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.79 105.84-43."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-17.67-14.33-3",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-17.67-14.33-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-14.1-30.7-17-",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.6-14.1-30.7-17-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 055 0 94.213-1",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "055 0 94.213-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-6.6-5.4-12-12-1",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-6.6-5.4-12-12-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 5.5-4.5 10-10 1",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 5.5-4.5 10-10 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-27.7-9-54.6-25.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-27.7-9-54.6-25."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 16.54-7.79 15.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 16.54-7.79 15."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 22.4-8.6 22.4-1",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 22.4-8.6 22.4-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 0-147-88.8-1",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.8 0-147-88.8-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-121.08 44.38-",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-121.08 44.38-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 16 7.16 16 16",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 16 7.16 16 16"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.5-19.1 10.5-30",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.5-19.1 10.5-30"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 07 24.82-13.66 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "07 24.82-13.66 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 30.213 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "04.934 30.213 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 34.2 23.7 53.6 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 34.2 23.7 53.6 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-35.4-56.8-70.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.6-35.4-56.8-70."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-32 14.33-32 3",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-32 14.33-32 3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01-9.23-7.8-16.5",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "01-9.23-7.8-16.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 13.5-4.7 15.3-1",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 13.5-4.7 15.3-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 4.42 3.58 8 8 8",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 4.42 3.58 8 8 8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.5-205.9-237.2-",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.5-205.9-237.2-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 80-35.82 80-8",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 80-35.82 80-8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.426-16.243-1",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.426-16.243-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-8.84 7.16-16 1",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-8.84 7.16-16 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.29-2.41 19.89-",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.29-2.41 19.89-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.74-4.16-25.62",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.74-4.16-25.62"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-26.5-21.5-48-4",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-26.5-21.5-48-4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 0-18.7 8-44.8 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.8 0-18.7 8-44.8 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 097.325 13.64",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "097.325 13.64"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "+94 11 2307694"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 64-28.7 64-64",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 64-28.7 64-64"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 081-9.747-84.1",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "081-9.747-84.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "+94 11 2307694 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-70.6 56.8-35.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.6-70.6 56.8-35."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-32 14.3-32 32",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-32 14.3-32 32"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.29 2.41-19.89 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.29 2.41-19.89 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-14.1 7.7-34.2-",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.6-14.1 7.7-34.2-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.43 0 225.36 0",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.43 0 225.36 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 0-57.828 46.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "04 0-57.828 46."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 8.84 7.16 16 1",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 8.84 7.16 16 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.214 12.67 47.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.214 12.67 47."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-32-14.33-32-3",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-32-14.33-32-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 80-80 80 35.8",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 80-80 80 35.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6 35.4 56.8 70.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.6 35.4 56.8 70."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 07 47.63 13.66 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "07 47.63 13.66 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-17 30.7-6.4 4",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.6-17 30.7-6.4 4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 57.502 12.67 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 57.502 12.67 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 005-46.781-87.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "005-46.781-87."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-17.7-14.3-32-3",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-17.7-14.3-32-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 08-52.628 54.2",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "08-52.628 54.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 0 136.85 86.0",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 0 136.85 86.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-34.2-7.7-44.8 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.6-34.2-7.7-44.8 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.2-23.06-66.35-",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.2-23.06-66.35-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.791-32.161 3",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.791-32.161 3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307674 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "+94 11 2307674 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 32.02 0 0 0-3",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "02 32.02 0 0 0-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-114.68-17.21",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-114.68-17.21"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 104.93",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "04.934 104.93"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-33.4-8-44.8-8-3",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-33.4-8-44.8-8-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06-30.2 38.58-6",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "06-30.2 38.58-6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.4 21.7 1.8 6.9 8.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.4 21.7 1.8 6.9 8."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 002 32.002 0 0 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "002 32.002 0 0 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 10.6 10 19.2 2",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 10.6 10 19.2 2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 138.72-105.5",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 138.72-105.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.29 6.52 19.89 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.29 6.52 19.89 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 31.7-97.4 31.7-",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 31.7-97.4 31.7-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 18.843-1.3 27.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0 18.843-1.3 27."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-67.2 25.8-67.2 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-67.2 25.8-67.2 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.79-105.83 43.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.79-105.83 43."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 8.447.974 1",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "06 8.447.974 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.79-75.64-43.8",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.79-75.64-43.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.2 23.06 66.35 ",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.2 23.06 66.35 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-19.492 5.197-",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-19.492 5.197-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.29-6.52-19.89-",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.29-6.52-19.89-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05.258 216.36",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "05.258 216.36"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6 70.6-56.8 35.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0.6 70.6-56.8 35."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-10.7-5.35-20.7-",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-10.7-5.35-20.7-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01 3.57 9.75 8.7",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "01 3.57 9.75 8.7"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-4.42-3.58-8-8-8",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-4.42-3.58-8-8-8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09.807-1.624-7.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "09.807-1.624-7."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-16.54 7.79-15.",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "0-16.54 7.79-15."
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: tdba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "tdba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "dba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 16-7.16 16-16",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 16-7.16 16-16"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 9.23 7.79 16.5",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 9.23 7.79 16.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 07-47.63-13.66-",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "07-47.63-13.66-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.06 52.24-50.0",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.06 52.24-50.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-25.35 12.42-5",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-25.35 12.42-5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 26.5 21.5 48 4",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 26.5 21.5 48 4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 07-24.81 13.66-",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "07-24.81 13.66-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.79 75.64 43.8",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.79 75.64 43.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.274-44.832-4",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.274-44.832-4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 30.2-38.58 6",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "06 30.2-38.58 6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-80-35.82-80-8",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-80-35.82-80-8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-7.2 4.5-13.6 11.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-7.2 4.5-13.6 11."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 8.8 7.2 16 16 1",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 8.8 7.2 16 16 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 48-21.5 48-48",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 48-21.5 48-48"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-31.8-30.1-57.6-",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-31.8-30.1-57.6-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 10.9 3.7 21.5 1",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 10.9 3.7 21.5 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.79 105.84-43.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.79 105.84-43."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-17.67-14.33-3",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-17.67-14.33-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-14.1-30.7-17-",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.6-14.1-30.7-17-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 055 0 94.213-1",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "055 0 94.213-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-6.6-5.4-12-12-1",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-6.6-5.4-12-12-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 5.5-4.5 10-10 1",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 5.5-4.5 10-10 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-27.7-9-54.6-25.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-27.7-9-54.6-25."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 16.54-7.79 15.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 16.54-7.79 15."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 22.4-8.6 22.4-1",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 22.4-8.6 22.4-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 0-147-88.8-1",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.8 0-147-88.8-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-121.08 44.38-",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-121.08 44.38-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 16 7.16 16 16",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 16 7.16 16 16"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.5-19.1 10.5-30",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.5-19.1 10.5-30"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 07 24.82-13.66 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "07 24.82-13.66 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 30.213 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "04.934 30.213 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 34.2 23.7 53.6 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 34.2 23.7 53.6 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-35.4-56.8-70.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.6-35.4-56.8-70."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-32 14.33-32 3",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-32 14.33-32 3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01-9.23-7.8-16.5",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "01-9.23-7.8-16.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 13.5-4.7 15.3-1",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 13.5-4.7 15.3-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 4.42 3.58 8 8 8",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 4.42 3.58 8 8 8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.5-205.9-237.2-",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.5-205.9-237.2-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 80-35.82 80-8",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 80-35.82 80-8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.426-16.243-1",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.426-16.243-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-8.84 7.16-16 1",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-8.84 7.16-16 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.29-2.41 19.89-",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.29-2.41 19.89-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.74-4.16-25.62",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.74-4.16-25.62"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-26.5-21.5-48-4",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-26.5-21.5-48-4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 0-18.7 8-44.8 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.8 0-18.7 8-44.8 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 097.325 13.64",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "097.325 13.64"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "+94 11 2307694"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 64-28.7 64-64",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 64-28.7 64-64"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 081-9.747-84.1",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "081-9.747-84.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "+94 11 2307694 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-70.6 56.8-35.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.6-70.6 56.8-35."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-32 14.3-32 32",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-32 14.3-32 32"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.29 2.41-19.89 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.29 2.41-19.89 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-14.1 7.7-34.2-",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.6-14.1 7.7-34.2-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.43 0 225.36 0",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.43 0 225.36 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 0-57.828 46.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "04 0-57.828 46."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 8.84 7.16 16 1",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 8.84 7.16 16 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.214 12.67 47.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.214 12.67 47."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-32-14.33-32-3",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-32-14.33-32-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 80-80 80 35.8",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 80-80 80 35.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6 35.4 56.8 70.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.6 35.4 56.8 70."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 07 47.63 13.66 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "07 47.63 13.66 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-17 30.7-6.4 4",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.6-17 30.7-6.4 4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 57.502 12.67 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 57.502 12.67 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 005-46.781-87.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "005-46.781-87."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-17.7-14.3-32-3",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-17.7-14.3-32-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 08-52.628 54.2",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "08-52.628 54.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 0 136.85 86.0",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 0 136.85 86.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-34.2-7.7-44.8 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.6-34.2-7.7-44.8 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.2-23.06-66.35-",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.2-23.06-66.35-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.791-32.161 3",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.791-32.161 3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307674 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "+94 11 2307674 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 32.02 0 0 0-3",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "02 32.02 0 0 0-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-114.68-17.21",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-114.68-17.21"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 104.93",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "04.934 104.93"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-33.4-8-44.8-8-3",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-33.4-8-44.8-8-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06-30.2 38.58-6",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "06-30.2 38.58-6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.4 21.7 1.8 6.9 8.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.4 21.7 1.8 6.9 8."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 002 32.002 0 0 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "002 32.002 0 0 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 10.6 10 19.2 2",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 10.6 10 19.2 2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 138.72-105.5",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 138.72-105.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.29 6.52 19.89 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.29 6.52 19.89 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 31.7-97.4 31.7-",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 31.7-97.4 31.7-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 18.843-1.3 27.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0 18.843-1.3 27."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-67.2 25.8-67.2 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-67.2 25.8-67.2 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.79-105.83 43.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.79-105.83 43."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 8.447.974 1",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "06 8.447.974 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.79-75.64-43.8",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.79-75.64-43.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.2 23.06 66.35 ",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.2 23.06 66.35 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-19.492 5.197-",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-19.492 5.197-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.29-6.52-19.89-",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.29-6.52-19.89-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05.258 216.36",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "05.258 216.36"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6 70.6-56.8 35.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0.6 70.6-56.8 35."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-10.7-5.35-20.7-",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-10.7-5.35-20.7-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01 3.57 9.75 8.7",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "01 3.57 9.75 8.7"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-4.42-3.58-8-8-8",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-4.42-3.58-8-8-8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09.807-1.624-7.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "09.807-1.624-7."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-16.54 7.79-15.",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "0-16.54 7.79-15."
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: tdba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "tdba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "dba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: circular",
+      "source": "https://dba.gov.lk/home-english/",
+      "data": {
+        "value": "circular"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 026-04-23 202",
+      "source": "https://dba.gov.lk/ta/",
+      "data": {
+        "value": "026-04-23 202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 025-09-23 202",
+      "source": "https://dba.gov.lk/ta/",
+      "data": {
+        "value": "025-09-23 202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 026-11-23 202",
+      "source": "https://dba.gov.lk/ta/",
+      "data": {
+        "value": "026-11-23 202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 025-12-31 202",
+      "source": "https://dba.gov.lk/ta/",
+      "data": {
+        "value": "025-12-31 202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 026-10-15 202",
+      "source": "https://dba.gov.lk/ta/",
+      "data": {
+        "value": "026-10-15 202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 026-03-11 202",
+      "source": "https://dba.gov.lk/ta/",
+      "data": {
+        "value": "026-03-11 202"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://dba.gov.lk/ta/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 16-7.16 16-16",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 16-7.16 16-16"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 9.23 7.79 16.5",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 9.23 7.79 16.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 07-47.63-13.66-",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "07-47.63-13.66-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.06 52.24-50.0",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.06 52.24-50.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-25.35 12.42-5",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-25.35 12.42-5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 26.5 21.5 48 4",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 26.5 21.5 48 4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 07-24.81 13.66-",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "07-24.81 13.66-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.79 75.64 43.8",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.79 75.64 43.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.274-44.832-4",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.274-44.832-4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 30.2-38.58 6",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "06 30.2-38.58 6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-80-35.82-80-8",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-80-35.82-80-8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-7.2 4.5-13.6 11.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-7.2 4.5-13.6 11."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 8.8 7.2 16 16 1",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 8.8 7.2 16 16 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 48-21.5 48-48",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 48-21.5 48-48"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-31.8-30.1-57.6-",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-31.8-30.1-57.6-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 10.9 3.7 21.5 1",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 10.9 3.7 21.5 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.79 105.84-43.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.79 105.84-43."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-17.67-14.33-3",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-17.67-14.33-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-14.1-30.7-17-",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.6-14.1-30.7-17-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 055 0 94.213-1",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "055 0 94.213-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-6.6-5.4-12-12-1",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-6.6-5.4-12-12-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 5.5-4.5 10-10 1",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 5.5-4.5 10-10 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-27.7-9-54.6-25.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-27.7-9-54.6-25."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 16.54-7.79 15.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 16.54-7.79 15."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 22.4-8.6 22.4-1",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 22.4-8.6 22.4-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 0-147-88.8-1",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.8 0-147-88.8-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-121.08 44.38-",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-121.08 44.38-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 16 7.16 16 16",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 16 7.16 16 16"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.5-19.1 10.5-30",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.5-19.1 10.5-30"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 07 24.82-13.66 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "07 24.82-13.66 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 30.213 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "04.934 30.213 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 34.2 23.7 53.6 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 34.2 23.7 53.6 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-35.4-56.8-70.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.6-35.4-56.8-70."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-32 14.33-32 3",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-32 14.33-32 3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01-9.23-7.8-16.5",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "01-9.23-7.8-16.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 13.5-4.7 15.3-1",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 13.5-4.7 15.3-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 4.42 3.58 8 8 8",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 4.42 3.58 8 8 8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.5-205.9-237.2-",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.5-205.9-237.2-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 80-35.82 80-8",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 80-35.82 80-8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.426-16.243-1",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.426-16.243-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-8.84 7.16-16 1",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-8.84 7.16-16 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.29-2.41 19.89-",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.29-2.41 19.89-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.74-4.16-25.62",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.74-4.16-25.62"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-26.5-21.5-48-4",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-26.5-21.5-48-4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 0-18.7 8-44.8 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.8 0-18.7 8-44.8 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 097.325 13.64",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "097.325 13.64"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "+94 11 2307694"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 64-28.7 64-64",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 64-28.7 64-64"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 081-9.747-84.1",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "081-9.747-84.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "+94 11 2307694 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-70.6 56.8-35.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.6-70.6 56.8-35."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-32 14.3-32 32",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-32 14.3-32 32"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.29 2.41-19.89 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.29 2.41-19.89 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-14.1 7.7-34.2-",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.6-14.1 7.7-34.2-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.43 0 225.36 0",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.43 0 225.36 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 0-57.828 46.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "04 0-57.828 46."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 8.84 7.16 16 1",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 8.84 7.16 16 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.214 12.67 47.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.214 12.67 47."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-32-14.33-32-3",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-32-14.33-32-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 80-80 80 35.8",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 80-80 80 35.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6 35.4 56.8 70.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.6 35.4 56.8 70."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 07 47.63 13.66 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "07 47.63 13.66 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-17 30.7-6.4 4",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.6-17 30.7-6.4 4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 57.502 12.67 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 57.502 12.67 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 005-46.781-87.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "005-46.781-87."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-17.7-14.3-32-3",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-17.7-14.3-32-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 08-52.628 54.2",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "08-52.628 54.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 0 136.85 86.0",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 0 136.85 86.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6-34.2-7.7-44.8 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.6-34.2-7.7-44.8 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.2-23.06-66.35-",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.2-23.06-66.35-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.791-32.161 3",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.791-32.161 3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307674 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "+94 11 2307674 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 32.02 0 0 0-3",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "02 32.02 0 0 0-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-114.68-17.21",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-114.68-17.21"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 104.93",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "04.934 104.93"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-33.4-8-44.8-8-3",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-33.4-8-44.8-8-3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06-30.2 38.58-6",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "06-30.2 38.58-6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.4 21.7 1.8 6.9 8.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.4 21.7 1.8 6.9 8."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 002 32.002 0 0 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "002 32.002 0 0 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 10.6 10 19.2 2",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 10.6 10 19.2 2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 138.72-105.5",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 138.72-105.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.29 6.52 19.89 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.29 6.52 19.89 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 31.7-97.4 31.7-",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 31.7-97.4 31.7-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 18.843-1.3 27.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0 18.843-1.3 27."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-67.2 25.8-67.2 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-67.2 25.8-67.2 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.79-105.83 43.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.79-105.83 43."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 8.447.974 1",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "06 8.447.974 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.79-75.64-43.8",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.79-75.64-43.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.2 23.06 66.35 ",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.2 23.06 66.35 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-19.492 5.197-",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-19.492 5.197-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.29-6.52-19.89-",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.29-6.52-19.89-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05.258 216.36",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "05.258 216.36"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.6 70.6-56.8 35.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0.6 70.6-56.8 35."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-10.7-5.35-20.7-",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-10.7-5.35-20.7-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01 3.57 9.75 8.7",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "01 3.57 9.75 8.7"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-4.42-3.58-8-8-8",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-4.42-3.58-8-8-8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09.807-1.624-7.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "09.807-1.624-7."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-16.54 7.79-15.",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "0-16.54 7.79-15."
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: tdba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "tdba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "dba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-114.68-17.21",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0-114.68-17.21"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 104.93",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "04.934 104.93"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 30.213 ",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "04.934 30.213 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 34.2 23.7 53.6 ",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0 34.2 23.7 53.6 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.06 52.24-50.0",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0.06 52.24-50.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-25.35 12.42-5",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0-25.35 12.42-5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.43 0 225.36 0",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0.43 0 225.36 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 0-57.828 46.",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "04 0-57.828 46."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.214 12.67 47.",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0.214 12.67 47."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 138.72-105.5",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0 138.72-105.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 31.7-97.4 31.7-",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0 31.7-97.4 31.7-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 18.843-1.3 27.",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0 18.843-1.3 27."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.274-44.832-4",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0.274-44.832-4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.426-16.243-1",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0.426-16.243-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-7.2 4.5-13.6 11.",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0-7.2 4.5-13.6 11."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 57.502 12.67 ",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0 57.502 12.67 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 005-46.781-87.",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "005-46.781-87."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 8.447.974 1",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "06 8.447.974 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-19.492 5.197-",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0-19.492 5.197-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 08-52.628 54.2",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "08-52.628 54.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 097.325 13.64",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "097.325 13.64"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "+94 11 2307694"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05.258 216.36",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "05.258 216.36"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.791-32.161 3",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0.791-32.161 3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 081-9.747-84.1",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "081-9.747-84.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 055 0 94.213-1",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "055 0 94.213-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09.807-1.624-7.",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "09.807-1.624-7."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694 ",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "+94 11 2307694 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307674 ",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "+94 11 2307674 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 5.5-4.5 10-10 1",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0 5.5-4.5 10-10 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 0-147-88.8-1",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0.8 0-147-88.8-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-121.08 44.38-",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "0-121.08 44.38-"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: tdba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "tdba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "dba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-114.68-17.21",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0-114.68-17.21"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 104.93",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "04.934 104.93"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 30.213 ",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "04.934 30.213 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 34.2 23.7 53.6 ",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0 34.2 23.7 53.6 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.06 52.24-50.0",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0.06 52.24-50.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-25.35 12.42-5",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0-25.35 12.42-5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.43 0 225.36 0",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0.43 0 225.36 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 0-57.828 46.",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "04 0-57.828 46."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.214 12.67 47.",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0.214 12.67 47."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 138.72-105.5",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0 138.72-105.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 31.7-97.4 31.7-",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0 31.7-97.4 31.7-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 18.843-1.3 27.",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0 18.843-1.3 27."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.274-44.832-4",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0.274-44.832-4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.426-16.243-1",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0.426-16.243-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-7.2 4.5-13.6 11.",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0-7.2 4.5-13.6 11."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 57.502 12.67 ",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0 57.502 12.67 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 005-46.781-87.",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "005-46.781-87."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 8.447.974 1",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "06 8.447.974 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-19.492 5.197-",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0-19.492 5.197-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 08-52.628 54.2",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "08-52.628 54.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 097.325 13.64",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "097.325 13.64"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "+94 11 2307694"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05.258 216.36",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "05.258 216.36"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.791-32.161 3",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0.791-32.161 3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 081-9.747-84.1",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "081-9.747-84.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 055 0 94.213-1",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "055 0 94.213-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09.807-1.624-7.",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "09.807-1.624-7."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694 ",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "+94 11 2307694 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307674 ",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "+94 11 2307674 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 5.5-4.5 10-10 1",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0 5.5-4.5 10-10 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 0-147-88.8-1",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0.8 0-147-88.8-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-121.08 44.38-",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "0-121.08 44.38-"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: tdba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "tdba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "dba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-114.68-17.21",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0-114.68-17.21"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 104.93",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "04.934 104.93"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 30.213 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "04.934 30.213 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 34.2 23.7 53.6 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0 34.2 23.7 53.6 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.06 52.24-50.0",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.06 52.24-50.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-25.35 12.42-5",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0-25.35 12.42-5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.43 0 225.36 0",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.43 0 225.36 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 0-57.828 46.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "04 0-57.828 46."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.214 12.67 47.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.214 12.67 47."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 138.72-105.5",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0 138.72-105.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 31.7-97.4 31.7-",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0 31.7-97.4 31.7-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 18.843-1.3 27.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0 18.843-1.3 27."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.274-44.832-4",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.274-44.832-4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.426-16.243-1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.426-16.243-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-7.2 4.5-13.6 11.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0-7.2 4.5-13.6 11."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 57.502 12.67 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0 57.502 12.67 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 005-46.781-87.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "005-46.781-87."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 8.447.974 1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "06 8.447.974 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-19.492 5.197-",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0-19.492 5.197-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 08-52.628 54.2",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "08-52.628 54.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 097.325 13.64",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "097.325 13.64"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "+94 11 2307694"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05.258 216.36",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "05.258 216.36"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.791-32.161 3",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.791-32.161 3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 081-9.747-84.1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "081-9.747-84.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 055 0 94.213-1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "055 0 94.213-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09.807-1.624-7.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "09.807-1.624-7."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "+94 11 2307694 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307674 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "+94 11 2307674 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 5.5-4.5 10-10 1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0 5.5-4.5 10-10 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 0-147-88.8-1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.8 0-147-88.8-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-121.08 44.38-",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0-121.08 44.38-"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: tdba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "tdba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "dba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-114.68-17.21",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0-114.68-17.21"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 104.93",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "04.934 104.93"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 30.213 ",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "04.934 30.213 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 34.2 23.7 53.6 ",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0 34.2 23.7 53.6 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.06 52.24-50.0",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0.06 52.24-50.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-25.35 12.42-5",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0-25.35 12.42-5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.43 0 225.36 0",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0.43 0 225.36 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 0-57.828 46.",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "04 0-57.828 46."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.214 12.67 47.",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0.214 12.67 47."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 138.72-105.5",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0 138.72-105.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 31.7-97.4 31.7-",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0 31.7-97.4 31.7-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 18.843-1.3 27.",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0 18.843-1.3 27."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.274-44.832-4",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0.274-44.832-4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.426-16.243-1",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0.426-16.243-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-7.2 4.5-13.6 11.",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0-7.2 4.5-13.6 11."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 57.502 12.67 ",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0 57.502 12.67 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 005-46.781-87.",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "005-46.781-87."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 8.447.974 1",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "06 8.447.974 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-19.492 5.197-",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0-19.492 5.197-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 08-52.628 54.2",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "08-52.628 54.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 097.325 13.64",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "097.325 13.64"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "+94 11 2307694"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05.258 216.36",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "05.258 216.36"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.791-32.161 3",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0.791-32.161 3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 081-9.747-84.1",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "081-9.747-84.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 055 0 94.213-1",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "055 0 94.213-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09.807-1.624-7.",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "09.807-1.624-7."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694 ",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "+94 11 2307694 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307674 ",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "+94 11 2307674 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 5.5-4.5 10-10 1",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0 5.5-4.5 10-10 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 0-147-88.8-1",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0.8 0-147-88.8-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-121.08 44.38-",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "0-121.08 44.38-"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: tdba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "tdba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "dba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-114.68-17.21",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0-114.68-17.21"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 104.93",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "04.934 104.93"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 30.213 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "04.934 30.213 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 34.2 23.7 53.6 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0 34.2 23.7 53.6 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.06 52.24-50.0",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.06 52.24-50.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-25.35 12.42-5",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0-25.35 12.42-5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.43 0 225.36 0",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.43 0 225.36 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 0-57.828 46.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "04 0-57.828 46."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.214 12.67 47.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.214 12.67 47."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 138.72-105.5",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0 138.72-105.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 31.7-97.4 31.7-",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0 31.7-97.4 31.7-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 18.843-1.3 27.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0 18.843-1.3 27."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.274-44.832-4",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.274-44.832-4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.426-16.243-1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.426-16.243-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-7.2 4.5-13.6 11.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0-7.2 4.5-13.6 11."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 57.502 12.67 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0 57.502 12.67 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 005-46.781-87.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "005-46.781-87."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 8.447.974 1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "06 8.447.974 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-19.492 5.197-",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0-19.492 5.197-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 08-52.628 54.2",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "08-52.628 54.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 097.325 13.64",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "097.325 13.64"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "+94 11 2307694"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05.258 216.36",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "05.258 216.36"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.791-32.161 3",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.791-32.161 3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 081-9.747-84.1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "081-9.747-84.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 055 0 94.213-1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "055 0 94.213-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09.807-1.624-7.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "09.807-1.624-7."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "+94 11 2307694 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307674 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "+94 11 2307674 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 5.5-4.5 10-10 1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0 5.5-4.5 10-10 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 0-147-88.8-1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0.8 0-147-88.8-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-121.08 44.38-",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "0-121.08 44.38-"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: tdba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "tdba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "dba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-114.68-17.21",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0-114.68-17.21"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 104.93",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "04.934 104.93"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04.934 30.213 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "04.934 30.213 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 34.2 23.7 53.6 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0 34.2 23.7 53.6 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.06 52.24-50.0",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0.06 52.24-50.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-25.35 12.42-5",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0-25.35 12.42-5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.43 0 225.36 0",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0.43 0 225.36 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 0-57.828 46.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "04 0-57.828 46."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.214 12.67 47.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0.214 12.67 47."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 138.72-105.5",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0 138.72-105.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 31.7-97.4 31.7-",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0 31.7-97.4 31.7-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 18.843-1.3 27.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0 18.843-1.3 27."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.274-44.832-4",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0.274-44.832-4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.426-16.243-1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0.426-16.243-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-7.2 4.5-13.6 11.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0-7.2 4.5-13.6 11."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 57.502 12.67 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0 57.502 12.67 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 005-46.781-87.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "005-46.781-87."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 8.447.974 1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "06 8.447.974 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-19.492 5.197-",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0-19.492 5.197-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 08-52.628 54.2",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "08-52.628 54.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 097.325 13.64",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "097.325 13.64"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "+94 11 2307694"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05.258 216.36",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "05.258 216.36"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.791-32.161 3",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0.791-32.161 3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 081-9.747-84.1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "081-9.747-84.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 055 0 94.213-1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "055 0 94.213-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09.807-1.624-7.",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "09.807-1.624-7."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307694 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "+94 11 2307694 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2307674 ",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "+94 11 2307674 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 5.5-4.5 10-10 1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0 5.5-4.5 10-10 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.8 0-147-88.8-1",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0.8 0-147-88.8-1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-121.08 44.38-",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "0-121.08 44.38-"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: tdba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "tdba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dba.gov.lk@gmail.com",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "dba.gov.lk@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 7392 visible characters across 14 pages",
+      "source": "https://www.dba.gov.lk/"
     }
   ],
   "observations": [
@@ -90,42 +5290,225 @@
     },
     {
       "url": "https://www.dba.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://www.dba.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "More than 10 redirects"
+      "elapsed_ms": 1542,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://www.dba.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "More than 10 redirects"
+      "status_code": 200,
+      "final_url": "https://dba.gov.lk/",
+      "redirects": [
+        "https://dba.gov.lk/"
+      ],
+      "elapsed_ms": 1541,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "https://www.dba.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://www.dba.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "More than 10 redirects"
+      "elapsed_ms": 1495,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://www.dba.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://dba.gov.lk/",
+      "redirects": [
+        "https://dba.gov.lk/"
+      ],
+      "elapsed_ms": 1477,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://dba.gov.lk/ta/home-தமிழ்",
+      "status_code": 200,
+      "final_url": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "redirects": [
+        "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/"
+      ],
+      "elapsed_ms": 1873,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://dba.gov.lk/en/home-english",
+      "status_code": 200,
+      "final_url": "https://dba.gov.lk/home-english/",
+      "redirects": [
+        "https://dba.gov.lk/home-english/"
+      ],
+      "elapsed_ms": 2688,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://dba.gov.lk/ta/",
+      "status_code": 200,
+      "final_url": "https://dba.gov.lk/ta/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "More than 10 redirects"
+      "elapsed_ms": 1579,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "status_code": 200,
+      "final_url": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "redirects": [],
+      "elapsed_ms": 1831,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "status_code": 200,
+      "final_url": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "redirects": [],
+      "elapsed_ms": 2151,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "status_code": 200,
+      "final_url": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "redirects": [],
+      "elapsed_ms": 1875,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "status_code": 200,
+      "final_url": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "redirects": [],
+      "elapsed_ms": 1890,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "status_code": 200,
+      "final_url": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "redirects": [],
+      "elapsed_ms": 2101,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "status_code": 200,
+      "final_url": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "redirects": [],
+      "elapsed_ms": 1844,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "status_code": 200,
+      "final_url": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "redirects": [],
+      "elapsed_ms": 1764,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://www.dba.gov.lk/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-01-4635d715e723.html",
+      "sha256": "4635d715e723e5c16d748fe08310e266c841859a633e420688ee342993094628",
+      "bytes": 100154
+    },
+    {
+      "url": "https://dba.gov.lk/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-02-484a78df3860.html",
+      "sha256": "484a78df3860769d1950bc28b56ad00a08db55a69447bcc2edf572f152d122b5",
+      "bytes": 100154
+    },
+    {
+      "url": "https://www.dba.gov.lk/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-03-0061774516ff.html",
+      "sha256": "0061774516ffc4c8d4315449e63101d37d36c733a1e7315554bec62d5fc257e6",
+      "bytes": 100154
+    },
+    {
+      "url": "https://dba.gov.lk/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-04-c7bb570ab3c5.html",
+      "sha256": "c7bb570ab3c5b61ce5626bc87556356ac88a5ce24c7da764f091e7505a3364d0",
+      "bytes": 100154
+    },
+    {
+      "url": "https://dba.gov.lk/ta/home-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-05-0fe62942f744.html",
+      "sha256": "0fe62942f744a149e220c37a9a2ac1fa519d8baac4b232c4fb3d83be00bb8150",
+      "bytes": 283572
+    },
+    {
+      "url": "https://dba.gov.lk/home-english/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-06-7f4024584243.html",
+      "sha256": "7f4024584243ea2c0b64dd947ada825bf64edfde46204c038fc36e68e0c75432",
+      "bytes": 248679
+    },
+    {
+      "url": "https://dba.gov.lk/ta/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-07-907cf0be539d.html",
+      "sha256": "907cf0be539de19a3c1ced5535538f73ade15e337ae736ab5cfa248e055998b3",
+      "bytes": 162445
+    },
+    {
+      "url": "https://dba.gov.lk/ta/home-%e0%ae%a4%e0%ae%ae%e0%ae%bf%e0%ae%b4%e0%af%8d/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-08-3bb927d04f21.html",
+      "sha256": "3bb927d04f2162d4a0689a96e3df180ca3e2b17d9b4950242c6a0c58ff7dd312",
+      "bytes": 283612
+    },
+    {
+      "url": "https://dba.gov.lk/ta/development-promotion-and-protection-of-the-buddhasasana/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-09-0fbe41e8b9dd.html",
+      "sha256": "0fbe41e8b9dd25f4d20471de5a00f636bd218469d8d125ad5bbfcd55c6e91537",
+      "bytes": 175339
+    },
+    {
+      "url": "https://dba.gov.lk/ta/administration-of-buddhist-temples-and-properties/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-10-07f67034cf29.html",
+      "sha256": "07f67034cf296c8681e89d38fa3758b31217a869a2c33ad73de61e35a451a95c",
+      "bytes": 158906
+    },
+    {
+      "url": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%81-%e0%ae%ae%e0%ae%b1%e0%af%8d%e0%ae%b1%e0%af%81%e0%ae%ae%e0%af%8d-%e0%ae%aa%e0%ae%a4%e0%ae%bf%e0%ae%b5%e0%af%87%e0%ae%9f%e0%af%81%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-11-bd62b37b29c4.html",
+      "sha256": "bd62b37b29c44f288f2b04378e6a9394e4e4614207d9d8afffd4a21126a9a366",
+      "bytes": 174699
+    },
+    {
+      "url": "https://dba.gov.lk/ta/improvement-and-administration-of-dhamma-schools/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-12-88d3e6fd062b.html",
+      "sha256": "88d3e6fd062b30ad3da6d65e88a56a75a43c652a34fe9bfe34757720f55a9e0f",
+      "bytes": 172655
+    },
+    {
+      "url": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%bf%e0%ae%b0%e0%ae%be%e0%ae%a8%e0%af%8d%e0%ae%a4%e0%ae%bf%e0%ae%af-%e0%ae%86%e0%ae%a4%e0%ae%b0%e0%ae%b5%e0%af%81-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%88/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-13-e52695f44554.html",
+      "sha256": "e52695f445541d015aa120386ecdecea1a598683cd97894bb5819a97d92f8030",
+      "bytes": 181839
+    },
+    {
+      "url": "https://dba.gov.lk/ta/%e0%ae%aa%e0%ae%b0%e0%ae%b5%e0%ae%b2%e0%ae%be%e0%ae%95%e0%af%8d%e0%ae%95%e0%ae%aa%e0%af%8d%e0%ae%aa%e0%ae%9f%e0%af%8d%e0%ae%9f-%e0%ae%9a%e0%af%87%e0%ae%b5%e0%af%88%e0%ae%95%e0%ae%b3%e0%af%8d/",
+      "path": "audit.output/www.dba.gov.lk/20261216.0555/snapshots/page-14-1235f65aa011.html",
+      "sha256": "1235f65aa0118f78f84ec14a6c12f4375dc518be9d2ddd20c384386f7f32edbf",
+      "bytes": 191179
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -139,8 +5522,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -152,44 +5535,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
@@ -209,9 +5592,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing postal address evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No passing postal address evidence found"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: 0 13.3 10.7 24 2 (114 phone numbers found); Email: tdba.gov.lk@gmail.com (2 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: division"
+        }
+      ]
     },
     {
       "level": 3,
@@ -239,7 +5641,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.42.157.131",
+    "egress_ip": "3.42.157.162",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

@@ -1,8 +1,8 @@
 # Website Audit: https://cmcc.lk/
 
-- Completed: 2026-12-15 06:27
+- Completed: 2026-12-16 06:25
 - Overall result: 🟠 Level 2
-- Vantage: 3.42.157.131 (US, github-actions)
+- Vantage: 3.42.157.162 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Microbiology and Immunology, Faculty of Medicine, University of Colombo, Sri Lanka; Phone: 2342355678 (3 phone numbers found); Email: demo@wenthemes.com (2 email addresses found); Published named responsibility: department
+Published postal address: Microbiology and Immunology, Faculty of Medicine, University of Colombo, Sri Lanka; Phone: 2342355678 (2 phone numbers found); Email: demo@wenthemes.com (2 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Microbiology and Immunology, Faculty of Medicine, University of Colombo, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 2342355678 (3 phone numbers found); Email: demo@wenthemes.com (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 2342355678 (2 phone numbers found); Email: demo@wenthemes.com (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

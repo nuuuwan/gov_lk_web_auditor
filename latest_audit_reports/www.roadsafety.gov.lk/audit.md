@@ -1,8 +1,8 @@
 # Website Audit: https://www.roadsafety.gov.lk/
 
-- Completed: 2026-12-15 06:41
+- Completed: 2026-12-16 06:42
 - Overall result: 🟠 Level 2
-- Vantage: 3.42.157.131 (US, github-actions)
+- Vantage: 3.42.157.162 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,11 +33,11 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloak1be63b8621c141d5; Phone: +94 112 680 163 (6 phone numbers found); Email: transport@gmail.com (2 email addresses found); Published named responsibility: department
+Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloak90bd4ec781756d41; Phone: +94 112 680 163 (6 phone numbers found); Email: transport@gmail.com (2 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloak1be63b8621c141d5 |
+| postal_address | ✅ | Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloak90bd4ec781756d41 |
 | reachable_contacts | ✅ | Phone: +94 112 680 163 (6 phone numbers found); Email: transport@gmail.com (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 

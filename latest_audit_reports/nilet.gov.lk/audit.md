@@ -1,8 +1,8 @@
 # Website Audit: https://nilet.gov.lk/
 
-- Completed: 2026-12-15 06:31
-- Overall result: 🔴 Level 1
-- Vantage: 3.42.157.131 (US, github-actions)
+- Completed: 2026-12-16 06:31
+- Overall result: 🟠 Level 2
+- Vantage: 3.42.157.162 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -29,20 +29,30 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 | tls_not_expired | ✅ | TLS certificate valid |
 | tls_hostname_matches | ✅ | TLS certificate valid |
 
-## 🟠 Level 2: ❓
+## 🟠 Level 2: ✅
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-No email evidence found; No passing named responsibility evidence found
+Published postal address: or an engaging workshop, our auditorium offers the perfect blend of comfort, functionality, and style to make your event; Phone: +94 11 2172 800 (15 phone numbers found); Email: nilet.languages@gmail.com; Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: No. 321/1, High Level Road, Makubura,Pannipitiya Telephone +94 112 172 800/ +94 112 172 674/ +94 113 309 2910 |
-| reachable_contacts | ❓ | No email evidence found |
-| named_responsibility | ❓ | No passing named responsibility evidence found |
+| postal_address | ✅ | Published postal address: or an engaging workshop, our auditorium offers the perfect blend of comfort, functionality, and style to make your event |
+| reachable_contacts | ✅ | Phone: +94 11 2172 800 (15 phone numbers found); Email: nilet.languages@gmail.com |
+| named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-Not run because 🟠 Level 2 did not pass
+No passing eligibility criteria evidence found; No passing required documents evidence found; No passing legal basis evidence found; No passing downloadable form evidence found
+
+| Test | Result | Details |
+| --- | --- | --- |
+| eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
+| required_documents | ❓ | No passing required documents evidence found |
+| fees_and_payment | ✅ | Published fees and payment: Rs2 |
+| legal_basis | ❓ | No passing legal basis evidence found |
+| processing_time | ✅ | Published processing time: 450 Hours |
+| downloadable_form | ❓ | No passing downloadable form evidence found |
+| published_update_date | ✅ | Published published update date: 2025-07-22 |

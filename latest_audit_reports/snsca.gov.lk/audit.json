@@ -1,18 +1,23 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "a92c9c41-f45e-4b62-a40f-6bddf1eb5b78",
+  "audit_id": "c5243da1-dc03-4029-a4d6-c1cab37b8456",
   "url": "https://snsca.gov.lk/",
   "normalized_url": "https://snsca.gov.lk/",
-  "started_at": "2026-12-15T06:42:29.347083+05:30",
-  "completed_at": "2026-12-15T06:42:36.464241+05:30",
+  "started_at": "2026-12-16T06:43:00.714543+05:30",
+  "completed_at": "2026-12-16T06:45:21.471377+05:30",
   "result": {
     "status": "inconclusive",
     "confidence": 0.5,
     "reasons": [
-      "domain_not_parked: Insufficient substantive page content: Only 0 visible characters across 4 pages; below substance threshold 200",
-      "site_not_defaced: Insufficient substantive page content: Only 0 visible characters across 4 pages; below substance threshold 200",
-      "content_relevant: Insufficient substantive page content: Only 0 visible characters across 4 pages; below substance threshold 200",
-      "hosting_configured: Insufficient substantive page content: Only 0 visible characters across 4 pages; below substance threshold 200"
+      "domain_not_parked: No usable page was inspected",
+      "site_not_defaced: No usable page was inspected",
+      "content_relevant: No usable page was inspected",
+      "hosting_configured: No usable page was inspected",
+      "http_available: An HTTP probe was transient",
+      "redirect_related: No redirect result was available",
+      "tls_browser_trusted: Browser TLS check did not complete",
+      "tls_not_expired: timed out",
+      "tls_hostname_matches: timed out"
     ]
   },
   "evidence": [
@@ -20,53 +25,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-15T06:42:30.325807+05:30"
+      "observed_at": "2026-12-16T06:43:11.366609+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
-      "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-15T06:42:30.325826+05:30"
+      "detail": "The read operation timed out",
+      "observed_at": "2026-12-16T06:43:11.366638+05:30"
     },
     {
       "check": "tls",
-      "status": "pass",
-      "detail": "TLS certificate valid",
-      "observed_at": "2026-12-15T06:42:30.735306+05:30"
+      "status": "error",
+      "detail": "timed out",
+      "observed_at": "2026-12-16T06:43:21.372156+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 1: HTTP 200 at https://snsca.gov.lk/",
+      "status": "error",
+      "detail": "Probe 1: timed out",
       "source": "https://snsca.gov.lk/",
-      "observed_at": "2026-12-15T06:42:36.463499+05:30"
+      "observed_at": "2026-12-16T06:45:21.471201+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at https://snsca.gov.lk/",
+      "status": "error",
+      "detail": "Probe 2: timed out",
       "source": "http://snsca.gov.lk/",
-      "observed_at": "2026-12-15T06:42:36.463517+05:30"
+      "observed_at": "2026-12-16T06:45:21.471227+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://snsca.gov.lk/",
+      "status": "error",
+      "detail": "Probe 3: timed out",
       "source": "https://snsca.gov.lk/",
-      "observed_at": "2026-12-15T06:42:36.463520+05:30"
+      "observed_at": "2026-12-16T06:45:21.471230+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at https://snsca.gov.lk/",
+      "status": "error",
+      "detail": "Probe 4: timed out",
       "source": "http://snsca.gov.lk/",
-      "observed_at": "2026-12-15T06:42:36.463522+05:30"
-    },
-    {
-      "check": "page_text",
-      "status": "fail",
-      "detail": "Only 0 visible characters across 4 pages; below substance threshold 200",
-      "source": "https://snsca.gov.lk/"
+      "observed_at": "2026-12-16T06:45:21.471232+05:30"
     }
   ],
   "observations": [
@@ -82,82 +81,53 @@
       "domain": "snsca.gov.lk",
       "status": "unknown",
       "expires_at": null,
-      "detail": "Domain is absent from RDAP"
+      "detail": "The read operation timed out"
     },
     {
       "host": "snsca.gov.lk",
-      "status": "valid",
-      "expires_at": "2027-03-07T22:50:59+05:30",
-      "hostname_valid": true,
-      "detail": "TLS certificate valid"
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "timed out"
     },
     {
       "url": "https://snsca.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://snsca.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 654,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://snsca.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://snsca.gov.lk/",
-      "redirects": [
-        "https://snsca.gov.lk/"
-      ],
-      "elapsed_ms": 674,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "https://snsca.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://snsca.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 640,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://snsca.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://snsca.gov.lk/",
-      "redirects": [
-        "https://snsca.gov.lk/"
-      ],
-      "elapsed_ms": 678,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     }
   ],
-  "snapshots": [
-    {
-      "url": "https://snsca.gov.lk/",
-      "path": "audit.output/snsca.gov.lk/20261215.0642/snapshots/page-01-24934f702d6b.html",
-      "sha256": "24934f702d6b081c827cbde1daf0d12d7394373cbcc48a6d70852487fe4a6cf1",
-      "bytes": 203
-    },
-    {
-      "url": "https://snsca.gov.lk/",
-      "path": "audit.output/snsca.gov.lk/20261215.0642/snapshots/page-02-24934f702d6b.html",
-      "sha256": "24934f702d6b081c827cbde1daf0d12d7394373cbcc48a6d70852487fe4a6cf1",
-      "bytes": 203
-    },
-    {
-      "url": "https://snsca.gov.lk/",
-      "path": "audit.output/snsca.gov.lk/20261215.0642/snapshots/page-03-24934f702d6b.html",
-      "sha256": "24934f702d6b081c827cbde1daf0d12d7394373cbcc48a6d70852487fe4a6cf1",
-      "bytes": 203
-    },
-    {
-      "url": "https://snsca.gov.lk/",
-      "path": "audit.output/snsca.gov.lk/20261215.0642/snapshots/page-04-24934f702d6b.html",
-      "sha256": "24934f702d6b081c827cbde1daf0d12d7394373cbcc48a6d70852487fe4a6cf1",
-      "bytes": 203
-    }
-  ],
+  "snapshots": [],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -172,7 +142,7 @@
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
       "status": "inconclusive",
-      "reason": "Insufficient substantive page content: Only 0 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 0 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 0 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 0 visible characters across 4 pages; below substance threshold 200",
+      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
       "executed": true,
       "checks": [
         {
@@ -185,55 +155,55 @@
           "name": "domain_not_parked",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 0 visible characters across 4 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 0 visible characters across 4 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 0 visible characters across 4 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 0 visible characters across 4 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "pass",
-          "reason": "No browser-blocking TLS error found"
+          "status": "inconclusive",
+          "reason": "Browser TLS check did not complete"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         }
       ]
     },
@@ -271,7 +241,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.42.157.131",
+    "egress_ip": "3.42.157.162",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

@@ -1,8 +1,8 @@
 # Website Audit: https://www.nifs.ac.lk/
 
-- Completed: 2026-12-15 06:37
+- Completed: 2026-12-16 06:37
 - Overall result: 🟠 Level 2
-- Vantage: 3.42.157.131 (US, github-actions)
+- Vantage: 3.42.157.162 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Headquarters National Institute of Fundamental Studies Hanthana Road, Kandy, Sri Lanka; Phone: +94812232002 (33 phone numbers found); Email: info@nifs.ac.lk (7 email addresses found); Published named responsibility: director
+Published postal address: Headquarters National Institute of Fundamental Studies Hanthana Road, Kandy, Sri Lanka; Phone: 0771700635 (33 phone numbers found); Email: info@nifs.ac.lk (7 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Headquarters National Institute of Fundamental Studies Hanthana Road, Kandy, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94812232002 (33 phone numbers found); Email: info@nifs.ac.lk (7 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0771700635 (33 phone numbers found); Email: info@nifs.ac.lk (7 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

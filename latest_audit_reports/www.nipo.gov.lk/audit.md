@@ -1,8 +1,8 @@
 # Website Audit: https://www.nipo.gov.lk/
 
-- Completed: 2026-12-15 06:40
+- Completed: 2026-12-16 06:41
 - Overall result: 🟠 Level 2
-- Vantage: 3.42.157.131 (US, github-actions)
+- Vantage: 3.42.157.162 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloakc02dcfa1f1458ac4; Phone: 0112 688 936 (41 phone numbers found); Email: nipos@sltnet.lk (22 email addresses found); Published named responsibility: director
+Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloake0e79a938644502b; Phone: 0112 669 178 (42 phone numbers found); Email: nipos@sltnet.lk (22 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloakc02dcfa1f1458ac4 |
-| reachable_contacts | ✅ | Phone: 0112 688 936 (41 phone numbers found); Email: nipos@sltnet.lk (22 email addresses found) |
+| postal_address | ✅ | Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloake0e79a938644502b |
+| reachable_contacts | ✅ | Phone: 0112 669 178 (42 phone numbers found); Email: nipos@sltnet.lk (22 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

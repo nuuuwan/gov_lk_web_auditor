@@ -1,8 +1,8 @@
 # Website Audit: https://www.deckeppetipola.com/
 
-- Completed: 2026-12-15 06:40
+- Completed: 2026-12-16 06:40
 - Overall result: 🔴 Level 1
-- Vantage: 3.42.157.131 (US, github-actions)
+- Vantage: 3.42.157.162 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-No passing named responsibility evidence found
+No phone or email evidence found; No passing named responsibility evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: Business Category: Select Category ddd/Vegetable Wholesale Supplier සිල්ලර බඩු /Groceries Search document.addEventListen |
-| reachable_contacts | ✅ | Phone: 057 2280208. (14 phone numbers found); Email: Info@deckeppetipola.com |
+| postal_address | ✅ | Published postal address: has been temporarily blocked or flagged for unusual activity.", aside_subtitle: "What can I do?", item_visitor_title: "I |
+| reachable_contacts | ❓ | No phone or email evidence found |
 | named_responsibility | ❓ | No passing named responsibility evidence found |
 
 ## 🟢 Level 3: ❓

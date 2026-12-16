@@ -1,16 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "3e60fa53-980c-489a-acc3-e529e9d8b2ef",
+  "audit_id": "e470b5ae-e786-4c97-bb2a-d04eff384c46",
   "url": "https://www.mahapola.lk",
   "normalized_url": "https://www.mahapola.lk/",
-  "started_at": "2026-12-15T06:39:38.128548+05:30",
-  "completed_at": "2026-12-15T06:39:44.870100+05:30",
+  "started_at": "2026-12-16T06:40:25.991305+05:30",
+  "completed_at": "2026-12-16T06:41:02.923874+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "tls_browser_trusted: Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
-      "tls_not_expired: TLS certificate has expired"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -18,47 +26,1266 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-15T06:39:38.682122+05:30"
+      "observed_at": "2026-12-16T06:40:27.092070+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-15T06:39:38.682144+05:30"
+      "observed_at": "2026-12-16T06:40:27.092096+05:30"
     },
     {
-      "check": "tls_expired",
-      "status": "fail",
-      "detail": "TLS certificate has expired",
-      "observed_at": "2026-12-15T06:39:39.389311+05:30"
+      "check": "tls",
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-16T06:40:27.811256+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
       "source": "https://www.mahapola.lk/",
-      "observed_at": "2026-12-15T06:39:44.869948+05:30"
+      "observed_at": "2026-12-16T06:41:02.713010+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 2: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
       "source": "http://www.mahapola.lk/",
-      "observed_at": "2026-12-15T06:39:44.869969+05:30"
+      "observed_at": "2026-12-16T06:41:02.713035+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 3: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
       "source": "https://www.mahapola.lk/",
-      "observed_at": "2026-12-15T06:39:44.869972+05:30"
+      "observed_at": "2026-12-16T06:41:02.713038+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 4: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
       "source": "http://www.mahapola.lk/",
-      "observed_at": "2026-12-15T06:39:44.869974+05:30"
+      "observed_at": "2026-12-16T06:41:02.713040+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "observed_at": "2026-12-16T06:41:02.713042+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "observed_at": "2026-12-16T06:41:02.713044+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "observed_at": "2026-12-16T06:41:02.713046+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=article&id=10&Itemid=202&lang=en",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=10&Itemid=202&lang=en",
+      "observed_at": "2026-12-16T06:41:02.713048+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "observed_at": "2026-12-16T06:41:02.713049+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "observed_at": "2026-12-16T06:41:02.713051+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "observed_at": "2026-12-16T06:41:02.713054+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "observed_at": "2026-12-16T06:41:02.713056+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=article&id=17&Itemid=131&lang=en",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=17&Itemid=131&lang=en",
+      "observed_at": "2026-12-16T06:41:02.713057+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "observed_at": "2026-12-16T06:41:02.713059+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: a search engine that has an out-of-date listing for this site you have no access to this page If difficulties persist, p",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "a search engine that has an out-of-date listing for this site you have no access to this page If difficulties persist, p"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: a search engine that has an out-of-date listing for this site you have no access to this page If difficulties persist, p",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "a search engine that has an out-of-date listing for this site you have no access to this page If difficulties persist, p"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: a search engine that has an out-of-date listing for this site you have no access to this page If difficulties persist, p",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "a search engine that has an out-of-date listing for this site you have no access to this page If difficulties persist, p"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: a search engine that has an out-of-date listing for this site you have no access to this page If difficulties persist, p",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "a search engine that has an out-of-date listing for this site you have no access to this page If difficulties persist, p"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://www.mahapola.lk/images/pdf/2026/Payment_Status/Oct2026/2024-2025FirstPayment/UVPA_1_2024-25.pdf",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "https://www.mahapola.lk/images/pdf/2026/Payment_Status/Oct2026/2024-2025FirstPayment/UVPA_1_2024-25.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "data": {
+        "value": "8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "data": {
+        "value": "8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=10&Itemid=202&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=10&Itemid=202&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=10&Itemid=202&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=10&Itemid=202&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=10&Itemid=202&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=10&Itemid=202&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=10&Itemid=202&lang=en",
+      "data": {
+        "value": "8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=10&Itemid=202&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4 716275 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "data": {
+        "value": "+94 11 4 716275 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 4 703000 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "data": {
+        "value": "+94 11 4 703000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "data": {
+        "value": "8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "data": {
+        "value": "8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: Rs.200",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "data": {
+        "value": "Rs.200"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "data": {
+        "value": "8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: Rs. 300",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "data": {
+        "value": "Rs. 300"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "data": {
+        "value": "8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: Rs. 500",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "data": {
+        "value": "Rs. 500"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=17&Itemid=131&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=17&Itemid=131&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=17&Itemid=131&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=17&Itemid=131&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=17&Itemid=131&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=17&Itemid=131&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=17&Itemid=131&lang=en",
+      "data": {
+        "value": "8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=17&Itemid=131&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "data": {
+        "value": "011 268 5011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 685 011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "data": {
+        "value": "0112 685 011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2675 524 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "data": {
+        "value": "+94 11 2675 524 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "data": {
+        "value": "+94 11 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 268 5548 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "data": {
+        "value": "011 268 5548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 268 8011 ",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "data": {
+        "value": "+94 11 268 8011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 078 180 0888 (",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "data": {
+        "value": "078 180 0888 ("
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahapola@mahapola.lk",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "data": {
+        "value": "mahapola@mahapola.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anujamtf@gmail.com",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "data": {
+        "value": "anujamtf@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloak5fc957a300b92d11",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "data": {
+        "value": "is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloak5fc957a300b92d11"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 17127 visible characters across 14 pages",
+      "source": "https://www.mahapola.lk/"
     }
   ],
   "observations": [
@@ -78,49 +1305,238 @@
     },
     {
       "host": "www.mahapola.lk",
-      "status": "expired",
-      "expires_at": "2026-12-15T05:29:59+05:30",
+      "status": "valid",
+      "expires_at": "2027-03-16T05:29:59+05:30",
       "hostname_valid": true,
-      "detail": "TLS certificate has expired"
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://www.mahapola.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "redirects": [
+        "https://www.mahapola.lk/index.php?lang=en",
+        "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en"
+      ],
+      "elapsed_ms": 1792,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     },
     {
       "url": "http://www.mahapola.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "redirects": [
+        "https://www.mahapola.lk/",
+        "https://www.mahapola.lk/index.php?lang=en",
+        "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en"
+      ],
+      "elapsed_ms": 1530,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     },
     {
       "url": "https://www.mahapola.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "redirects": [
+        "https://www.mahapola.lk/index.php?lang=en",
+        "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en"
+      ],
+      "elapsed_ms": 1474,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     },
     {
       "url": "http://www.mahapola.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "redirects": [
+        "https://www.mahapola.lk/",
+        "https://www.mahapola.lk/index.php?lang=en",
+        "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en"
+      ],
+      "elapsed_ms": 1569,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "elapsed_ms": 1854,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "redirects": [],
+      "elapsed_ms": 1777,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "redirects": [],
+      "elapsed_ms": 1844,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=10&Itemid=202&lang=en",
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=10&Itemid=202&lang=en",
+      "redirects": [],
+      "elapsed_ms": 1783,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "redirects": [],
+      "elapsed_ms": 1879,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "redirects": [],
+      "elapsed_ms": 1837,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "redirects": [],
+      "elapsed_ms": 1729,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "redirects": [],
+      "elapsed_ms": 1778,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=17&Itemid=131&lang=en",
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=17&Itemid=131&lang=en",
+      "redirects": [],
+      "elapsed_ms": 1837,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "status_code": 200,
+      "final_url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "redirects": [],
+      "elapsed_ms": 1794,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-01-b76d7ab720bc.html",
+      "sha256": "b76d7ab720bc89a7c10a8c5830c088eba484381304602944ed689b113aeb39e5",
+      "bytes": 55140
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-02-125559e1a6a7.html",
+      "sha256": "125559e1a6a7a751606b1bf4d11df89b397cd136d41d1caa5da956d32df781af",
+      "bytes": 55139
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-03-125559e1a6a7.html",
+      "sha256": "125559e1a6a7a751606b1bf4d11df89b397cd136d41d1caa5da956d32df781af",
+      "bytes": 55139
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=78&Itemid=190&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-04-125559e1a6a7.html",
+      "sha256": "125559e1a6a7a751606b1bf4d11df89b397cd136d41d1caa5da956d32df781af",
+      "bytes": 55139
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-05-a6fe818e92ec.html",
+      "sha256": "a6fe818e92ecc5b85403b8b3a3128d654ff168094b379b18b5399fe5967f345a",
+      "bytes": 70566
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=9&Itemid=127&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-06-3aba98c1ee04.html",
+      "sha256": "3aba98c1ee04226f82ef6a32cc1e170f23185b34f8d7028c9d7e9e8526cab9a9",
+      "bytes": 58653
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=61&Itemid=173&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-07-e35bf259e8cf.html",
+      "sha256": "e35bf259e8cfd9a4660b87fd547667931436c592df4352c04edc16eca55ce4c0",
+      "bytes": 79275
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=10&Itemid=202&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-08-1bc145bc0d5d.html",
+      "sha256": "1bc145bc0d5d60744fb69f20083bbf4478f35757530846352107a1621630727c",
+      "bytes": 57430
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=16&Itemid=130&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-09-d08cf4409b94.html",
+      "sha256": "d08cf4409b949ee83c96c34725fc337506e5978a3488d55d18c7ca28c38ed186",
+      "bytes": 59542
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=66&Itemid=186&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-10-4403dae1ae7c.html",
+      "sha256": "4403dae1ae7c3a6f9a4d998fede20385fabb08a8cc889276b9a206b8d9879d61",
+      "bytes": 55523
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=85&Itemid=204&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-11-3b19d58c74cd.html",
+      "sha256": "3b19d58c74cdc871e817fd125d80b729528e3bdbe97bc2ad6a424772cf848081",
+      "bytes": 55153
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=52&Itemid=201&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-12-a91089cd70c4.html",
+      "sha256": "a91089cd70c4de257606d534c98d1092d11cb8f18b2c07fbcf7bda70a0a9dca9",
+      "bytes": 59161
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=17&Itemid=131&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-13-685b80a55e68.html",
+      "sha256": "685b80a55e68daf8fcdcdc94c97e20a877c96673ac8b14f28b7ea6f097333d98",
+      "bytes": 54668
+    },
+    {
+      "url": "https://www.mahapola.lk/index.php?option=com_content&view=article&id=22&Itemid=143&lang=en",
+      "path": "audit.output/www.mahapola.lk/20261216.0640/snapshots/page-14-07d5afce19d3.html",
+      "sha256": "07d5afce19d3a4f45e70c6a2693e86893b3362af8722d2aeac8ef9ec6a390d49",
+      "bytes": 68993
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -134,8 +1550,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011); TLS certificate has expired",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -147,74 +1563,136 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "HTTP checks did not run"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "fail",
-          "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "fail",
-          "reason": "TLS certificate has expired"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "TLS hostname check did not run"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "status": "pass",
+      "reason": "Published postal address: a search engine that has an out-of-date listing for this site you have no access to this page If difficulties persist, p; Phone: 0112 685 011 (9 phone numbers found); Email: mahapola@mahapola.lk (2 email addresses found); Published named responsibility: department",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: a search engine that has an out-of-date listing for this site you have no access to this page If difficulties persist, p"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: 0112 685 011 (9 phone numbers found); Email: mahapola@mahapola.lk (2 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: department"
+        }
+      ]
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "Not run because Level 2 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing required documents evidence found; No passing legal basis evidence found; No passing processing time evidence found; No passing published update date evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "eligibility_criteria",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published eligibility criteria: eligibility"
+        },
+        {
+          "name": "required_documents",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing required documents evidence found"
+        },
+        {
+          "name": "fees_and_payment",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published fees and payment: rs,"
+        },
+        {
+          "name": "legal_basis",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing legal basis evidence found"
+        },
+        {
+          "name": "processing_time",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing processing time evidence found"
+        },
+        {
+          "name": "downloadable_form",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published downloadable form: https://www.mahapola.lk/images/pdf/2026/Payment_Status/Oct2026/2024-2025FirstPayment/UVPA_1_2024-25.pdf"
+        },
+        {
+          "name": "published_update_date",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing published update date evidence found"
+        }
+      ]
     },
     {
       "level": 4,
@@ -234,7 +1712,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.42.157.131",
+    "egress_ip": "3.42.157.162",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

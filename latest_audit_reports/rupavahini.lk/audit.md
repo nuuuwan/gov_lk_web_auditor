@@ -1,8 +1,8 @@
 # Website Audit: https://rupavahini.lk/
 
-- Completed: 2026-12-15 06:27
+- Completed: 2026-12-16 06:25
 - Overall result: ⚫ Level 0
-- Vantage: 3.42.157.131 (US, github-actions)
+- Vantage: 3.42.157.162 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -14,7 +14,7 @@ Baseline website grade
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-Every repeated HTTP probe failed: [400, 520, 400, 520]
+Every repeated HTTP probe failed: [503, 503, 503, 503]
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Every repeated HTTP probe failed: [400, 520, 400, 520]
 | site_not_defaced | ❓ | No usable page was inspected |
 | content_relevant | ❓ | No usable page was inspected |
 | hosting_configured | ❓ | No usable page was inspected |
-| http_available | ❌ | Every repeated HTTP probe failed: [400, 520, 400, 520] |
+| http_available | ❌ | Every repeated HTTP probe failed: [503, 503, 503, 503] |
 | redirect_related | ❓ | No redirect result was available |
 | tls_browser_trusted | ❓ | Browser TLS check did not complete |
 | tls_not_expired | ✅ | TLS certificate valid |
