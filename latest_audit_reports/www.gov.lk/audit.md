@@ -1,8 +1,8 @@
 # Website Audit: https://www.gov.lk/
 
-- Completed: 2026-12-16 06:00
+- Completed: 2026-12-17 05:59
 - Overall result: 🔴 Level 1
-- Vantage: 3.42.157.162 (US, github-actions)
+- Vantage: 135.119.23.231 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (176 phone numbers found); Email: info@idb.gov.lk (69 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (176 phone numbers found); Email: info@cse.lk (69 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

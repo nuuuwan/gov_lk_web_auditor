@@ -1,8 +1,8 @@
 # Website Audit: https://coastguard.gov.lk/
 
-- Completed: 2026-12-16 06:07
+- Completed: 2026-12-17 06:07
 - Overall result: ⚫ Level 0
-- Vantage: 3.42.157.162 (US, github-actions)
+- Vantage: 135.119.23.231 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -23,7 +23,7 @@ timed out; timed out
 | site_not_defaced | ✅ | No defacement marker found |
 | content_relevant | ✅ | No unrelated-content marker found |
 | hosting_configured | ✅ | No generic-hosting marker found |
-| http_available | ✅ | HTTPS probes passed; failing variants: https://coastguard.gov.lk/: Probe 3: timed out; http://coastguard.gov.lk/: Probe 4: timed out |
+| http_available | ✅ | HTTPS probes passed; failing variants: http://coastguard.gov.lk/: Probe 2: timed out |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ✅ | No browser-blocking TLS error found |
 | tls_not_expired | ❓ | timed out |

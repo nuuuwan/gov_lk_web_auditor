@@ -1,8 +1,8 @@
 # Website Audit: https://un-geneva.gov.lk/
 
-- Completed: 2026-12-16 06:20
+- Completed: 2026-12-17 06:23
 - Overall result: 🟠 Level 2
-- Vantage: 3.42.157.162 (US, github-actions)
+- Vantage: 135.119.23.231 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code Our Commitment The Permanent Mission of Sri Lanka to the United Nations Office in; Phone: +41229191250 (8 phone numbers found); Email: slcgs.geneva@lankamission.org (4 email addresses found); Published named responsibility: director
+Published postal address: on the booking. Send verification code Our Commitment The Permanent Mission of Sri Lanka to the United Nations Office in; Phone: 0797173552 (8 phone numbers found); Email: prun.geneva@mfa.gov.lk (4 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code Our Commitment The Permanent Mission of Sri Lanka to the United Nations Office in |
-| reachable_contacts | ✅ | Phone: +41229191250 (8 phone numbers found); Email: slcgs.geneva@lankamission.org (4 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0797173552 (8 phone numbers found); Email: prun.geneva@mfa.gov.lk (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
@@ -51,7 +51,7 @@ No passing eligibility criteria evidence found; No passing legal basis evidence 
 | --- | --- | --- |
 | eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
 | required_documents | ✅ | Published required documents: required documents |
-| fees_and_payment | ✅ | Published fees and payment: rS9 |
+| fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |

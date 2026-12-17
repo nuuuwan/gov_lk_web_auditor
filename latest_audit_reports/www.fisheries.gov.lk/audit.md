@@ -1,8 +1,8 @@
 # Website Audit: https://www.fisheries.gov.lk/
 
-- Completed: 2026-12-16 06:45
+- Completed: 2026-12-17 06:52
 - Overall result: 🟠 Level 2
-- Vantage: 3.42.157.162 (US, github-actions)
+- Vantage: 135.119.23.231 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -55,4 +55,4 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ❓ | No passing processing time evidence found |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ✅ | Published published update date: 14 December 2026 |
+| published_update_date | ✅ | Published published update date: 16 December 2026 |

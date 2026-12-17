@@ -1,8 +1,8 @@
 # Website Audit: https://www.iti.lk/
 
-- Completed: 2026-12-16 06:37
+- Completed: 2026-12-17 06:41
 - Overall result: 🟠 Level 2
-- Vantage: 3.42.157.162 (US, github-actions)
+- Vantage: 135.119.23.231 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: { flex-direction: column; display: flex; width: 90%; margin: auto; text-align: center; justify-content: space-between; a; Phone: +94-11-2686567 (10 phone numbers found); Email: dg@iti.lk (7 email addresses found); Published named responsibility: director
+Published postal address: { flex-direction: column; display: flex; width: 90%; margin: auto; text-align: center; justify-content: space-between; a; Phone: +94 11 237 9950 (10 phone numbers found); Email: clo@iti.lk (7 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: { flex-direction: column; display: flex; width: 90%; margin: auto; text-align: center; justify-content: space-between; a |
-| reachable_contacts | ✅ | Phone: +94-11-2686567 (10 phone numbers found); Email: dg@iti.lk (7 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 237 9950 (10 phone numbers found); Email: clo@iti.lk (7 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
@@ -54,5 +54,5 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | fees_and_payment | ❓ | No passing fees and payment evidence found |
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ❓ | No passing processing time evidence found |
-| downloadable_form | ✅ | Published downloadable form: https://www.iti.lk/wp-content/uploads/2025/11/application.docx |
+| downloadable_form | ✅ | Published downloadable form: https://www.iti.lk/wp-content/uploads/2025/08/Application-Format-English.doc |
 | published_update_date | ✅ | Published published update date: 2026-01-26 |

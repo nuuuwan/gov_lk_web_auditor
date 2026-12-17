@@ -1,8 +1,8 @@
 # Website Audit: https://cert.gov.lk/
 
-- Completed: 2026-12-16 06:01
+- Completed: 2026-12-17 05:59
 - Overall result: 🟠 Level 2
-- Vantage: 3.42.157.162 (US, github-actions)
+- Vantage: 135.119.23.231 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

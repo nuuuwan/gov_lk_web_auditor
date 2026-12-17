@@ -1,46 +1,1397 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "1acd337b-3cc3-4c51-b240-915a99ddb405",
+  "audit_id": "eebb7792-4e08-43bd-b6b7-17dda448d6e8",
   "url": "http://www.ihra.cmb.ac.lk",
   "normalized_url": "http://www.ihra.cmb.ac.lk/",
-  "started_at": "2026-12-16T06:04:10.439212+05:30",
-  "completed_at": "2026-12-16T06:04:11.186634+05:30",
+  "started_at": "2026-12-17T06:03:30.151636+05:30",
+  "completed_at": "2026-12-17T06:05:42.395573+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "dns_resolves: [Errno -2] Name or service not known"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
     {
-      "check": "dns_absent",
-      "status": "fail",
-      "detail": "[Errno -2] Name or service not known",
-      "observed_at": "2026-12-16T06:04:11.186483+05:30"
+      "check": "dns",
+      "status": "pass",
+      "detail": "Public DNS resolved",
+      "observed_at": "2026-12-17T06:03:30.671299+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-16T06:04:11.186502+05:30"
+      "observed_at": "2026-12-17T06:03:30.671318+05:30"
+    },
+    {
+      "check": "tls",
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-17T06:03:31.656168+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://www.ihra.cmb.ac.lk/",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "observed_at": "2026-12-17T06:05:41.600406+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://www.ihra.cmb.ac.lk/",
+      "source": "http://www.ihra.cmb.ac.lk/",
+      "observed_at": "2026-12-17T06:05:41.600430+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://www.ihra.cmb.ac.lk/",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "observed_at": "2026-12-17T06:05:41.600434+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://www.ihra.cmb.ac.lk/",
+      "source": "http://www.ihra.cmb.ac.lk/",
+      "observed_at": "2026-12-17T06:05:41.600436+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "source": "https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "observed_at": "2026-12-17T06:05:41.600438+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://www.ihra.cmb.ac.lk/masters-programs/master-of-science-in-service-management-msc-sm/",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-science-in-service-management-msc-sm/",
+      "observed_at": "2026-12-17T06:05:41.600441+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "observed_at": "2026-12-17T06:05:41.600443+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "source": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "observed_at": "2026-12-17T06:05:41.600445+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "source": "https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "observed_at": "2026-12-17T06:05:41.600447+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "observed_at": "2026-12-17T06:05:41.600449+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://www.ihra.cmb.ac.lk/contact-us/",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "observed_at": "2026-12-17T06:05:41.600452+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://www.ihra.cmb.ac.lk/about-us/",
+      "source": "https://www.ihra.cmb.ac.lk/about-us/",
+      "observed_at": "2026-12-17T06:05:41.600454+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "source": "https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "observed_at": "2026-12-17T06:05:41.600456+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://www.ihra.cmb.ac.lk/events/",
+      "source": "https://www.ihra.cmb.ac.lk/events/",
+      "observed_at": "2026-12-17T06:05:41.600458+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.ihra.cmb.ac.lk/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 258 7245 ",
+      "source": "https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "data": {
+        "value": "+94 11 258 7245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: nipuli@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "data": {
+        "value": "nipuli@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sagara@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "data": {
+        "value": "sagara@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: kanthi@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "data": {
+        "value": "kanthi@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: director@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "data": {
+        "value": "director@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ash@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "data": {
+        "value": "ash@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 104 0117 ",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-science-in-service-management-msc-sm/",
+      "data": {
+        "value": "+94 71 104 0117 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 117 2537 ",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-science-in-service-management-msc-sm/",
+      "data": {
+        "value": "+94 70 117 2537 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-science-in-service-management-msc-sm/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-science-in-service-management-msc-sm/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: wijayantha@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-science-in-service-management-msc-sm/",
+      "data": {
+        "value": "wijayantha@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sudesh@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-science-in-service-management-msc-sm/",
+      "data": {
+        "value": "sudesh@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-science-in-service-management-msc-sm/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-science-in-service-management-msc-sm/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 104 0117 ",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "data": {
+        "value": "+94 71 104 0117 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 244 4849 ",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "data": {
+        "value": "+94 71 244 4849 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: prabuddha@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "data": {
+        "value": "prabuddha@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: wijayantha@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "data": {
+        "value": "wijayantha@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 15 Months",
+      "source": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "data": {
+        "value": "15 Months"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 104 0117 ",
+      "source": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "data": {
+        "value": "+94 71 104 0117 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 244 4849 ",
+      "source": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "data": {
+        "value": "+94 71 244 4849 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: prabuddha@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "data": {
+        "value": "prabuddha@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: wijayantha@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "data": {
+        "value": "wijayantha@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: the challenges and complexities faced by service-oriented businesses. Develop leadership and managerial competencies spe",
+      "source": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "data": {
+        "value": "the challenges and complexities faced by service-oriented businesses. Develop leadership and managerial competencies spe"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 12 Months",
+      "source": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "data": {
+        "value": "12 Months"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 104 0117 ",
+      "source": "https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "data": {
+        "value": "+94 71 104 0117 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 117 2537 ",
+      "source": "https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "data": {
+        "value": "+94 70 117 2537 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: wijayantha@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "data": {
+        "value": "wijayantha@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sudesh@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "data": {
+        "value": "sudesh@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: challenges and opportunities in the service industry. Enhance students’ communication and interpersonal skills to effect",
+      "source": "https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "data": {
+        "value": "challenges and opportunities in the service industry. Enhance students’ communication and interpersonal skills to effect"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 12 Months",
+      "source": "https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "data": {
+        "value": "12 Months"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0012576243",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "0012576243"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0012578802",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "0012578802"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sagara@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "sagara@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: suranga@econ.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "suranga@econ.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: rmsnratnayake@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "rmsnratnayake@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: hemakumara@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "hemakumara@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chamariedirisinghe@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "chamariedirisinghe@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: kamani@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "kamani@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sachi@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "sachi@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: nihal.hewage@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "nihal.hewage@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sandamali@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "sandamali@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 258 7245 ",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "+94 11 258 7245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 5893 ",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "+94 11 250 5893 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "+94 11 250 3393"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 205 5208 ",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "+94 11 205 5208 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 259 5024 ",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "+94 11 259 5024 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 1924 ",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "+94 11 250 1924 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 258 1569 ",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "+94 11 258 1569 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: drexams@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "drexams@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: director@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "director@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dr@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "dr@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "info@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: bandaradgcn@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "bandaradgcn@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: drga@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "drga@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "sar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sab@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "sab@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Institute of Human Resource Advancement, University of Colombo, No: 275, Bauddhaloka Mawatha, Colombo 7, Sri Lanka. Phon",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "Institute of Human Resource Advancement, University of Colombo, No: 275, Bauddhaloka Mawatha, Colombo 7, Sri Lanka. Phon"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/about-us/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/about-us/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/about-us/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0857744961",
+      "source": "https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "data": {
+        "value": "0857744961"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858019839",
+      "source": "https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "data": {
+        "value": "0858019839"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0857738741",
+      "source": "https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "data": {
+        "value": "0857738741"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0857736587",
+      "source": "https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "data": {
+        "value": "0857736587"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0857743190",
+      "source": "https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "data": {
+        "value": "0857743190"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0857735551",
+      "source": "https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "data": {
+        "value": "0857735551"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 250 3393 ",
+      "source": "https://www.ihra.cmb.ac.lk/events/",
+      "data": {
+        "value": "+94 11 250 3393 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: adminar@ihra.cmb.ac.lk",
+      "source": "https://www.ihra.cmb.ac.lk/events/",
+      "data": {
+        "value": "adminar@ihra.cmb.ac.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.ihra.cmb.ac.lk/events/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.ihra.cmb.ac.lk/events/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 04 December 2026",
+      "source": "https://www.ihra.cmb.ac.lk/events/",
+      "data": {
+        "value": "04 December 2026"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 30825 visible characters across 14 pages",
+      "source": "http://www.ihra.cmb.ac.lk/"
     }
   ],
   "observations": [
     {
       "host": "www.ihra.cmb.ac.lk",
-      "addresses": [],
-      "status": "absent",
-      "detail": "[Errno -2] Name or service not known"
+      "addresses": [
+        "192.248.16.88"
+      ],
+      "status": "resolved",
+      "detail": "Public DNS resolved"
     },
     {
       "domain": "ac.lk",
       "status": "unknown",
       "expires_at": null,
       "detail": "Domain is absent from RDAP"
+    },
+    {
+      "host": "www.ihra.cmb.ac.lk",
+      "status": "valid",
+      "expires_at": "2027-02-06T09:22:32+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/",
+      "redirects": [],
+      "elapsed_ms": 11744,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "http://www.ihra.cmb.ac.lk/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/",
+      "redirects": [
+        "https://www.ihra.cmb.ac.lk/"
+      ],
+      "elapsed_ms": 11863,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/",
+      "redirects": [],
+      "elapsed_ms": 12465,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "http://www.ihra.cmb.ac.lk/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/",
+      "redirects": [
+        "https://www.ihra.cmb.ac.lk/"
+      ],
+      "elapsed_ms": 12128,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "redirects": [],
+      "elapsed_ms": 8477,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-science-in-service-management-msc-sm/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-science-in-service-management-msc-sm/",
+      "redirects": [],
+      "elapsed_ms": 12417,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "redirects": [],
+      "elapsed_ms": 10208,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "redirects": [],
+      "elapsed_ms": 7060,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "redirects": [],
+      "elapsed_ms": 7195,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "redirects": [],
+      "elapsed_ms": 3694,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "redirects": [],
+      "elapsed_ms": 5547,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/about-us/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/about-us/",
+      "redirects": [],
+      "elapsed_ms": 7223,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "redirects": [],
+      "elapsed_ms": 8361,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/events/",
+      "status_code": 200,
+      "final_url": "https://www.ihra.cmb.ac.lk/events/",
+      "redirects": [],
+      "elapsed_ms": 4049,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://www.ihra.cmb.ac.lk/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-01-b9cf9fab593c.html",
+      "sha256": "b9cf9fab593c2596819141a42d8bbbcb837585fe9b6f4069ad00c8c3173d1ccc",
+      "bytes": 190289
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-02-b9cf9fab593c.html",
+      "sha256": "b9cf9fab593c2596819141a42d8bbbcb837585fe9b6f4069ad00c8c3173d1ccc",
+      "bytes": 190289
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-03-b9cf9fab593c.html",
+      "sha256": "b9cf9fab593c2596819141a42d8bbbcb837585fe9b6f4069ad00c8c3173d1ccc",
+      "bytes": 190289
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-04-b9cf9fab593c.html",
+      "sha256": "b9cf9fab593c2596819141a42d8bbbcb837585fe9b6f4069ad00c8c3173d1ccc",
+      "bytes": 190289
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/branches/director-office/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-05-350c0b9f492a.html",
+      "sha256": "350c0b9f492ac819c1314ea539f6365a00473098ee60b4a999209339dced1d38",
+      "bytes": 137016
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-science-in-service-management-msc-sm/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-06-6d99735e833c.html",
+      "sha256": "6d99735e833c18c5783f39b8cadddfc65608f7f52715e86d8dc52bbd079c13ae",
+      "bytes": 146319
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/masters-programs/master-of-service-management-msm/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-07-50133d2bbfbb.html",
+      "sha256": "50133d2bbfbbb1f504fdf5705effad99abc57601fd652f960aa1af4707671691",
+      "bytes": 145406
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/higher-diplomas/higher-diploma-in-service-management-hdsm/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-08-9a8f7bfbf36d.html",
+      "sha256": "9a8f7bfbf36d0e6f5aa8b36a4d30d25ca48ddfc68af4bfdc82cad428e97cb0fc",
+      "bytes": 144717
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/diplomas/diploma-in-service-management-dsm/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-09-ee56ea11c541.html",
+      "sha256": "ee56ea11c541e4c7251388489f0dcde6bbfc5731be71e24acd738c9eaa9ed0af",
+      "bytes": 140714
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/research/projects-and-consultancy-services/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-10-ed86108c361d.html",
+      "sha256": "ed86108c361d10a06781da79e5b5d89f97d6ec3ff5d7fa6f4239c432aeba80be",
+      "bytes": 155056
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/contact-us/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-11-78738b6fc876.html",
+      "sha256": "78738b6fc8767bddcdfe0208cf72e2d1c3f09b404abd26307646f2a35fa7f5d8",
+      "bytes": 142501
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/about-us/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-12-e9722825a17e.html",
+      "sha256": "e9722825a17e2ba41de4556165c0a0ab7eeeeb09fc4200d6b41d92241bcee69b",
+      "bytes": 136751
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/what-we-offer/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-13-335bc3cc0619.html",
+      "sha256": "335bc3cc06191a595258f491057e4ed22a15d050c01a29cc46c00a4ac50a9fd1",
+      "bytes": 141368
+    },
+    {
+      "url": "https://www.ihra.cmb.ac.lk/events/",
+      "path": "audit.output/www.ihra.cmb.ac.lk/20261217.0603/snapshots/page-14-1e606cb72e1d.html",
+      "sha256": "1e606cb72e1dc17df3507d1dcb39c73b4068ba6b4ac8d94963f1069c2c40112a",
+      "bytes": 276207
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -54,87 +1405,149 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "[Errno -2] Name or service not known",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
           "name": "dns_resolves",
           "level": 1,
-          "status": "fail",
-          "reason": "[Errno -2] Name or service not known"
+          "status": "pass",
+          "reason": "Public DNS resolved"
         },
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "HTTP checks did not run"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "TLS expiry check did not run"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "TLS hostname check did not run"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "status": "pass",
+      "reason": "Published postal address: the challenges and complexities faced by service-oriented businesses. Develop leadership and managerial competencies spe; Phone: +94 11 250 3393 (18 phone numbers found); Email: adminar@ihra.cmb.ac.lk (24 email addresses found); Published named responsibility: director",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: the challenges and complexities faced by service-oriented businesses. Develop leadership and managerial competencies spe"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: +94 11 250 3393 (18 phone numbers found); Email: adminar@ihra.cmb.ac.lk (24 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "Not run because Level 2 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing eligibility criteria evidence found; No passing required documents evidence found; No passing legal basis evidence found; No passing downloadable form evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "eligibility_criteria",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing eligibility criteria evidence found"
+        },
+        {
+          "name": "required_documents",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing required documents evidence found"
+        },
+        {
+          "name": "fees_and_payment",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published fees and payment: rs,"
+        },
+        {
+          "name": "legal_basis",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing legal basis evidence found"
+        },
+        {
+          "name": "processing_time",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published processing time: 15 Months"
+        },
+        {
+          "name": "downloadable_form",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing downloadable form evidence found"
+        },
+        {
+          "name": "published_update_date",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published published update date: 04 December 2026"
+        }
+      ]
     },
     {
       "level": 4,
@@ -154,7 +1567,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.42.157.162",
+    "egress_ip": "135.119.23.231",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

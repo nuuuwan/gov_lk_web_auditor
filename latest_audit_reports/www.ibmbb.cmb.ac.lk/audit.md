@@ -1,8 +1,8 @@
 # Website Audit: https://www.ibmbb.cmb.ac.lk/
 
-- Completed: 2026-12-16 06:05
-- Overall result: 🔴 Level 1
-- Vantage: 3.42.157.162 (US, github-actions)
+- Completed: 2026-12-17 06:07
+- Overall result: 🟠 Level 2
+- Vantage: 135.119.23.231 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -29,20 +29,30 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 | tls_not_expired | ✅ | TLS certificate valid |
 | tls_hostname_matches | ✅ | TLS certificate valid |
 
-## 🟠 Level 2: ❓
+## 🟠 Level 2: ✅
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-No email evidence found
+Published postal address: Permission to work after hours For Staff Claim for fees payable for examination services Application for email address C; Phone: 020 2021 202 (100 phone numbers found); Email: K@48G9-.BYBGNPTUT (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Permission to work after hours For Staff Claim for fees payable for examination services Application for email address C |
-| reachable_contacts | ❓ | No email evidence found |
+| reachable_contacts | ✅ | Phone: 020 2021 202 (100 phone numbers found); Email: K@48G9-.BYBGNPTUT (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-Not run because 🟠 Level 2 did not pass
+No passing eligibility criteria evidence found; No passing required documents evidence found; No passing processing time evidence found; No passing published update date evidence found
+
+| Test | Result | Details |
+| --- | --- | --- |
+| eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
+| required_documents | ❓ | No passing required documents evidence found |
+| fees_and_payment | ✅ | Published fees and payment: rs, |
+| legal_basis | ✅ | Published legal basis: regulations |
+| processing_time | ❓ | No passing processing time evidence found |
+| downloadable_form | ✅ | Published downloadable form: http://www.ibmbb.cmb.ac.lk/wp-content/uploads/2021/01/Form-of-entry-for-examination-MPhilPhD.pdf |
+| published_update_date | ❓ | No passing published update date evidence found |

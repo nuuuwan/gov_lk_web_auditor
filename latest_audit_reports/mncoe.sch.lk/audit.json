@@ -1,55 +1,957 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "50733ae8-0062-466d-b77c-a69e363b60c5",
+  "audit_id": "bb449f84-ad53-4166-ae69-69d6b8f80f8b",
   "url": "https://mncoe.sch.lk/index.htm",
   "normalized_url": "https://mncoe.sch.lk/index.htm",
-  "started_at": "2026-12-16T06:06:03.708031+05:30",
-  "completed_at": "2026-12-16T06:06:13.755591+05:30",
+  "started_at": "2026-12-17T06:05:57.344811+05:30",
+  "completed_at": "2026-12-17T06:16:53.993460+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "fail",
+    "confidence": 1.0,
     "reasons": [
-      "dns_resolves: [Errno -3] Temporary failure in name resolution",
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: HTTP checks did not run",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: TLS expiry check did not run",
-      "tls_hostname_matches: TLS hostname check did not run"
+      "hosting_configured: Detected generic hosting marker: under construction",
+      "tls_browser_trusted: Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "tls_not_expired: TLS certificate has expired"
     ]
   },
   "evidence": [
     {
       "check": "dns",
-      "status": "error",
-      "detail": "[Errno -3] Temporary failure in name resolution",
-      "observed_at": "2026-12-16T06:06:13.755436+05:30"
+      "status": "pass",
+      "detail": "Public DNS resolved",
+      "observed_at": "2026-12-17T06:06:17.339608+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
-      "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-16T06:06:13.755458+05:30"
+      "detail": "The read operation timed out",
+      "observed_at": "2026-12-17T06:06:17.339633+05:30"
+    },
+    {
+      "check": "tls_expired",
+      "status": "fail",
+      "detail": "TLS certificate has expired",
+      "observed_at": "2026-12-17T06:06:31.290040+05:30"
+    },
+    {
+      "check": "tls_browser_error",
+      "status": "fail",
+      "detail": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "source": "https://mncoe.sch.lk/index.htm",
+      "observed_at": "2026-12-17T06:16:53.742363+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at http://mncoe.sch.lk/index.htm",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "observed_at": "2026-12-17T06:16:53.742386+05:30"
+    },
+    {
+      "check": "tls_browser_error",
+      "status": "fail",
+      "detail": "Probe 3: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "source": "https://mncoe.sch.lk/index.htm",
+      "observed_at": "2026-12-17T06:16:53.742391+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at http://mncoe.sch.lk/index.htm",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "observed_at": "2026-12-17T06:16:53.742394+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at http://mncoe.sch.lk/About.htm",
+      "source": "http://mncoe.sch.lk/About.htm",
+      "observed_at": "2026-12-17T06:16:53.742396+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at http://mncoe.sch.lk/map1.htm",
+      "source": "http://mncoe.sch.lk/map1.htm",
+      "observed_at": "2026-12-17T06:16:53.742399+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at http://mncoe.sch.lk/events.htm",
+      "source": "http://mncoe.sch.lk/events.htm",
+      "observed_at": "2026-12-17T06:16:53.742401+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at http://mncoe.sch.lk/sustain.htm",
+      "source": "http://mncoe.sch.lk/sustain.htm",
+      "observed_at": "2026-12-17T06:16:53.742403+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at http://mncoe.sch.lk/convo.htm",
+      "source": "http://mncoe.sch.lk/convo.htm",
+      "observed_at": "2026-12-17T06:16:53.742406+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at http://mncoe.sch.lk/under.htm",
+      "source": "http://mncoe.sch.lk/under.htm",
+      "observed_at": "2026-12-17T06:16:53.742408+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at http://mncoe.sch.lk/course.htm",
+      "source": "http://mncoe.sch.lk/course.htm",
+      "observed_at": "2026-12-17T06:16:53.742411+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at http://mncoe.sch.lk/syl.htm",
+      "source": "http://mncoe.sch.lk/syl.htm",
+      "observed_at": "2026-12-17T06:16:53.742413+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at http://mncoe.sch.lk/ref.rtf",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "observed_at": "2026-12-17T06:16:53.742415+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at http://mncoe.sch.lk/intake.htm",
+      "source": "http://mncoe.sch.lk/intake.htm",
+      "observed_at": "2026-12-17T06:16:53.742417+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0812494637",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "data": {
+        "value": "0812494637"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0812494636 ",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "data": {
+        "value": "0812494636 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0812494636-",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "data": {
+        "value": "0812494636-"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mncoe@mncoe.sch.lk",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "data": {
+        "value": "mncoe@mncoe.sch.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahaweli@gmail.com",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "data": {
+        "value": "mahaweli@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0812494637",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "data": {
+        "value": "0812494637"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0812494636 ",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "data": {
+        "value": "0812494636 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0812494636-",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "data": {
+        "value": "0812494636-"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mncoe@mncoe.sch.lk",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "data": {
+        "value": "mncoe@mncoe.sch.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahaweli@gmail.com",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "data": {
+        "value": "mahaweli@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "http://mncoe.sch.lk/index.htm",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0812438636-",
+      "source": "http://mncoe.sch.lk/About.htm",
+      "data": {
+        "value": "0812438636-"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahaweli@gmail.com",
+      "source": "http://mncoe.sch.lk/About.htm",
+      "data": {
+        "value": "mahaweli@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 001.09.06 - 200",
+      "source": "http://mncoe.sch.lk/map1.htm",
+      "data": {
+        "value": "001.09.06 - 200"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01.01 - 1995.05.",
+      "source": "http://mncoe.sch.lk/map1.htm",
+      "data": {
+        "value": "01.01 - 1995.05."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 002.01.05 - 200",
+      "source": "http://mncoe.sch.lk/map1.htm",
+      "data": {
+        "value": "002.01.05 - 200"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 005.05.11 - 200",
+      "source": "http://mncoe.sch.lk/map1.htm",
+      "data": {
+        "value": "005.05.11 - 200"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.01 - 1994.12.3",
+      "source": "http://mncoe.sch.lk/map1.htm",
+      "data": {
+        "value": "0.01 - 1994.12.3"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.23 - 2001.09.0",
+      "source": "http://mncoe.sch.lk/map1.htm",
+      "data": {
+        "value": "0.23 - 2001.09.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 004.01.27 - 200",
+      "source": "http://mncoe.sch.lk/map1.htm",
+      "data": {
+        "value": "004.01.27 - 200"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01.15 - 1997.10.",
+      "source": "http://mncoe.sch.lk/map1.htm",
+      "data": {
+        "value": "01.15 - 1997.10."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05.19 - 1997.01.",
+      "source": "http://mncoe.sch.lk/map1.htm",
+      "data": {
+        "value": "05.19 - 1997.01."
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: of Vice Chancellor University of Peradeniya Prof.Athula Senarathna Keynote Address of Prof.H.M.D.R Herath University of ",
+      "source": "http://mncoe.sch.lk/convo.htm",
+      "data": {
+        "value": "of Vice Chancellor University of Peradeniya Prof.Athula Senarathna Keynote Address of Prof.H.M.D.R Herath University of "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "http://mncoe.sch.lk/convo.htm",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "generic_hosting",
+      "status": "fail",
+      "detail": "Detected generic hosting marker: under construction",
+      "source": "http://mncoe.sch.lk/under.htm"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00 00000000",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "00 00000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000001",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0000000001"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0202060305",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0202060305"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000746865",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0000746865"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000007468",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0000007468"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0900007468",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0900007468"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008000000",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0008000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000360",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0000000360"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0100002700",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0100002700"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0616363656",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0616363656"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0074002000",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0074002000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0005000500",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0005000500"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0200007468",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0200007468"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0405030304",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0405030304"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0405020304",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0405020304"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00000 00360",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "00000 00360"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0074007200",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0074007200"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0406030204",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0406030204"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0800000021",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0800000021"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0616363 656",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0616363 656"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000160000",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0000160000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000 000000",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0000 000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0105000002",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0105000002"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000001402",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0000001402"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0014000600",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0014000600"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00007468 65",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "00007468 65"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0766572736",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0766572736"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000105",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0000000105"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0200001300",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0200001300"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0204050305",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0204050305"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0304140006",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0304140006"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0900060000",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0900060000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000100000",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0000100000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000100",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0000000100"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00000000 00",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "00000000 00"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0506000000",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0506000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 000000 0000",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "000000 0000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0502020204",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0502020204"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000001800",
+      "source": "http://mncoe.sch.lk/ref.rtf",
+      "data": {
+        "value": "0000001800"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 42053 visible characters across 12 pages",
+      "source": "https://mncoe.sch.lk/index.htm"
     }
   ],
   "observations": [
     {
       "host": "mncoe.sch.lk",
-      "addresses": [],
-      "status": "error",
-      "detail": "[Errno -3] Temporary failure in name resolution"
+      "addresses": [
+        "122.255.40.196"
+      ],
+      "status": "resolved",
+      "detail": "Public DNS resolved"
     },
     {
       "domain": "sch.lk",
       "status": "unknown",
       "expires_at": null,
-      "detail": "Domain is absent from RDAP"
+      "detail": "The read operation timed out"
+    },
+    {
+      "host": "mncoe.sch.lk",
+      "status": "expired",
+      "expires_at": "2020-02-17T05:29:59+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate has expired"
+    },
+    {
+      "url": "https://mncoe.sch.lk/index.htm",
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+    },
+    {
+      "url": "http://mncoe.sch.lk/index.htm",
+      "status_code": 200,
+      "final_url": "http://mncoe.sch.lk/index.htm",
+      "redirects": [],
+      "elapsed_ms": 6851,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://mncoe.sch.lk/index.htm",
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+    },
+    {
+      "url": "http://mncoe.sch.lk/index.htm",
+      "status_code": 200,
+      "final_url": "http://mncoe.sch.lk/index.htm",
+      "redirects": [],
+      "elapsed_ms": 16649,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "http://mncoe.sch.lk/About.htm",
+      "status_code": 200,
+      "final_url": "http://mncoe.sch.lk/About.htm",
+      "redirects": [],
+      "elapsed_ms": 7244,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "http://mncoe.sch.lk/map1.htm",
+      "status_code": 200,
+      "final_url": "http://mncoe.sch.lk/map1.htm",
+      "redirects": [],
+      "elapsed_ms": 8065,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "http://mncoe.sch.lk/events.htm",
+      "status_code": 200,
+      "final_url": "http://mncoe.sch.lk/events.htm",
+      "redirects": [],
+      "elapsed_ms": 790,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "http://mncoe.sch.lk/sustain.htm",
+      "status_code": 200,
+      "final_url": "http://mncoe.sch.lk/sustain.htm",
+      "redirects": [],
+      "elapsed_ms": 5179,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "http://mncoe.sch.lk/convo.htm",
+      "status_code": 200,
+      "final_url": "http://mncoe.sch.lk/convo.htm",
+      "redirects": [],
+      "elapsed_ms": 526,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "http://mncoe.sch.lk/under.htm",
+      "status_code": 200,
+      "final_url": "http://mncoe.sch.lk/under.htm",
+      "redirects": [],
+      "elapsed_ms": 13381,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "http://mncoe.sch.lk/course.htm",
+      "status_code": 200,
+      "final_url": "http://mncoe.sch.lk/course.htm",
+      "redirects": [],
+      "elapsed_ms": 8123,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "http://mncoe.sch.lk/syl.htm",
+      "status_code": 200,
+      "final_url": "http://mncoe.sch.lk/syl.htm",
+      "redirects": [],
+      "elapsed_ms": 779,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "http://mncoe.sch.lk/ref.rtf",
+      "status_code": 200,
+      "final_url": "http://mncoe.sch.lk/ref.rtf",
+      "redirects": [],
+      "elapsed_ms": 1255,
+      "content_type": "application/rtf",
+      "error": null
+    },
+    {
+      "url": "http://mncoe.sch.lk/intake.htm",
+      "status_code": 200,
+      "final_url": "http://mncoe.sch.lk/intake.htm",
+      "redirects": [],
+      "elapsed_ms": 11564,
+      "content_type": "text/html",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "http://mncoe.sch.lk/index.htm",
+      "path": "audit.output/mncoe.sch.lk/20261217.0605/snapshots/page-01-9d15653af37b.html",
+      "sha256": "9d15653af37bfae60da56d1a43cb65fa614e09cae3ee792f79731536f83ab007",
+      "bytes": 19412
+    },
+    {
+      "url": "http://mncoe.sch.lk/index.htm",
+      "path": "audit.output/mncoe.sch.lk/20261217.0605/snapshots/page-02-9d15653af37b.html",
+      "sha256": "9d15653af37bfae60da56d1a43cb65fa614e09cae3ee792f79731536f83ab007",
+      "bytes": 19412
+    },
+    {
+      "url": "http://mncoe.sch.lk/About.htm",
+      "path": "audit.output/mncoe.sch.lk/20261217.0605/snapshots/page-03-c32a6afb7bce.html",
+      "sha256": "c32a6afb7bce4779840c873dc992b3d34d46236fef3653059ec996b64e445578",
+      "bytes": 5260
+    },
+    {
+      "url": "http://mncoe.sch.lk/map1.htm",
+      "path": "audit.output/mncoe.sch.lk/20261217.0605/snapshots/page-04-34df02267164.html",
+      "sha256": "34df02267164aa70b0f61641dbe9bad0b80f5707154a7cfae835d9772bae7aef",
+      "bytes": 4325
+    },
+    {
+      "url": "http://mncoe.sch.lk/events.htm",
+      "path": "audit.output/mncoe.sch.lk/20261217.0605/snapshots/page-05-60d4e6ceec62.html",
+      "sha256": "60d4e6ceec625cdee174e7b40173fc83779554e45ee070458a8750d2d2c1b9af",
+      "bytes": 3327
+    },
+    {
+      "url": "http://mncoe.sch.lk/sustain.htm",
+      "path": "audit.output/mncoe.sch.lk/20261217.0605/snapshots/page-06-bb56985123b7.html",
+      "sha256": "bb56985123b71a5af0499a9988d4305d975d56b68190e98d0f63b92e28228b74",
+      "bytes": 1208
+    },
+    {
+      "url": "http://mncoe.sch.lk/convo.htm",
+      "path": "audit.output/mncoe.sch.lk/20261217.0605/snapshots/page-07-fbd40d79bf06.html",
+      "sha256": "fbd40d79bf0679c8228056371a1adf7a9e47affeb43d5e26331c80e9a3f3e163",
+      "bytes": 2179
+    },
+    {
+      "url": "http://mncoe.sch.lk/under.htm",
+      "path": "audit.output/mncoe.sch.lk/20261217.0605/snapshots/page-08-b0feb2ce32d3.html",
+      "sha256": "b0feb2ce32d34e75b32a4cc4d916b06618df693cb3d3d03bccd27e85f4a07ecb",
+      "bytes": 1790
+    },
+    {
+      "url": "http://mncoe.sch.lk/course.htm",
+      "path": "audit.output/mncoe.sch.lk/20261217.0605/snapshots/page-09-6b60bc380f89.html",
+      "sha256": "6b60bc380f8983612f73a65e678f2ea55758339f51877134afe8de78b1fd6541",
+      "bytes": 4347
+    },
+    {
+      "url": "http://mncoe.sch.lk/syl.htm",
+      "path": "audit.output/mncoe.sch.lk/20261217.0605/snapshots/page-10-b3f4ee55e6b7.html",
+      "sha256": "b3f4ee55e6b7a62bd3a5bd244d6c0ec7a8398c60e557e7adbee6f730fc359de4",
+      "bytes": 12332
+    },
+    {
+      "url": "http://mncoe.sch.lk/ref.rtf",
+      "path": "audit.output/mncoe.sch.lk/20261217.0605/snapshots/page-11-f68feea3ed66.html",
+      "sha256": "f68feea3ed66082be080c47e915d6e9b4b05d854cd82cabb5039b41ddfa7b404",
+      "bytes": 42419
+    },
+    {
+      "url": "http://mncoe.sch.lk/intake.htm",
+      "path": "audit.output/mncoe.sch.lk/20261217.0605/snapshots/page-12-416a9cdc5ebb.html",
+      "sha256": "416a9cdc5ebbb5309a1c98d621514e4c6b9b39aa174fd6c82bea81f1e8a32942",
+      "bytes": 356
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -63,63 +965,63 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "[Errno -3] Temporary failure in name resolution; No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; HTTP checks did not run; No redirect result was available; Browser TLS check did not complete; TLS expiry check did not run; TLS hostname check did not run",
+      "status": "fail",
+      "reason": "Detected generic hosting marker: under construction; Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011); TLS certificate has expired",
       "executed": true,
       "checks": [
         {
           "name": "dns_resolves",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "[Errno -3] Temporary failure in name resolution"
+          "status": "pass",
+          "reason": "Public DNS resolved"
         },
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "fail",
+          "reason": "Detected generic hosting marker: under construction"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "HTTP checks did not run"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "fail",
+          "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "TLS expiry check did not run"
+          "status": "fail",
+          "reason": "TLS certificate has expired"
         },
         {
           "name": "tls_hostname_matches",
@@ -163,7 +1065,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.42.157.162",
+    "egress_ip": "135.119.23.231",
     "country": "US",
     "runner": "github-actions",
     "proxy": false
