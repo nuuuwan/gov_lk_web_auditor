@@ -1,8 +1,8 @@
 # Website Audit: https://nhrdc.gov.lk/
 
-- Completed: 2026-12-17 06:39
+- Completed: 2026-12-18 06:37
 - Overall result: ⚫ Level 0
-- Vantage: 135.119.23.231 (US, github-actions)
+- Vantage: 172.200.175.131 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

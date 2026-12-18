@@ -1,8 +1,8 @@
 # Website Audit: https://www.skillsmin.gov.lk/
 
-- Completed: 2026-12-17 06:51
+- Completed: 2026-12-18 06:48
 - Overall result: 🔴 Level 1
-- Vantage: 135.119.23.231 (US, github-actions)
+- Vantage: 172.200.175.131 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: 0384615385 (3 phone numbers found); Email: info@skillsmin.gov.lk |
+| reachable_contacts | ✅ | Phone: +94 112 136500 (3 phone numbers found); Email: info@skillsmin.gov.lk |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

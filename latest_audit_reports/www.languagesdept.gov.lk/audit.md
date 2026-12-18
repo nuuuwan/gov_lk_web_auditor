@@ -1,8 +1,8 @@
 # Website Audit: https://www.languagesdept.gov.lk/
 
-- Completed: 2026-12-17 06:33
+- Completed: 2026-12-18 06:32
 - Overall result: 🟠 Level 2
-- Vantage: 135.119.23.231 (US, github-actions)
+- Vantage: 172.200.175.131 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: “Bhasha Mandiraya”, No 341/7, Kotte Road, Rajagiriya, Sri Lanka. Phone & Email +94 112 888 934 languages.dept.ad04@gmail; Phone: 023 2022 202 (4 phone numbers found); Email: languages.dept.ad04@gmail.com; Published named responsibility: department
+Published postal address: “Bhasha Mandiraya”, No 341/7, Kotte Road, Rajagiriya, Sri Lanka. Phone & Email +94 112 888 934 languages.dept.ad04@gmail; Phone: 023 2022 202 (5 phone numbers found); Email: languages.dept.ad04@gmail.com; Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: “Bhasha Mandiraya”, No 341/7, Kotte Road, Rajagiriya, Sri Lanka. Phone & Email +94 112 888 934 languages.dept.ad04@gmail |
-| reachable_contacts | ✅ | Phone: 023 2022 202 (4 phone numbers found); Email: languages.dept.ad04@gmail.com |
+| reachable_contacts | ✅ | Phone: 023 2022 202 (5 phone numbers found); Email: languages.dept.ad04@gmail.com |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

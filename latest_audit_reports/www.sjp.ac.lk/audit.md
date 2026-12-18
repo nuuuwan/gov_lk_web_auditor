@@ -1,8 +1,8 @@
 # Website Audit: http://www.sjp.ac.lk/
 
-- Completed: 2026-12-17 06:00
+- Completed: 2026-12-18 06:03
 - Overall result: 🟠 Level 2
-- Vantage: 135.119.23.231 (US, github-actions)
+- Vantage: 172.200.175.131 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,26 +33,26 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: University of Sri Jayewardenepura Gangodawila, Nugegoda, Sri Lanka. Location Map Tele: +94 11 2758000 +94 11 2802022 +94; Phone: +94 11 2758000 (23 phone numbers found); Email: rti@sjp.ac.lk (40 email addresses found); Published named responsibility: division
+Published postal address: University of Sri Jayewardenepura Gangodawila, Nugegoda, Sri Lanka. Location Map Tele: +94 11 2758000 +94 11 2802022 +94; Phone: +94 11 2802022 (20 phone numbers found); Email: rti@sjp.ac.lk (40 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: University of Sri Jayewardenepura Gangodawila, Nugegoda, Sri Lanka. Location Map Tele: +94 11 2758000 +94 11 2802022 +94 |
-| reachable_contacts | ✅ | Phone: +94 11 2758000 (23 phone numbers found); Email: rti@sjp.ac.lk (40 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 2802022 (20 phone numbers found); Email: rti@sjp.ac.lk (40 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing required documents evidence found; No passing legal basis evidence found; No passing published update date evidence found
+No passing eligibility criteria evidence found; No passing required documents evidence found; No passing legal basis evidence found; No passing processing time evidence found; No passing downloadable form evidence found; No passing published update date evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
 | eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
 | required_documents | ❓ | No passing required documents evidence found |
-| fees_and_payment | ✅ | Published fees and payment: free of charge |
+| fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ❓ | No passing legal basis evidence found |
-| processing_time | ✅ | Published processing time: 4 weeks |
-| downloadable_form | ✅ | Published downloadable form: https://www.sjp.ac.lk/downloads/regform-mc.pdf |
+| processing_time | ❓ | No passing processing time evidence found |
+| downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ❓ | No passing published update date evidence found |

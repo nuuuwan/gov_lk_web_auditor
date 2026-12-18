@@ -1,8 +1,8 @@
 # Website Audit: https://hc-dhaka.gov.lk/
 
-- Completed: 2026-12-17 06:20
+- Completed: 2026-12-18 06:19
 - Overall result: 🟠 Level 2
-- Vantage: 135.119.23.231 (US, github-actions)
+- Vantage: 172.200.175.131 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: House No.10, Rd No 62, Gulshan 2, Dhaka 1212 Email: slhc.dhaka@mfa.gov.lk Tel: +8802222296353 Register as a Sri Lankan A; Phone: 026-1184031 (15 phone numbers found); Email: slhc.dhaka@mfa.gov.lk (4 email addresses found); Published named responsibility: director
+Published postal address: House No.10, Rd No 62, Gulshan 2, Dhaka 1212 Email: slhc.dhaka@mfa.gov.lk Tel: +8802222296353 Register as a Sri Lankan A; Phone: 0-8374-10425 (23 phone numbers found); Email: john@example.com (7 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: House No.10, Rd No 62, Gulshan 2, Dhaka 1212 Email: slhc.dhaka@mfa.gov.lk Tel: +8802222296353 Register as a Sri Lankan A |
-| reachable_contacts | ✅ | Phone: 026-1184031 (15 phone numbers found); Email: slhc.dhaka@mfa.gov.lk (4 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0-8374-10425 (23 phone numbers found); Email: john@example.com (7 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❌
@@ -53,6 +53,6 @@ Published published update date: 1 January 2022
 | required_documents | ✅ | Published required documents: required documents |
 | fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ✅ | Published legal basis: regulations |
-| processing_time | ✅ | Published processing time: 30 days |
+| processing_time | ✅ | Published processing time: 3 working days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ❌ | Published published update date: 1 January 2022 |

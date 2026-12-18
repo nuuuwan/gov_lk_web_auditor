@@ -1,8 +1,8 @@
 # Website Audit: https://www.ibmbb.cmb.ac.lk/
 
-- Completed: 2026-12-17 06:07
+- Completed: 2026-12-18 06:08
 - Overall result: 🟠 Level 2
-- Vantage: 135.119.23.231 (US, github-actions)
+- Vantage: 172.200.175.131 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Permission to work after hours For Staff Claim for fees payable for examination services Application for email address C; Phone: 020 2021 202 (100 phone numbers found); Email: K@48G9-.BYBGNPTUT (3 email addresses found); Published named responsibility: director
+Published postal address: Permission to work after hours For Staff Claim for fees payable for examination services Application for email address C; Phone: 0 1 1 12 0 6 6 0 0 (346 phone numbers found); Email: info@ibmbb.cmb.ac.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Permission to work after hours For Staff Claim for fees payable for examination services Application for email address C |
-| reachable_contacts | ✅ | Phone: 020 2021 202 (100 phone numbers found); Email: K@48G9-.BYBGNPTUT (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0 1 1 12 0 6 6 0 0 (346 phone numbers found); Email: info@ibmbb.cmb.ac.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
