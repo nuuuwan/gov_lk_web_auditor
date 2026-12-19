@@ -1,8 +1,8 @@
 # Website Audit: https://www.defence.lk/
 
-- Completed: 2026-12-18 06:48
+- Completed: 2026-12-19 06:50
 - Overall result: 🟠 Level 2
-- Vantage: 172.200.175.131 (US, github-actions)
+- Vantage: 20.55.95.178 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Adverse Weather Conditions December 11, 2026 A special discussion to review the progress of measures being implemented b; Phone: +94 11 2354354 (2 phone numbers found); Email: dymindef@defence.lk (18 email addresses found); Published named responsibility: division
+Published postal address: Adverse Weather Conditions December 11, 2026 A special discussion to review the progress of measures being implemented b; Phone: +94 11 2354354 (2 phone numbers found); Email: adlsecparliment@defence.lk (18 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Adverse Weather Conditions December 11, 2026 A special discussion to review the progress of measures being implemented b |
-| reachable_contacts | ✅ | Phone: +94 11 2354354 (2 phone numbers found); Email: dymindef@defence.lk (18 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 2354354 (2 phone numbers found); Email: adlsecparliment@defence.lk (18 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

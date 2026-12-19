@@ -1,8 +1,8 @@
 # Website Audit: http://www.jfn.ac.lk/
 
-- Completed: 2026-12-18 06:03
+- Completed: 2026-12-19 06:01
 - Overall result: 🔴 Level 1
-- Vantage: 172.200.175.131 (US, github-actions)
+- Vantage: 20.55.95.178 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

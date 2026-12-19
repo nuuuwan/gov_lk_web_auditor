@@ -1,8 +1,8 @@
 # Website Audit: https://coastguard.gov.lk/
 
-- Completed: 2026-12-18 06:02
+- Completed: 2026-12-19 06:02
 - Overall result: 🟠 Level 2
-- Vantage: 172.200.175.131 (US, github-actions)
+- Vantage: 20.55.95.178 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -14,7 +14,7 @@ Baseline website grade
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTPS probes passed; failing variants: http://coastguard.gov.lk/: Probe 2: timed out; http://coastguard.gov.lk/: Probe 4: timed out; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid
+Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTPS probes passed; failing variants: https://coastguard.gov.lk/: Probe 1: timed out; http://coastguard.gov.lk/: Probe 2: timed out; http://coastguard.gov.lk/: Probe 4: timed out; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 | site_not_defaced | ✅ | No defacement marker found |
 | content_relevant | ✅ | No unrelated-content marker found |
 | hosting_configured | ✅ | No generic-hosting marker found |
-| http_available | ✅ | HTTPS probes passed; failing variants: http://coastguard.gov.lk/: Probe 2: timed out; http://coastguard.gov.lk/: Probe 4: timed out |
+| http_available | ✅ | HTTPS probes passed; failing variants: https://coastguard.gov.lk/: Probe 1: timed out; http://coastguard.gov.lk/: Probe 2: timed out; http://coastguard.gov.lk/: Probe 4: timed out |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ✅ | No browser-blocking TLS error found |
 | tls_not_expired | ✅ | TLS certificate valid |
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: , Colombo 06, Sri Lanka; Phone: +94 412 260 312 (6 phone numbers found); Email: dgsecretariat@coastguard.gov.lk (3 email addresses found); Published named responsibility: director
+Published postal address: , Colombo 06, Sri Lanka; Phone: +94 412 260 312 (10 phone numbers found); Email: dgsecretariat@coastguard.gov.lk (4 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: , Colombo 06, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 412 260 312 (6 phone numbers found); Email: dgsecretariat@coastguard.gov.lk (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 412 260 312 (10 phone numbers found); Email: dgsecretariat@coastguard.gov.lk (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

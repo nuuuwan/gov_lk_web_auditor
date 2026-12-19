@@ -1,8 +1,8 @@
 # Website Audit: https://www.nmra.gov.lk/
 
-- Completed: 2026-12-18 06:28
+- Completed: 2026-12-19 06:29
 - Overall result: 🟠 Level 2
-- Vantage: 172.200.175.131 (US, github-actions)
+- Vantage: 20.55.95.178 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: , No. 130, W.A.D Ramanayaka Mawatha, Colombo 02, Sri Lanka; Phone: +94 11 2687743 (16 phone numbers found); Email: info@nmra.gov.lk (58 email addresses found); Published named responsibility: division
+Published postal address: , No. 130, W.A.D Ramanayaka Mawatha, Colombo 02, Sri Lanka; Phone: +94 11 2698897 (16 phone numbers found); Email: info@nmra.gov.lk (58 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: , No. 130, W.A.D Ramanayaka Mawatha, Colombo 02, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 11 2687743 (16 phone numbers found); Email: info@nmra.gov.lk (58 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 2698897 (16 phone numbers found); Email: info@nmra.gov.lk (58 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓
@@ -54,5 +54,5 @@ No passing eligibility criteria evidence found; No passing published update date
 | fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ✅ | Published processing time: 6 months |
-| downloadable_form | ✅ | Published downloadable form: https://cdn.prod.website-files.com/666d0695ca3ba7fa496a5068/6b1bb264004cb87e50bb548b_Final_F-PD-002%20MRP%20Revision%20Request%20(Medicine%20and%20IOL%20Applications).pdf |
+| downloadable_form | ✅ | Published downloadable form: https://cdn.prod.website-files.com/666d0695ca3ba7fa496a5068/6b24ceba80539759729d69c6_MRP%20revision%20IOL%20-%20New%20Microsoft%20Word%20Document%20-%20to%20send.pdf |
 | published_update_date | ❓ | No passing published update date evidence found |

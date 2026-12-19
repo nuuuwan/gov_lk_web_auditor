@@ -1,8 +1,8 @@
 # Website Audit: https://www.fisheries.gov.lk/
 
-- Completed: 2026-12-18 06:49
+- Completed: 2026-12-19 06:52
 - Overall result: 🟠 Level 2
-- Vantage: 172.200.175.131 (US, github-actions)
+- Vantage: 20.55.95.178 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,26 +33,26 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Contact & Support New Secretariat, Maligawatta, Colombo 10, Sri Lanka; Phone: 0 0 1 .709-1.528 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found); Published named responsibility: director
+Published postal address: document\\nBank account details (if required)\\nInformation on fish supply capacity\\nApplication Form: CFC Fish Supplie; Phone: 0 0 1-1.265 1.26 (124 phone numbers found); Email: info@northsea.lk (50 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: Contact & Support New Secretariat, Maligawatta, Colombo 10, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 0 0 1 .709-1.528 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found) |
+| postal_address | ✅ | Published postal address: document\\nBank account details (if required)\\nInformation on fish supply capacity\\nApplication Form: CFC Fish Supplie |
+| reachable_contacts | ✅ | Phone: 0 0 1-1.265 1.26 (124 phone numbers found); Email: info@northsea.lk (50 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing required documents evidence found; No passing processing time evidence found; No passing downloadable form evidence found
+No passing downloadable form evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
-| eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
-| required_documents | ❓ | No passing required documents evidence found |
-| fees_and_payment | ✅ | Published fees and payment: rs, |
+| eligibility_criteria | ✅ | Published eligibility criteria: eligibility |
+| required_documents | ✅ | Published required documents: supporting documents |
+| fees_and_payment | ✅ | Published fees and payment: No fee |
 | legal_basis | ✅ | Published legal basis: regulations |
-| processing_time | ❓ | No passing processing time evidence found |
+| processing_time | ✅ | Published processing time: 6 months |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ✅ | Published published update date: 17 December 2026 |
+| published_update_date | ✅ | Published published update date: 18 December 2026 |

@@ -1,8 +1,8 @@
 # Website Audit: https://un-geneva.gov.lk/
 
-- Completed: 2026-12-18 06:23
+- Completed: 2026-12-19 06:24
 - Overall result: 🟠 Level 2
-- Vantage: 172.200.175.131 (US, github-actions)
+- Vantage: 20.55.95.178 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code Our Commitment The Permanent Mission of Sri Lanka to the United Nations Office in; Phone: 022 919 12 50 (8 phone numbers found); Email: prun.geneva@mfa.gov.lk (4 email addresses found); Published named responsibility: director
+Published postal address: on the booking. Send verification code Our Commitment The Permanent Mission of Sri Lanka to the United Nations Office in; Phone: 0850899999 (8 phone numbers found); Email: john@example.com (4 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code Our Commitment The Permanent Mission of Sri Lanka to the United Nations Office in |
-| reachable_contacts | ✅ | Phone: 022 919 12 50 (8 phone numbers found); Email: prun.geneva@mfa.gov.lk (4 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0850899999 (8 phone numbers found); Email: john@example.com (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
@@ -51,7 +51,7 @@ No passing eligibility criteria evidence found; No passing legal basis evidence 
 | --- | --- | --- |
 | eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
 | required_documents | ✅ | Published required documents: required documents |
-| fees_and_payment | ✅ | Published fees and payment: rS9 |
+| fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
