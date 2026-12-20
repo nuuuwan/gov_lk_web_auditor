@@ -1,8 +1,8 @@
 # Website Audit: http://www.kln.ac.lk/
 
-- Completed: 2026-12-19 06:00
+- Completed: 2026-12-20 06:01
 - Overall result: 🟠 Level 2
-- Vantage: 20.55.95.178 (US, github-actions)
+- Vantage: 52.165.103.107 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: University of Kelaniya, No. 218, Kandy Road, Dalugama, Kelaniya 11600, Sri Lanka | Telephone +94 112 903 903 | Other Tel; Phone: 0389610389 (30 phone numbers found); Email: oneuok@kln.ac.lk (4 email addresses found); Published named responsibility: department
+Published postal address: University of Kelaniya, No. 218, Kandy Road, Dalugama, Kelaniya 11600, Sri Lanka | Telephone +94 112 903 903 | Other Tel; Phone: 0256410256 (16 phone numbers found); Email: oneuok@kln.ac.lk (4 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: University of Kelaniya, No. 218, Kandy Road, Dalugama, Kelaniya 11600, Sri Lanka \| Telephone +94 112 903 903 \| Other Tel |
-| reachable_contacts | ✅ | Phone: 0389610389 (30 phone numbers found); Email: oneuok@kln.ac.lk (4 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0256410256 (16 phone numbers found); Email: oneuok@kln.ac.lk (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

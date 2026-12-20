@@ -1,8 +1,8 @@
 # Website Audit: https://cleansrilanka.gov.lk/
 
-- Completed: 2026-12-19 06:56
-- Overall result: 🔴 Level 1
-- Vantage: 20.55.95.178 (US, github-actions)
+- Completed: 2026-12-20 06:56
+- Overall result: 🟠 Level 2
+- Vantage: 52.165.103.107 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -29,20 +29,30 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 | tls_not_expired | ✅ | TLS certificate valid |
 | tls_hostname_matches | ✅ | TLS certificate valid |
 
-## 🟠 Level 2: ❓
+## 🟠 Level 2: ✅
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-No email evidence found
+Published postal address: * Phone Number * Organization / Company (Optional) Contacting Need * Choose Contacting Need... Donation Related Event Re; Phone: +94 11 20 60 800 (5 phone numbers found); Email: contact@cleansrilanka.gov.lk; Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: Clean Sri Lanka Secretariat 150, Sri Uththarananda Mawatha , Lotus Building, Colombo 03 |
-| reachable_contacts | ❓ | No email evidence found |
-| named_responsibility | ✅ | Published named responsibility: director |
+| postal_address | ✅ | Published postal address: * Phone Number * Organization / Company (Optional) Contacting Need * Choose Contacting Need... Donation Related Event Re |
+| reachable_contacts | ✅ | Phone: +94 11 20 60 800 (5 phone numbers found); Email: contact@cleansrilanka.gov.lk |
+| named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-Not run because 🟠 Level 2 did not pass
+No passing eligibility criteria evidence found; No passing required documents evidence found; No passing processing time evidence found
+
+| Test | Result | Details |
+| --- | --- | --- |
+| eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
+| required_documents | ❓ | No passing required documents evidence found |
+| fees_and_payment | ✅ | Published fees and payment: rs, |
+| legal_basis | ✅ | Published legal basis: gazette |
+| processing_time | ❓ | No passing processing time evidence found |
+| downloadable_form | ✅ | Published downloadable form: https://www.cleansrilanka.gov.lk/uploads/docs/article-writer-application-en.pdf |
+| published_update_date | ✅ | Published published update date: 30 November 2026 |

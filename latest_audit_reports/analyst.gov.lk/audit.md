@@ -1,8 +1,8 @@
 # Website Audit: https://analyst.gov.lk/
 
-- Completed: 2026-12-19 06:34
+- Completed: 2026-12-20 06:31
 - Overall result: 🟠 Level 2
-- Vantage: 20.55.95.178 (US, github-actions)
+- Vantage: 52.165.103.107 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: No 31, Isuru Mawatha, Pelawatta, Battaramulla. Phone : +94 112 176 800 , +94 112 786 395 Fax : +94 112 786 394 , +94 112; Phone: 0249895639 (16 phone numbers found); Email: info@analyst.gov.lk; Published named responsibility: division
+Published postal address: No 31, Isuru Mawatha, Pelawatta, Battaramulla. Phone : +94 112 176 800 , +94 112 786 395 Fax : +94 112 786 394 , +94 112; Phone: 0.461538461 (16 phone numbers found); Email: info@analyst.gov.lk; Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: No 31, Isuru Mawatha, Pelawatta, Battaramulla. Phone : +94 112 176 800 , +94 112 786 395 Fax : +94 112 786 394 , +94 112 |
-| reachable_contacts | ✅ | Phone: 0249895639 (16 phone numbers found); Email: info@analyst.gov.lk |
+| reachable_contacts | ✅ | Phone: 0.461538461 (16 phone numbers found); Email: info@analyst.gov.lk |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

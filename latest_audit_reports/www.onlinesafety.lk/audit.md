@@ -1,8 +1,8 @@
 # Website Audit: https://www.onlinesafety.lk/
 
-- Completed: 2026-12-19 05:58
+- Completed: 2026-12-20 05:59
 - Overall result: ⚫ Level 0
-- Vantage: 20.55.95.178 (US, github-actions)
+- Vantage: 52.165.103.107 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
