@@ -1,8 +1,8 @@
 # Website Audit: https://dsd.samurdhi.gov.lk/
 
-- Completed: 2026-12-20 06:37
+- Completed: 2026-12-21 06:51
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.103.107 (US, github-actions)
+- Vantage: 20.169.65.212 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,19 +33,19 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 15 PM Head Office Colombo, Sri Lanka; Phone: 011-2889002 (295 phone numbers found); Email: dpo@samurdhi.gov.lk (25 email addresses found); Published named responsibility: director
+Published postal address: 15 PM Head Office Colombo, Sri Lanka; Phone: 011-2872202 (101 phone numbers found); Email: info@samurdhi.gov.lk (25 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 15 PM Head Office Colombo, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 011-2889002 (295 phone numbers found); Email: dpo@samurdhi.gov.lk (25 email addresses found) |
+| reachable_contacts | ✅ | Phone: 011-2872202 (101 phone numbers found); Email: info@samurdhi.gov.lk (25 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
-## 🟢 Level 3: ❓
+## 🟢 Level 3: ❌
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing required documents evidence found; No passing published update date evidence found
+Published published update date: 01 Jan 1970
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -55,4 +55,4 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ✅ | Published processing time: 3 months |
 | downloadable_form | ✅ | Published downloadable form: https://dsd.samurdhi.gov.lk/sam_doc/Right_to_Information_Act(e).pdf |
-| published_update_date | ❓ | No passing published update date evidence found |
+| published_update_date | ❌ | Published published update date: 01 Jan 1970 |

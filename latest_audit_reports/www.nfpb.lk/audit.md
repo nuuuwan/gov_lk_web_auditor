@@ -1,8 +1,8 @@
 # Website Audit: https://www.nfpb.lk/
 
-- Completed: 2026-12-20 05:53
+- Completed: 2026-12-21 05:56
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.103.107 (US, github-actions)
+- Vantage: 20.169.65.212 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

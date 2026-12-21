@@ -1,8 +1,8 @@
 # Website Audit: https://www.gov.lk/
 
-- Completed: 2026-12-20 06:02
+- Completed: 2026-12-21 06:10
 - Overall result: 🔴 Level 1
-- Vantage: 52.165.103.107 (US, github-actions)
+- Vantage: 20.169.65.212 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (178 phone numbers found); Email: towersl@sltnet.lk (71 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (242 phone numbers found); Email: valdept.sec@gmail.com (103 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

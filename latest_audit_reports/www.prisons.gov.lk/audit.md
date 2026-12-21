@@ -1,8 +1,8 @@
 # Website Audit: http://www.prisons.gov.lk/
 
-- Completed: 2026-12-20 06:31
+- Completed: 2026-12-21 06:40
 - Overall result: ⚫ Level 0
-- Vantage: 52.165.103.107 (US, github-actions)
+- Vantage: 20.169.65.212 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

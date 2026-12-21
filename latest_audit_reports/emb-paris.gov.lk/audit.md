@@ -1,8 +1,8 @@
 # Website Audit: https://emb-paris.gov.lk/
 
-- Completed: 2026-12-20 06:21
+- Completed: 2026-12-21 06:27
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.103.107 (US, github-actions)
+- Vantage: 20.169.65.212 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,19 +33,19 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 16 rue Spontini 75016 Paris France GENERAL EMAIL : slemb.paris@mfa.gov.lk CONSULAR EMAIL: consular.paris@mfa.gov.lk TOUR; Phone: +330155733131 (8 phone numbers found); Email: slemb.paris@mfa.gov.lk (5 email addresses found); Published named responsibility: director
+Published postal address: 16 rue Spontini 75016 Paris France GENERAL EMAIL : slemb.paris@mfa.gov.lk CONSULAR EMAIL: consular.paris@mfa.gov.lk TOUR; Phone: 0000000000 (8 phone numbers found); Email: john@example.com (5 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 16 rue Spontini 75016 Paris France GENERAL EMAIL : slemb.paris@mfa.gov.lk CONSULAR EMAIL: consular.paris@mfa.gov.lk TOUR |
-| reachable_contacts | ✅ | Phone: +330155733131 (8 phone numbers found); Email: slemb.paris@mfa.gov.lk (5 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0000000000 (8 phone numbers found); Email: john@example.com (5 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
-## 🟢 Level 3: ❌
+## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-Published published update date: 6 December 2024
+No passing downloadable form evidence found; No passing published update date evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -55,4 +55,4 @@ Published published update date: 6 December 2024
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ❌ | Published published update date: 6 December 2024 |
+| published_update_date | ❓ | No passing published update date evidence found |
