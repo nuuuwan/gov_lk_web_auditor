@@ -1,8 +1,8 @@
 # Website Audit: https://pgims.pdn.ac.lk/
 
-- Completed: 2026-12-21 06:08
+- Completed: 2026-12-22 06:02
 - Overall result: 🔴 Level 1
-- Vantage: 20.169.65.212 (US, github-actions)
+- Vantage: 3.42.157.51 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

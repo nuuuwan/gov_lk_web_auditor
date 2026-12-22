@@ -1,8 +1,8 @@
 # Website Audit: https://emb-hanoi.gov.lk/
 
-- Completed: 2026-12-21 06:26
+- Completed: 2026-12-22 06:17
 - Overall result: 🟠 Level 2
-- Vantage: 20.169.65.212 (US, github-actions)
+- Vantage: 3.42.157.51 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code Our Mission We strive to serve as a dynamic bridge connecting Sri Lanka and Viet ; Phone: +842437341894 (13 phone numbers found); Email: john@example.com (3 email addresses found); Published named responsibility: department
+Published postal address: on the booking. Send verification code Our Mission We strive to serve as a dynamic bridge connecting Sri Lanka and Viet ; Phone: 0310270009 (13 phone numbers found); Email: slemb.hanoi@mfa.gov.lk (3 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code Our Mission We strive to serve as a dynamic bridge connecting Sri Lanka and Viet  |
-| reachable_contacts | ✅ | Phone: +842437341894 (13 phone numbers found); Email: john@example.com (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0310270009 (13 phone numbers found); Email: slemb.hanoi@mfa.gov.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

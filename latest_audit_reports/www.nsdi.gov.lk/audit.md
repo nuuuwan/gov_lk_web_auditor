@@ -1,8 +1,8 @@
 # Website Audit: https://www.nsdi.gov.lk/
 
-- Completed: 2026-12-21 06:02
+- Completed: 2026-12-22 05:58
 - Overall result: 🟠 Level 2
-- Vantage: 20.169.65.212 (US, github-actions)
+- Vantage: 3.42.157.51 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

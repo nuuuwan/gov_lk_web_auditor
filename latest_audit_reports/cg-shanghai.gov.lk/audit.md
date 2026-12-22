@@ -1,8 +1,8 @@
 # Website Audit: https://cg-shanghai.gov.lk/
 
-- Completed: 2026-12-21 06:25
+- Completed: 2026-12-22 06:16
 - Overall result: 🟠 Level 2
-- Vantage: 20.169.65.212 (US, github-actions)
+- Vantage: 3.42.157.51 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Room 202, Building A, Shanghai Mixc, 1799 Wuzhong Road, Shanghai, 201103, People's Republic of China Telephone: ( 0086)-; Phone: 0086)-21-6237 (13 phone numbers found); Email: slcg.shanghai@mfa.gov.lk (2 email addresses found); Published named responsibility: director
+Published postal address: Room 202, Building A, Shanghai Mixc, 1799 Wuzhong Road, Shanghai, 201103, People's Republic of China Telephone: ( 0086)-; Phone: 06.94524768 (13 phone numbers found); Email: john@example.com (2 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Room 202, Building A, Shanghai Mixc, 1799 Wuzhong Road, Shanghai, 201103, People's Republic of China Telephone: ( 0086)- |
-| reachable_contacts | ✅ | Phone: 0086)-21-6237 (13 phone numbers found); Email: slcg.shanghai@mfa.gov.lk (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 06.94524768 (13 phone numbers found); Email: john@example.com (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
