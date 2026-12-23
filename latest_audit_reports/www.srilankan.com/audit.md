@@ -1,8 +1,8 @@
 # Website Audit: https://www.srilankan.com/
 
-- Completed: 2026-12-22 06:33
+- Completed: 2026-12-23 06:39
 - Overall result: 🔴 Level 1
-- Vantage: 3.42.157.51 (US, github-actions)
+- Vantage: 20.84.150.198 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

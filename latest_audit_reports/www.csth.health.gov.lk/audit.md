@@ -1,8 +1,8 @@
 # Website Audit: https://www.csth.health.gov.lk/
 
-- Completed: 2026-12-22 06:22
+- Completed: 2026-12-23 06:28
 - Overall result: 🔴 Level 1
-- Vantage: 3.42.157.51 (US, github-actions)
+- Vantage: 20.84.150.198 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

@@ -1,8 +1,8 @@
 # Website Audit: http://www.mgncoe.sch.lk/
 
-- Completed: 2026-12-22 06:05
+- Completed: 2026-12-23 06:08
 - Overall result: ⚫ Level 0
-- Vantage: 3.42.157.51 (US, github-actions)
+- Vantage: 20.84.150.198 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -23,7 +23,7 @@ Detected generic hosting marker: under construction; Probe 1: [SSL: CERTIFICATE_
 | site_not_defaced | ✅ | No defacement marker found |
 | content_relevant | ✅ | No unrelated-content marker found |
 | hosting_configured | ❌ | Detected generic hosting marker: under construction |
-| http_available | ❓ | An HTTP probe was transient |
+| http_available | ✅ | HTTP probes did not all fail |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ❌ | Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011) |
 | tls_not_expired | ❌ | TLS certificate has expired |

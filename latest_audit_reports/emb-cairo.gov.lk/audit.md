@@ -1,8 +1,8 @@
 # Website Audit: https://emb-cairo.gov.lk/
 
-- Completed: 2026-12-22 06:21
+- Completed: 2026-12-23 06:26
 - Overall result: 🟠 Level 2
-- Vantage: 3.42.157.51 (US, github-actions)
+- Vantage: 20.84.150.198 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code H.E. the President of Sri Lanka Hon. Prime Minister of Sri Lanka Hon. Minister of; Phone: 0020227350 (13 phone numbers found); Email: john@example.com (3 email addresses found); Published named responsibility: director
+Published postal address: on the booking. Send verification code H.E. the President of Sri Lanka Hon. Prime Minister of Sri Lanka Hon. Minister of; Phone: 00 202 2735 4 (13 phone numbers found); Email: slemb.cairo@mfa.gov.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code H.E. the President of Sri Lanka Hon. Prime Minister of Sri Lanka Hon. Minister of |
-| reachable_contacts | ✅ | Phone: 0020227350 (13 phone numbers found); Email: john@example.com (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: 00 202 2735 4 (13 phone numbers found); Email: slemb.cairo@mfa.gov.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
@@ -53,6 +53,6 @@ No passing eligibility criteria evidence found; No passing downloadable form evi
 | required_documents | ✅ | Published required documents: required documents |
 | fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ✅ | Published legal basis: circular |
-| processing_time | ✅ | Published processing time: 02 working days |
+| processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ✅ | Published published update date: 11/12/2026 |

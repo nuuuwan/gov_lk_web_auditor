@@ -1,8 +1,8 @@
 # Website Audit: https://hc-canberra.gov.lk/
 
-- Completed: 2026-12-22 06:16
+- Completed: 2026-12-23 06:20
 - Overall result: 🟠 Level 2
-- Vantage: 3.42.157.51 (US, github-actions)
+- Vantage: 20.84.150.198 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -53,6 +53,6 @@ No passing downloadable form evidence found; No passing published update date ev
 | required_documents | ✅ | Published required documents: supporting documents |
 | fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ✅ | Published legal basis: legal basis |
-| processing_time | ✅ | Published processing time: 8 weeks |
+| processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ❓ | No passing published update date evidence found |

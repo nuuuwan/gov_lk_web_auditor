@@ -1,8 +1,8 @@
 # Website Audit: https://emb-jakarta.gov.lk/
 
-- Completed: 2026-12-22 06:17
+- Completed: 2026-12-23 06:21
 - Overall result: 🟠 Level 2
-- Vantage: 3.42.157.51 (US, github-actions)
+- Vantage: 20.84.150.198 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Jl. Putri Hijau Dalam No. 4 C-G, Medan 20111 - Indonesia Tel: +62 (61) - 4144777 Honorary Consul of Sri Lanka - Bali Add; Phone: 03-8544-0425 (13 phone numbers found); Email: john@example.com (3 email addresses found); Published named responsibility: director
+Published postal address: Jl. Putri Hijau Dalam No. 4 C-G, Medan 20111 - Indonesia Tel: +62 (61) - 4144777 Honorary Consul of Sri Lanka - Bali Add; Phone: 0223872725 (13 phone numbers found); Email: slemb.jakarta@mfa.gov.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Jl. Putri Hijau Dalam No. 4 C-G, Medan 20111 - Indonesia Tel: +62 (61) - 4144777 Honorary Consul of Sri Lanka - Bali Add |
-| reachable_contacts | ✅ | Phone: 03-8544-0425 (13 phone numbers found); Email: john@example.com (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0223872725 (13 phone numbers found); Email: slemb.jakarta@mfa.gov.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❌
@@ -53,6 +53,6 @@ Published published update date: 6 August 1952
 | required_documents | ✅ | Published required documents: documents required |
 | fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ❓ | No passing legal basis evidence found |
-| processing_time | ✅ | Published processing time: 10 weeks |
+| processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ❌ | Published published update date: 6 August 1952 |

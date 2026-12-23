@@ -1,8 +1,8 @@
 # Website Audit: https://www.fcd.gov.lk/
 
-- Completed: 2026-12-22 06:40
+- Completed: 2026-12-23 06:46
 - Overall result: ⚫ Level 0
-- Vantage: 3.42.157.51 (US, github-actions)
+- Vantage: 20.84.150.198 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

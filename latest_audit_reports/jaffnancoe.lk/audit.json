@@ -1,16 +1,16 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "fc891bff-6076-432e-b791-30250d7cd6d8",
+  "audit_id": "8b4a3269-fd89-458c-bf6e-4873e4ab49ad",
   "url": "https://jaffnancoe.lk/",
   "normalized_url": "https://jaffnancoe.lk/",
-  "started_at": "2026-12-22T06:03:49.006855+05:30",
-  "completed_at": "2026-12-22T06:04:02.479783+05:30",
+  "started_at": "2026-12-23T06:05:54.368091+05:30",
+  "completed_at": "2026-12-23T06:06:01.898892+05:30",
   "result": {
     "status": "fail",
     "confidence": 1.0,
     "reasons": [
-      "tls_browser_trusted: Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
-      "tls_not_expired: TLS certificate has expired"
+      "tls_browser_trusted: Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'jaffnancoe.lk'. (_ssl.c:1011)",
+      "tls_hostname_matches: TLS certificate does not match the hostname"
     ]
   },
   "evidence": [
@@ -18,71 +18,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-22T06:03:59.273835+05:30"
+      "observed_at": "2026-12-23T06:05:55.147676+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
-      "detail": "The read operation timed out",
-      "observed_at": "2026-12-22T06:03:59.273857+05:30"
+      "detail": "Domain is absent from RDAP",
+      "observed_at": "2026-12-23T06:05:55.147698+05:30"
     },
     {
-      "check": "tls_expired",
+      "check": "tls_hostname",
       "status": "fail",
-      "detail": "TLS certificate has expired",
-      "observed_at": "2026-12-22T06:03:59.369041+05:30"
+      "detail": "TLS certificate does not match the hostname",
+      "observed_at": "2026-12-23T06:05:55.780907+05:30"
     },
     {
       "check": "tls_browser_error",
       "status": "fail",
-      "detail": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "detail": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'jaffnancoe.lk'. (_ssl.c:1011)",
       "source": "https://jaffnancoe.lk/",
-      "observed_at": "2026-12-22T06:04:02.472912+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at http://jaffnancoe.lk/",
-      "source": "http://jaffnancoe.lk/",
-      "observed_at": "2026-12-22T06:04:02.472935+05:30"
+      "observed_at": "2026-12-23T06:06:01.898743+05:30"
     },
     {
       "check": "tls_browser_error",
       "status": "fail",
-      "detail": "Probe 3: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
-      "source": "https://jaffnancoe.lk/",
-      "observed_at": "2026-12-22T06:04:02.472939+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at http://jaffnancoe.lk/",
+      "detail": "Probe 2: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'jaffnancoe.lk'. (_ssl.c:1011)",
       "source": "http://jaffnancoe.lk/",
-      "observed_at": "2026-12-22T06:04:02.472942+05:30"
+      "observed_at": "2026-12-23T06:06:01.898760+05:30"
     },
     {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "http://jaffnancoe.lk/",
-      "data": {
-        "value": "0950635027"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "http://jaffnancoe.lk/",
-      "data": {
-        "value": "0950635027"
-      }
-    },
-    {
-      "check": "page_text",
+      "check": "tls_browser_error",
       "status": "fail",
-      "detail": "Only 80 visible characters across 2 pages; below substance threshold 200",
-      "source": "https://jaffnancoe.lk/"
+      "detail": "Probe 3: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'jaffnancoe.lk'. (_ssl.c:1011)",
+      "source": "https://jaffnancoe.lk/",
+      "observed_at": "2026-12-23T06:06:01.898764+05:30"
+    },
+    {
+      "check": "tls_browser_error",
+      "status": "fail",
+      "detail": "Probe 4: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'jaffnancoe.lk'. (_ssl.c:1011)",
+      "source": "http://jaffnancoe.lk/",
+      "observed_at": "2026-12-23T06:06:01.898767+05:30"
     }
   ],
   "observations": [
@@ -98,14 +74,14 @@
       "domain": "jaffnancoe.lk",
       "status": "unknown",
       "expires_at": null,
-      "detail": "The read operation timed out"
+      "detail": "Domain is absent from RDAP"
     },
     {
       "host": "jaffnancoe.lk",
-      "status": "expired",
-      "expires_at": "2026-10-27T05:29:59+05:30",
-      "hostname_valid": true,
-      "detail": "TLS certificate has expired"
+      "status": "hostname_error",
+      "expires_at": "2027-05-20T21:04:46+05:30",
+      "hostname_valid": false,
+      "detail": "TLS certificate does not match the hostname"
     },
     {
       "url": "https://jaffnancoe.lk/",
@@ -114,16 +90,16 @@
       "redirects": [],
       "elapsed_ms": null,
       "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'jaffnancoe.lk'. (_ssl.c:1011)"
     },
     {
       "url": "http://jaffnancoe.lk/",
-      "status_code": 200,
-      "final_url": "http://jaffnancoe.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 100,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'jaffnancoe.lk'. (_ssl.c:1011)"
     },
     {
       "url": "https://jaffnancoe.lk/",
@@ -132,32 +108,19 @@
       "redirects": [],
       "elapsed_ms": null,
       "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'jaffnancoe.lk'. (_ssl.c:1011)"
     },
     {
       "url": "http://jaffnancoe.lk/",
-      "status_code": 200,
-      "final_url": "http://jaffnancoe.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 97,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'jaffnancoe.lk'. (_ssl.c:1011)"
     }
   ],
-  "snapshots": [
-    {
-      "url": "http://jaffnancoe.lk/",
-      "path": "audit.output/jaffnancoe.lk/20261222.0603/snapshots/page-01-afb3516c7ca9.html",
-      "sha256": "afb3516c7ca9e3bd54cbedbeb952fad47eeb420c7e72b4152c3894f616f35d76",
-      "bytes": 12084
-    },
-    {
-      "url": "http://jaffnancoe.lk/",
-      "path": "audit.output/jaffnancoe.lk/20261222.0603/snapshots/page-02-837cbb774662.html",
-      "sha256": "837cbb774662620df2697b25da1f0c76864c04b6175fd1504fd82cfcaecad111",
-      "bytes": 12095
-    }
-  ],
+  "snapshots": [],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -172,7 +135,7 @@
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
       "status": "fail",
-      "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011); TLS certificate has expired",
+      "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'jaffnancoe.lk'. (_ssl.c:1011); TLS certificate does not match the hostname",
       "executed": true,
       "checks": [
         {
@@ -185,55 +148,55 @@
           "name": "domain_not_parked",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 2 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 2 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 2 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 2 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "HTTP checks did not run"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
           "status": "fail",
-          "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+          "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'jaffnancoe.lk'. (_ssl.c:1011)"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "fail",
-          "reason": "TLS certificate has expired"
+          "status": "inconclusive",
+          "reason": "TLS expiry check did not run"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "TLS hostname check did not run"
+          "status": "fail",
+          "reason": "TLS certificate does not match the hostname"
         }
       ]
     },
@@ -271,7 +234,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.42.157.51",
+    "egress_ip": "20.84.150.198",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

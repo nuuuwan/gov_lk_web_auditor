@@ -1,23 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "d6435894-e303-4f4d-8d46-bd7f781668fc",
+  "audit_id": "5a10d833-2dc1-4b95-ba57-3c3f1d9af111",
   "url": "https://slibtec.gov.lk/",
   "normalized_url": "https://slibtec.gov.lk/",
-  "started_at": "2026-12-22T06:36:33.770699+05:30",
-  "completed_at": "2026-12-22T06:38:54.387433+05:30",
+  "started_at": "2026-12-23T06:43:49.903569+05:30",
+  "completed_at": "2026-12-23T06:44:13.354151+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: An HTTP probe was transient",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: timed out",
-      "tls_hostname_matches: timed out"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -25,47 +26,618 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-22T06:36:44.258241+05:30"
+      "observed_at": "2026-12-23T06:43:50.537840+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
-      "detail": "The read operation timed out",
-      "observed_at": "2026-12-22T06:36:44.258269+05:30"
+      "detail": "Domain is absent from RDAP",
+      "observed_at": "2026-12-23T06:43:50.537863+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "timed out",
-      "observed_at": "2026-12-22T06:36:54.262764+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-23T06:43:51.194063+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: timed out",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://slibtec.gov.lk/",
       "source": "https://slibtec.gov.lk/",
-      "observed_at": "2026-12-22T06:38:54.387267+05:30"
+      "observed_at": "2026-12-23T06:44:12.628837+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 2: timed out",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://slibtec.gov.lk/",
       "source": "http://slibtec.gov.lk/",
-      "observed_at": "2026-12-22T06:38:54.387291+05:30"
+      "observed_at": "2026-12-23T06:44:12.628857+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 3: timed out",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://slibtec.gov.lk/",
       "source": "https://slibtec.gov.lk/",
-      "observed_at": "2026-12-22T06:38:54.387294+05:30"
+      "observed_at": "2026-12-23T06:44:12.628860+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 4: timed out",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://slibtec.gov.lk/",
       "source": "http://slibtec.gov.lk/",
-      "observed_at": "2026-12-22T06:38:54.387296+05:30"
+      "observed_at": "2026-12-23T06:44:12.628864+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://slibtec.gov.lk/scientific-services/",
+      "source": "https://slibtec.gov.lk/scientific-services/",
+      "observed_at": "2026-12-23T06:44:12.628866+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://slibtec.gov.lk/contact-us/",
+      "source": "https://slibtec.gov.lk/contact-us/",
+      "observed_at": "2026-12-23T06:44:12.628868+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://slibtec.gov.lk/about-us/",
+      "source": "https://slibtec.gov.lk/about-us/",
+      "observed_at": "2026-12-23T06:44:12.628870+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://slibtec.gov.lk/annual-reports/",
+      "source": "https://slibtec.gov.lk/annual-reports/",
+      "observed_at": "2026-12-23T06:44:12.628872+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://slibtec.gov.lk/park/",
+      "source": "https://slibtec.gov.lk/park/",
+      "observed_at": "2026-12-23T06:44:12.628874+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://slibtec.gov.lk/research/",
+      "source": "https://slibtec.gov.lk/research/",
+      "observed_at": "2026-12-23T06:44:12.628876+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://slibtec.gov.lk/publishers/",
+      "source": "https://slibtec.gov.lk/publishers/",
+      "observed_at": "2026-12-23T06:44:12.628879+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://slibtec.gov.lk/procurement/",
+      "source": "https://slibtec.gov.lk/procurement/",
+      "observed_at": "2026-12-23T06:44:12.628881+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://slibtec.gov.lk/courses-and-meeting/",
+      "source": "https://slibtec.gov.lk/courses-and-meeting/",
+      "observed_at": "2026-12-23T06:44:12.628883+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://slibtec.gov.lk/vacancies/",
+      "source": "https://slibtec.gov.lk/vacancies/",
+      "observed_at": "2026-12-23T06:44:12.628885+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://slibtec.gov.lk/",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/scientific-services/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/scientific-services/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/scientific-services/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Email Contact Number Detailed Service / Equipment Requirement: Number of Samples / Hours (If Relevant) Description of Sa",
+      "source": "https://slibtec.gov.lk/scientific-services/",
+      "data": {
+        "value": "Email Contact Number Detailed Service / Equipment Requirement: Number of Samples / Hours (If Relevant) Description of Sa"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://slibtec.gov.lk/scientific-services/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844",
+      "source": "https://slibtec.gov.lk/contact-us/",
+      "data": {
+        "value": "+94 11 343 1844"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/contact-us/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/contact-us/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk​",
+      "source": "https://slibtec.gov.lk/contact-us/",
+      "data": {
+        "value": "info@slibtec.gov.lk​"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/contact-us/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chairman@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/contact-us/",
+      "data": {
+        "value": "chairman@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: amali.ranasinghe@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/contact-us/",
+      "data": {
+        "value": "amali.ranasinghe@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/about-us/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/about-us/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/about-us/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/annual-reports/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/annual-reports/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/annual-reports/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/park/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/park/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/park/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://slibtec.gov.lk/park/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/research/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/research/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/research/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://slibtec.gov.lk/research/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/publishers/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/publishers/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/publishers/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/procurement/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/procurement/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/procurement/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slibtec.gov.lk/wp-content/uploads/2026/07/EOI-Information-Form-Internal-Auditor.pdf",
+      "source": "https://slibtec.gov.lk/procurement/",
+      "data": {
+        "value": "https://slibtec.gov.lk/wp-content/uploads/2026/07/EOI-Information-Form-Internal-Auditor.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/courses-and-meeting/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/courses-and-meeting/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/courses-and-meeting/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 343 1844 ",
+      "source": "https://slibtec.gov.lk/vacancies/",
+      "data": {
+        "value": "+94 11 343 1844 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slibtec.gov.lk",
+      "source": "https://slibtec.gov.lk/vacancies/",
+      "data": {
+        "value": "info@slibtec.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slibtec@gmail.com",
+      "source": "https://slibtec.gov.lk/vacancies/",
+      "data": {
+        "value": "slibtec@gmail.com"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 7102 visible characters across 14 pages",
+      "source": "https://slibtec.gov.lk/"
     }
   ],
   "observations": [
@@ -81,53 +653,232 @@
       "domain": "slibtec.gov.lk",
       "status": "unknown",
       "expires_at": null,
-      "detail": "The read operation timed out"
+      "detail": "Domain is absent from RDAP"
     },
     {
       "host": "slibtec.gov.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "timed out"
+      "status": "valid",
+      "expires_at": "2027-02-09T23:31:47+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://slibtec.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1199,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://slibtec.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/",
+      "redirects": [
+        "https://slibtec.gov.lk/"
+      ],
+      "elapsed_ms": 1428,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "https://slibtec.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1416,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://slibtec.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/",
+      "redirects": [
+        "https://slibtec.gov.lk/"
+      ],
+      "elapsed_ms": 1469,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slibtec.gov.lk/scientific-services/",
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/scientific-services/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1315,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slibtec.gov.lk/contact-us/",
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/contact-us/",
+      "redirects": [],
+      "elapsed_ms": 1711,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slibtec.gov.lk/about-us/",
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/about-us/",
+      "redirects": [],
+      "elapsed_ms": 1196,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slibtec.gov.lk/annual-reports/",
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/annual-reports/",
+      "redirects": [],
+      "elapsed_ms": 1061,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slibtec.gov.lk/park/",
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/park/",
+      "redirects": [],
+      "elapsed_ms": 1183,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slibtec.gov.lk/research/",
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/research/",
+      "redirects": [],
+      "elapsed_ms": 1210,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slibtec.gov.lk/publishers/",
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/publishers/",
+      "redirects": [],
+      "elapsed_ms": 1020,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slibtec.gov.lk/procurement/",
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/procurement/",
+      "redirects": [],
+      "elapsed_ms": 1213,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slibtec.gov.lk/courses-and-meeting/",
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/courses-and-meeting/",
+      "redirects": [],
+      "elapsed_ms": 965,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slibtec.gov.lk/vacancies/",
+      "status_code": 200,
+      "final_url": "https://slibtec.gov.lk/vacancies/",
+      "redirects": [],
+      "elapsed_ms": 927,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://slibtec.gov.lk/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-01-dd6153678daf.html",
+      "sha256": "dd6153678daf6a599f502f3c2632ee8cd419c8bb676bcf08301f2066a2456810",
+      "bytes": 174158
+    },
+    {
+      "url": "https://slibtec.gov.lk/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-02-dd6153678daf.html",
+      "sha256": "dd6153678daf6a599f502f3c2632ee8cd419c8bb676bcf08301f2066a2456810",
+      "bytes": 174158
+    },
+    {
+      "url": "https://slibtec.gov.lk/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-03-dd6153678daf.html",
+      "sha256": "dd6153678daf6a599f502f3c2632ee8cd419c8bb676bcf08301f2066a2456810",
+      "bytes": 174158
+    },
+    {
+      "url": "https://slibtec.gov.lk/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-04-dd6153678daf.html",
+      "sha256": "dd6153678daf6a599f502f3c2632ee8cd419c8bb676bcf08301f2066a2456810",
+      "bytes": 174158
+    },
+    {
+      "url": "https://slibtec.gov.lk/scientific-services/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-05-169dd459aa43.html",
+      "sha256": "169dd459aa43fa506168cf9d21e9017217d921e50beff5bcf528d5affdc56ae9",
+      "bytes": 106838
+    },
+    {
+      "url": "https://slibtec.gov.lk/contact-us/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-06-a2c2c7555b07.html",
+      "sha256": "a2c2c7555b0790c2a1ee29c19a27f9fe947c13aee31eefafaba3f0512d322b40",
+      "bytes": 87653
+    },
+    {
+      "url": "https://slibtec.gov.lk/about-us/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-07-69baac5f16bc.html",
+      "sha256": "69baac5f16bcdc9d82c5d35b67cd5f500d5fc449409c60d972403b188f97adff",
+      "bytes": 87568
+    },
+    {
+      "url": "https://slibtec.gov.lk/annual-reports/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-08-537ea86d7fdf.html",
+      "sha256": "537ea86d7fdfc04e388ff08ab84c2b492f1b2d75ec105a03955f308c9a718b7b",
+      "bytes": 84329
+    },
+    {
+      "url": "https://slibtec.gov.lk/park/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-09-5663da5e8eb9.html",
+      "sha256": "5663da5e8eb90f27bd3d53352dfcb7410d9577b30f681f15186e70ed6156be14",
+      "bytes": 84529
+    },
+    {
+      "url": "https://slibtec.gov.lk/research/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-10-403651ca2da3.html",
+      "sha256": "403651ca2da3abe0bf678661dbf0c1cf2b2676f6eabdfe638497abc73158b56d",
+      "bytes": 93821
+    },
+    {
+      "url": "https://slibtec.gov.lk/publishers/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-11-314b64cf8c96.html",
+      "sha256": "314b64cf8c9604ad392b7ac99edfb4f01e1f484d167349cd8e87c8e9ab33e82f",
+      "bytes": 99913
+    },
+    {
+      "url": "https://slibtec.gov.lk/procurement/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-12-adeda0e9c688.html",
+      "sha256": "adeda0e9c6882dbd651dc751c799b81c51a2978157d35dd0d539b9292a43f0ca",
+      "bytes": 101263
+    },
+    {
+      "url": "https://slibtec.gov.lk/courses-and-meeting/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-13-557e9d9218fe.html",
+      "sha256": "557e9d9218feb4c89454ec610bc29b38cbc9b2392e8b8642ee54a4094976a326",
+      "bytes": 90411
+    },
+    {
+      "url": "https://slibtec.gov.lk/vacancies/",
+      "path": "audit.output/slibtec.gov.lk/20261223.0643/snapshots/page-14-d66d0f45e6f4.html",
+      "sha256": "d66d0f45e6f406d2b497daa307cbcfd837e1fb34b56c451c076774ba0b5f2172",
+      "bytes": 107180
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -141,8 +892,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -154,56 +905,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
@@ -211,9 +962,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing named responsibility evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: Email Contact Number Detailed Service / Equipment Requirement: Number of Samples / Hours (If Relevant) Description of Sa"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: +94 11 343 1844; Email: info@slibtec.gov.lk (5 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No passing named responsibility evidence found"
+        }
+      ]
     },
     {
       "level": 3,
@@ -241,7 +1011,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.42.157.51",
+    "egress_ip": "20.84.150.198",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

@@ -1,8 +1,8 @@
 # Website Audit: https://emb-telaviv.gov.lk/
 
-- Completed: 2026-12-22 06:20
+- Completed: 2026-12-23 06:25
 - Overall result: 🟠 Level 2
-- Vantage: 3.42.157.51 (US, github-actions)
+- Vantage: 20.84.150.198 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code Our Commitment At the heart of our mission is a commitment to serving our communi; Phone: 0.014025811 (4 phone numbers found); Email: john@example.com (2 email addresses found); Published named responsibility: department
+Published postal address: on the booking. Send verification code Our Commitment At the heart of our mission is a commitment to serving our communi; Phone: 0.014025811 (4 phone numbers found); Email: slemb.telaviv@mfa.gov.lk (2 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code Our Commitment At the heart of our mission is a commitment to serving our communi |
-| reachable_contacts | ✅ | Phone: 0.014025811 (4 phone numbers found); Email: john@example.com (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0.014025811 (4 phone numbers found); Email: slemb.telaviv@mfa.gov.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
@@ -53,6 +53,6 @@ No passing legal basis evidence found; No passing downloadable form evidence fou
 | required_documents | ✅ | Published required documents: supporting documents |
 | fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ❓ | No passing legal basis evidence found |
-| processing_time | ✅ | Published processing time: 180 DAYS |
+| processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ✅ | Published published update date: 08/12/2026 |
