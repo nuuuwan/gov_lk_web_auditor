@@ -1,52 +1,130 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "7a077fd6-403d-4e39-a9fb-c25cc05f1c41",
+  "audit_id": "5ef8f3cb-53c3-487d-9ddf-d372913e7d36",
   "url": "https://sugarres.lk/",
   "normalized_url": "https://sugarres.lk/",
-  "started_at": "2026-12-23T06:33:26.922741+05:30",
-  "completed_at": "2026-12-23T06:33:37.130820+05:30",
+  "started_at": "2026-12-24T06:37:44.732321+05:30",
+  "completed_at": "2026-12-24T06:39:59.808584+05:30",
   "result": {
     "status": "inconclusive",
     "confidence": 0.5,
     "reasons": [
-      "dns_resolves: [Errno -3] Temporary failure in name resolution",
       "domain_not_parked: No usable page was inspected",
       "site_not_defaced: No usable page was inspected",
       "content_relevant: No usable page was inspected",
       "hosting_configured: No usable page was inspected",
-      "http_available: HTTP checks did not run",
+      "http_available: An HTTP probe was transient",
       "redirect_related: No redirect result was available",
       "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: TLS expiry check did not run",
-      "tls_hostname_matches: TLS hostname check did not run"
+      "tls_not_expired: timed out",
+      "tls_hostname_matches: timed out"
     ]
   },
   "evidence": [
     {
       "check": "dns",
-      "status": "error",
-      "detail": "[Errno -3] Temporary failure in name resolution",
-      "observed_at": "2026-12-23T06:33:37.130668+05:30"
+      "status": "pass",
+      "detail": "Public DNS resolved",
+      "observed_at": "2026-12-24T06:37:46.014839+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-23T06:33:37.130686+05:30"
+      "observed_at": "2026-12-24T06:37:46.014850+05:30"
+    },
+    {
+      "check": "tls",
+      "status": "error",
+      "detail": "timed out",
+      "observed_at": "2026-12-24T06:37:56.926146+05:30"
+    },
+    {
+      "check": "http",
+      "status": "error",
+      "detail": "Probe 1: timed out",
+      "source": "https://sugarres.lk/",
+      "observed_at": "2026-12-24T06:39:59.808425+05:30"
+    },
+    {
+      "check": "http",
+      "status": "error",
+      "detail": "Probe 2: timed out",
+      "source": "http://sugarres.lk/",
+      "observed_at": "2026-12-24T06:39:59.808443+05:30"
+    },
+    {
+      "check": "http",
+      "status": "error",
+      "detail": "Probe 3: timed out",
+      "source": "https://sugarres.lk/",
+      "observed_at": "2026-12-24T06:39:59.808445+05:30"
+    },
+    {
+      "check": "http",
+      "status": "error",
+      "detail": "Probe 4: timed out",
+      "source": "http://sugarres.lk/",
+      "observed_at": "2026-12-24T06:39:59.808447+05:30"
     }
   ],
   "observations": [
     {
       "host": "sugarres.lk",
-      "addresses": [],
-      "status": "error",
-      "detail": "[Errno -3] Temporary failure in name resolution"
+      "addresses": [
+        "31.97.190.105"
+      ],
+      "status": "resolved",
+      "detail": "Public DNS resolved"
     },
     {
       "domain": "sugarres.lk",
       "status": "unknown",
       "expires_at": null,
       "detail": "Domain is absent from RDAP"
+    },
+    {
+      "host": "sugarres.lk",
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "timed out"
+    },
+    {
+      "url": "https://sugarres.lk/",
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
+    },
+    {
+      "url": "http://sugarres.lk/",
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
+    },
+    {
+      "url": "https://sugarres.lk/",
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
+    },
+    {
+      "url": "http://sugarres.lk/",
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     }
   ],
   "snapshots": [],
@@ -64,14 +142,14 @@
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
       "status": "inconclusive",
-      "reason": "[Errno -3] Temporary failure in name resolution; No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; HTTP checks did not run; No redirect result was available; Browser TLS check did not complete; TLS expiry check did not run; TLS hostname check did not run",
+      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
       "executed": true,
       "checks": [
         {
           "name": "dns_resolves",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "[Errno -3] Temporary failure in name resolution"
+          "status": "pass",
+          "reason": "Public DNS resolved"
         },
         {
           "name": "domain_not_parked",
@@ -101,7 +179,7 @@
           "name": "http_available",
           "level": 1,
           "status": "inconclusive",
-          "reason": "HTTP checks did not run"
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
@@ -119,13 +197,13 @@
           "name": "tls_not_expired",
           "level": 1,
           "status": "inconclusive",
-          "reason": "TLS expiry check did not run"
+          "reason": "timed out"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
           "status": "inconclusive",
-          "reason": "TLS hostname check did not run"
+          "reason": "timed out"
         }
       ]
     },
@@ -163,7 +241,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "20.84.150.198",
+    "egress_ip": "20.59.235.119",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

@@ -1,8 +1,8 @@
 # Website Audit: https://www.mlfe.gov.lk/
 
-- Completed: 2026-12-23 06:54
+- Completed: 2026-12-24 07:00
 - Overall result: 🟠 Level 2
-- Vantage: 20.84.150.198 (US, github-actions)
+- Vantage: 20.59.235.119 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,19 +33,19 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: , 17 th floor, Narahenpita, Colombo 05, Sri Lanka; Phone: +94 11 2331 200; Email: info@mfe.gov.lk (36 email addresses found); Published named responsibility: division
+Published postal address: , 17 th floor, Narahenpita, Colombo 05, Sri Lanka; Phone: +94 11 2331 200; Email: info@mfe.gov.lk; Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: , 17 th floor, Narahenpita, Colombo 05, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 11 2331 200; Email: info@mfe.gov.lk (36 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 2331 200; Email: info@mfe.gov.lk |
 | named_responsibility | ✅ | Published named responsibility: division |
 
-## 🟢 Level 3: ❌
+## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-Published published update date: 28/11/2024
+No passing eligibility criteria evidence found; No passing required documents evidence found; No passing fees and payment evidence found; No passing processing time evidence found; No passing downloadable form evidence found; No passing published update date evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -55,4 +55,4 @@ Published published update date: 28/11/2024
 | legal_basis | ✅ | Published legal basis: circular |
 | processing_time | ❓ | No passing processing time evidence found |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ❌ | Published published update date: 28/11/2024 |
+| published_update_date | ❓ | No passing published update date evidence found |

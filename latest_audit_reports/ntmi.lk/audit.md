@@ -1,8 +1,8 @@
 # Website Audit: https://ntmi.lk/
 
-- Completed: 2026-12-23 06:48
+- Completed: 2026-12-24 06:53
 - Overall result: 🟠 Level 2
-- Vantage: 20.84.150.198 (US, github-actions)
+- Vantage: 20.59.235.119 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: is not valid! Please provide a valid email.\"],\"stop_words\":\"a,able,about,above,abst,accordance,according,accordingly; Phone: 007-5.297-65.3 (25 phone numbers found); Email: ntmi@sltnet.lk; Published named responsibility: division
+Published postal address: is not valid! Please provide a valid email.\"],\"stop_words\":\"a,able,about,above,abst,accordance,according,accordingly; Phone: +94 112 852 868 (25 phone numbers found); Email: ntmi@sltnet.lk; Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: is not valid! Please provide a valid email.\"],\"stop_words\":\"a,able,about,above,abst,accordance,according,accordingly |
-| reachable_contacts | ✅ | Phone: 007-5.297-65.3 (25 phone numbers found); Email: ntmi@sltnet.lk |
+| reachable_contacts | ✅ | Phone: +94 112 852 868 (25 phone numbers found); Email: ntmi@sltnet.lk |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

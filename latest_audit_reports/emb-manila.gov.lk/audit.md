@@ -1,8 +1,8 @@
 # Website Audit: https://emb-manila.gov.lk/
 
-- Completed: 2026-12-23 06:22
+- Completed: 2026-12-24 06:25
 - Overall result: 🟠 Level 2
-- Vantage: 20.84.150.198 (US, github-actions)
+- Vantage: 20.59.235.119 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code Our Commitment The Embassy of Sri Lanka in the Philippines is committed to delive; Phone: 0325954594 (6 phone numbers found); Email: slemb.manila@mfa.gov.lk (2 email addresses found); Published named responsibility: director
+Published postal address: on the booking. Send verification code Our Commitment The Embassy of Sri Lanka in the Philippines is committed to delive; Phone: +63288120125 (6 phone numbers found); Email: slemb.manila@mfa.gov.lk (2 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code Our Commitment The Embassy of Sri Lanka in the Philippines is committed to delive |
-| reachable_contacts | ✅ | Phone: 0325954594 (6 phone numbers found); Email: slemb.manila@mfa.gov.lk (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: +63288120125 (6 phone numbers found); Email: slemb.manila@mfa.gov.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

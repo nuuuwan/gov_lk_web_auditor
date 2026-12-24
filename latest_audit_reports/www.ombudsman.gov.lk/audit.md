@@ -1,8 +1,8 @@
 # Website Audit: https://www.ombudsman.gov.lk/
 
-- Completed: 2026-12-23 07:05
+- Completed: 2026-12-24 07:09
 - Overall result: 🟠 Level 2
-- Vantage: 20.84.150.198 (US, github-actions)
+- Vantage: 20.59.235.119 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

@@ -1,8 +1,8 @@
 # Website Audit: https://www.portcitycolombo.gov.lk/
 
-- Completed: 2026-12-23 06:13
+- Completed: 2026-12-24 06:16
 - Overall result: 🟠 Level 2
-- Vantage: 20.84.150.198 (US, github-actions)
+- Vantage: 20.59.235.119 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

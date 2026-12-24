@@ -1,8 +1,8 @@
 # Website Audit: https://www.pim.sjp.ac.lk/
 
-- Completed: 2026-12-23 06:03
+- Completed: 2026-12-24 06:04
 - Overall result: 🟠 Level 2
-- Vantage: 20.84.150.198 (US, github-actions)
+- Vantage: 20.59.235.119 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Postgraduate Institute of Management 28, Lesley Ranagala Mawatha Colombo 08 Western Province Sri Lanka body,html { /* he; Phone: +94112689639 (5 phone numbers found); Email: sar@pim.sjp.ac.lk (5 email addresses found); Published named responsibility: director
+Published postal address: Postgraduate Institute of Management 28, Lesley Ranagala Mawatha Colombo 08 Western Province Sri Lanka body,html { /* he; Phone: +94 112 689639 (5 phone numbers found); Email: sar@pim.sjp.ac.lk (5 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Postgraduate Institute of Management 28, Lesley Ranagala Mawatha Colombo 08 Western Province Sri Lanka body,html { /* he |
-| reachable_contacts | ✅ | Phone: +94112689639 (5 phone numbers found); Email: sar@pim.sjp.ac.lk (5 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 112 689639 (5 phone numbers found); Email: sar@pim.sjp.ac.lk (5 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

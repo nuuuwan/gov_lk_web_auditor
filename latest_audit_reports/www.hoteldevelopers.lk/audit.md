@@ -1,8 +1,8 @@
 # Website Audit: https://www.hoteldevelopers.lk/
 
-- Completed: 2026-12-23 06:16
+- Completed: 2026-12-24 06:19
 - Overall result: 🟠 Level 2
-- Vantage: 20.84.150.198 (US, github-actions)
+- Vantage: 20.59.235.119 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: People's Bank, No.75, Sir Chittampalam A. Gardiner Mawatha, Colombo 2, Sri Lanka; Phone: +94 11 2446545 (246 phone numbers found); Email: manels@hdl.lk; Published named responsibility: director
+Published postal address: People's Bank, No.75, Sir Chittampalam A. Gardiner Mawatha, Colombo 2, Sri Lanka; Phone: +94112433435 (246 phone numbers found); Email: manels@hdl.lk; Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: People's Bank, No.75, Sir Chittampalam A. Gardiner Mawatha, Colombo 2, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 11 2446545 (246 phone numbers found); Email: manels@hdl.lk |
+| reachable_contacts | ✅ | Phone: +94112433435 (246 phone numbers found); Email: manels@hdl.lk |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

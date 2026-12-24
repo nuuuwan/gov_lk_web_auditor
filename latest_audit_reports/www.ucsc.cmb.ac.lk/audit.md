@@ -1,8 +1,8 @@
 # Website Audit: http://www.ucsc.cmb.ac.lk/
 
-- Completed: 2026-12-23 06:03
+- Completed: 2026-12-24 06:05
 - Overall result: 🟠 Level 2
-- Vantage: 20.84.150.198 (US, github-actions)
+- Vantage: 20.59.235.119 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: the growing need of local language computing in Sri Lanka by doing Localization and Language Processing research and dev; Phone: 0568065351 (8 phone numbers found); Email: exam@ucsc.cmb.ac.lk; Published named responsibility: director
+Published postal address: the growing need of local language computing in Sri Lanka by doing Localization and Language Processing research and dev; Phone: 0568152808 (8 phone numbers found); Email: exam@ucsc.cmb.ac.lk; Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: the growing need of local language computing in Sri Lanka by doing Localization and Language Processing research and dev |
-| reachable_contacts | ✅ | Phone: 0568065351 (8 phone numbers found); Email: exam@ucsc.cmb.ac.lk |
+| reachable_contacts | ✅ | Phone: 0568152808 (8 phone numbers found); Email: exam@ucsc.cmb.ac.lk |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
