@@ -1,8 +1,8 @@
 # Website Audit: https://slpost.gov.lk/
 
-- Completed: 2026-12-24 06:32
+- Completed: 2026-12-27 06:30
 - Overall result: 🟠 Level 2
-- Vantage: 20.59.235.119 (US, github-actions)
+- Vantage: 172.174.190.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -55,4 +55,4 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ✅ | Published processing time: 2 weeks |
 | downloadable_form | ✅ | Published downloadable form: https://slpost.gov.lk/wp-content/uploads/2019/09/Holiday-home-booking-application-english.pdf |
-| published_update_date | ✅ | Published published update date: 12 November 2026 |
+| published_update_date | ✅ | Published published update date: 24-12-2026 |

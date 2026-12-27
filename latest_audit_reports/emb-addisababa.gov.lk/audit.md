@@ -1,8 +1,8 @@
 # Website Audit: https://emb-addisababa.gov.lk/
 
-- Completed: 2026-12-24 06:29
+- Completed: 2026-12-27 06:27
 - Overall result: 🟠 Level 2
-- Vantage: 20.59.235.119 (US, github-actions)
+- Vantage: 172.174.190.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,19 +33,19 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: P.O. Box 5738 (GPO), Bole Sub City, Kebele 02, House No. 875, Addis Ababa, Ethiopia Tel: +251-116154681 , +251-116154785; Phone: +251116154681 (18 phone numbers found); Email: slemb.addisababa@mfa.gov.lk (4 email addresses found); Published named responsibility: director
+Published postal address: P.O. Box 5738 (GPO), Bole Sub City, Kebele 02, House No. 875, Addis Ababa, Ethiopia Tel: +251-116154681 , +251-116154785; Phone: +251116154785 (18 phone numbers found); Email: slemb.addisababa@mfa.gov.lk (4 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: P.O. Box 5738 (GPO), Bole Sub City, Kebele 02, House No. 875, Addis Ababa, Ethiopia Tel: +251-116154681 , +251-116154785 |
-| reachable_contacts | ✅ | Phone: +251116154681 (18 phone numbers found); Email: slemb.addisababa@mfa.gov.lk (4 email addresses found) |
+| reachable_contacts | ✅ | Phone: +251116154785 (18 phone numbers found); Email: slemb.addisababa@mfa.gov.lk (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing downloadable form evidence found
+No passing eligibility criteria evidence found; No passing downloadable form evidence found; No passing published update date evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -55,4 +55,4 @@ No passing eligibility criteria evidence found; No passing downloadable form evi
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ✅ | Published published update date: 08/03/2026 |
+| published_update_date | ❓ | No passing published update date evidence found |

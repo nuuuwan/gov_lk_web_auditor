@@ -1,8 +1,8 @@
 # Website Audit: https://nho.gov.lk/
 
-- Completed: 2026-12-24 05:59
+- Completed: 2026-12-27 06:00
 - Overall result: 🔴 Level 1
-- Vantage: 20.59.235.119 (US, github-actions)
+- Vantage: 172.174.190.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

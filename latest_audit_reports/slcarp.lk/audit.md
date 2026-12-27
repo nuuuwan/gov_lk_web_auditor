@@ -1,8 +1,8 @@
 # Website Audit: https://slcarp.lk/
 
-- Completed: 2026-12-24 05:53
+- Completed: 2026-12-27 05:55
 - Overall result: 🟠 Level 2
-- Vantage: 20.59.235.119 (US, github-actions)
+- Vantage: 172.174.190.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

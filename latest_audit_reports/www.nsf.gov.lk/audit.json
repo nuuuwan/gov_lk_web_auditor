@@ -1,23 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "85894e44-ef36-4244-98f5-5eea6dd70ace",
+  "audit_id": "0a3bb0ee-603c-46ba-bcd2-008e959d819d",
   "url": "https://www.nsf.gov.lk/",
   "normalized_url": "https://www.nsf.gov.lk/",
-  "started_at": "2026-12-24T06:48:30.992034+05:30",
-  "completed_at": "2026-12-24T06:48:59.335995+05:30",
+  "started_at": "2026-12-27T06:42:27.735215+05:30",
+  "completed_at": "2026-12-27T06:43:19.163671+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: An HTTP probe was transient",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)",
-      "tls_hostname_matches: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTPS probes passed; failing variants: http://www.nsf.gov.lk/: Probe 2: [Errno 104] Connection reset by peer; http://www.nsf.gov.lk/: Probe 4: [Errno 104] Connection reset by peer",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -25,47 +26,1932 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-24T06:48:44.178736+05:30"
+      "observed_at": "2026-12-27T06:42:29.781027+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
-      "detail": "The read operation timed out",
-      "observed_at": "2026-12-24T06:48:44.178761+05:30"
+      "detail": "Domain is absent from RDAP",
+      "observed_at": "2026-12-27T06:42:29.781049+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)",
-      "observed_at": "2026-12-24T06:48:45.699491+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-27T06:42:31.250809+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://www.nsf.gov.lk/index.php/en/",
       "source": "https://www.nsf.gov.lk/",
-      "observed_at": "2026-12-24T06:48:59.335831+05:30"
+      "observed_at": "2026-12-27T06:43:18.597539+05:30"
     },
     {
       "check": "http",
       "status": "error",
       "detail": "Probe 2: [Errno 104] Connection reset by peer",
       "source": "http://www.nsf.gov.lk/",
-      "observed_at": "2026-12-24T06:48:59.335854+05:30"
+      "observed_at": "2026-12-27T06:43:18.597560+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 3: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://www.nsf.gov.lk/index.php/en/",
       "source": "https://www.nsf.gov.lk/",
-      "observed_at": "2026-12-24T06:48:59.335857+05:30"
+      "observed_at": "2026-12-27T06:43:18.597564+05:30"
     },
     {
       "check": "http",
       "status": "error",
       "detail": "Probe 4: [Errno 104] Connection reset by peer",
       "source": "http://www.nsf.gov.lk/",
-      "observed_at": "2026-12-24T06:48:59.335859+05:30"
+      "observed_at": "2026-12-27T06:43:18.597567+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "observed_at": "2026-12-27T06:43:18.597569+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "observed_at": "2026-12-27T06:43:18.597571+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "observed_at": "2026-12-27T06:43:18.597574+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "observed_at": "2026-12-27T06:43:18.597576+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/international-liaison-division",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/international-liaison-division",
+      "observed_at": "2026-12-27T06:43:18.597578+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "observed_at": "2026-12-27T06:43:18.597580+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "observed_at": "2026-12-27T06:43:18.597582+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/media-and-event-management-divission",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/media-and-event-management-divission",
+      "observed_at": "2026-12-27T06:43:18.597584+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "observed_at": "2026-12-27T06:43:18.597586+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://www.nsf.gov.lk/index.php/en/component/content/article/37-department-activities/972-nsf-celebrates-excellence-in-science-popularization-at-the-annual-award-ceremony-2026?Itemid=101",
+      "source": "https://www.nsf.gov.lk/index.php/en/component/content/article/37-department-activities/972-nsf-celebrates-excellence-in-science-popularization-at-the-annual-award-ceremony-2026?Itemid=101",
+      "observed_at": "2026-12-27T06:43:18.597588+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0960920008 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0960920008 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962570031 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962570031 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905435 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905435 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905485 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905485 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962569941 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962569941 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0960920008 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0960920008 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0346074252 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0346074252 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0902127681",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0902127681"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905436",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905436"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0475459804 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0475459804 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0677564263",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0677564263"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962569928 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962569928 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0677564264",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0677564264"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0955466006",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0955466006"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0475459804 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0475459804 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962569928 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962569928 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 (0)11 2 69677",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "+94 (0)11 2 69677"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962569941 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962569941 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0005602075",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0005602075"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905517 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905517 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905435",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905435"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0346074252 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0346074252 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0607561979 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0607561979 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905517 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905517 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0005602076",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0005602076"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0902216568",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0902216568"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0902127682",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0902127682"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0005602079 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0005602079 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0955466005",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0955466005"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905445",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905445"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0346074243",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0346074243"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905441",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905441"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962570016 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962570016 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0005602082 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0005602082 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0346074244",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0346074244"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905450",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905450"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0902127680",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0902127680"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 (0)11 2 69475",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "+94 (0)11 2 69475"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0005602082 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0005602082 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962570031 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962570031 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "info@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0960920008 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0960920008 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962570031 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962570031 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905435 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905435 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905485 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905485 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962569941 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962569941 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0960920008 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0960920008 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0346074252 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0346074252 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0902127681",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0902127681"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905436",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905436"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0475459804 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0475459804 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0677564263",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0677564263"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962569928 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962569928 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0677564264",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0677564264"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0955466006",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0955466006"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0475459804 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0475459804 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962569928 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962569928 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 (0)11 2 69677",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "+94 (0)11 2 69677"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962569941 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962569941 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0005602075",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0005602075"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905517 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905517 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905435",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905435"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0346074252 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0346074252 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0607561979 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0607561979 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905517 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905517 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0005602076",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0005602076"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0902216568",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0902216568"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0902127682",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0902127682"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0005602079 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0005602079 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0955466005",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0955466005"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905445",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905445"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0346074243",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0346074243"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905441",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905441"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962570016 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962570016 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0005602082 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0005602082 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0346074244",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0346074244"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0008905450",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0008905450"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0902127680",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0902127680"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 (0)11 2 69475",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "+94 (0)11 2 69475"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0005602082 .",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0005602082 ."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0962570031 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "0962570031 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "info@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.nsf.gov.lk/index.php/en/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0519012833 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0519012833 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0177068936",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0177068936"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0519012834 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0519012834 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0254062224",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0254062224"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0254062223",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0254062223"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0517446890 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0517446890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0517446901 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0517446901 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0115388309",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0115388309"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0254062222",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0254062222"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0123593686",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0123593686"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0236148514",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0236148514"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0517446890",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0517446890"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0517446900 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0517446900 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0254062221",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "0254062221"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mahesha@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "mahesha@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sumudu@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "sumudu@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: shanuka@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "shanuka@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dilani@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "dilani@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: maheshrd@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "maheshrd@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: inoka@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "inoka@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sureshinie@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "sureshinie@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: christine@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "christine@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0176562688",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "data": {
+        "value": "0176562688"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0114829437",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "data": {
+        "value": "0114829437"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0193046959",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "data": {
+        "value": "0193046959"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0002743373",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "data": {
+        "value": "0002743373"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0184043868",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "data": {
+        "value": "0184043868"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0115452538",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "data": {
+        "value": "0115452538"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0177221897",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "data": {
+        "value": "0177221897"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0115452539",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "data": {
+        "value": "0115452539"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0114829436",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "data": {
+        "value": "0114829436"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: maheshrd@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "data": {
+        "value": "maheshrd@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sarani@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "data": {
+        "value": "sarani@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: akram@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "data": {
+        "value": "akram@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0442175916 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "0442175916 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0183135725",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "0183135725"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0474950891 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "0474950891 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0442175916",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "0442175916"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0116080020",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "0116080020"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0116080019",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "0116080019"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0183135727",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "0183135727"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0288055126",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "0288055126"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0474950892 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "0474950892 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0474950890 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "0474950890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0262290891",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "0262290891"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ayesha@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "ayesha@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dilushi@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "dilushi@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chamika@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "chamika@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anurudha@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "anurudha@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0435233654 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "data": {
+        "value": "0435233654 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0183740127",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "data": {
+        "value": "0183740127"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0435233654",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "data": {
+        "value": "0435233654"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0262195773",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "data": {
+        "value": "0262195773"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0183740128",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "data": {
+        "value": "0183740128"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0289142662",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "data": {
+        "value": "0289142662"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: abhimani@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "data": {
+        "value": "abhimani@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: apeksha@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "data": {
+        "value": "apeksha@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: maduka@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "data": {
+        "value": "maduka@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dilrukshi@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "data": {
+        "value": "dilrukshi@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dck@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "data": {
+        "value": "dck@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0628633501 ",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/international-liaison-division",
+      "data": {
+        "value": "0628633501 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0183817168",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/international-liaison-division",
+      "data": {
+        "value": "0183817168"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0253561242",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/international-liaison-division",
+      "data": {
+        "value": "0253561242"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0183817166",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/international-liaison-division",
+      "data": {
+        "value": "0183817166"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0252715364",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/international-liaison-division",
+      "data": {
+        "value": "0252715364"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: nadeesha@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/international-liaison-division",
+      "data": {
+        "value": "nadeesha@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: thilina@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/international-liaison-division",
+      "data": {
+        "value": "thilina@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/international-liaison-division",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0262242233",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "data": {
+        "value": "0262242233"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0176980588",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "data": {
+        "value": "0176980588"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0184553914",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "data": {
+        "value": "0184553914"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0262242232",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "data": {
+        "value": "0262242232"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0116112348",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "data": {
+        "value": "0116112348"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0116112349",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "data": {
+        "value": "0116112349"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0116112347",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "data": {
+        "value": "0116112347"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: bhagya@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "data": {
+        "value": "bhagya@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: nadeeja@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "data": {
+        "value": "nadeeja@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chamikad@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "data": {
+        "value": "chamikad@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: upuli@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "data": {
+        "value": "upuli@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0116145369",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "data": {
+        "value": "0116145369"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0183959846",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "data": {
+        "value": "0183959846"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0116145370",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "data": {
+        "value": "0116145370"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0468522193",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "data": {
+        "value": "0468522193"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pujitha@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "data": {
+        "value": "pujitha@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: samanthi@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "data": {
+        "value": "samanthi@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: thasneem@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "data": {
+        "value": "thasneem@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: manuja@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "data": {
+        "value": "manuja@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: hemamali@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "data": {
+        "value": "hemamali@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0192688395",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/media-and-event-management-divission",
+      "data": {
+        "value": "0192688395"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0192688393",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/media-and-event-management-divission",
+      "data": {
+        "value": "0192688393"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0192688392",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/media-and-event-management-divission",
+      "data": {
+        "value": "0192688392"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0192688394",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/media-and-event-management-divission",
+      "data": {
+        "value": "0192688394"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: janak@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/media-and-event-management-divission",
+      "data": {
+        "value": "janak@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pujitha@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/media-and-event-management-divission",
+      "data": {
+        "value": "pujitha@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/media-and-event-management-divission",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0115135326",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "0115135326"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: anurudha@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "anurudha@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pushpa@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "pushpa@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: Jayajeevani@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "Jayajeevani@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: asela@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "asela@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sujeewa@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "sujeewa@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pradeep@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "pradeep@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sammani@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "sammani@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: priyanka@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "priyanka@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: yohan@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "yohan@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: madhawap@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "madhawap@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: buddhi@nsf.gov.lk",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "buddhi@nsf.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: was delivered by the Director General of the NSF, Prof Shiromi Perera while Dr Sudath Samaraweera, Chairman of the NSF i",
+      "source": "https://www.nsf.gov.lk/index.php/en/component/content/article/37-department-activities/972-nsf-celebrates-excellence-in-science-popularization-at-the-annual-award-ceremony-2026?Itemid=101",
+      "data": {
+        "value": "was delivered by the Director General of the NSF, Prof Shiromi Perera while Dr Sudath Samaraweera, Chairman of the NSF i"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.nsf.gov.lk/index.php/en/component/content/article/37-department-activities/972-nsf-celebrates-excellence-in-science-popularization-at-the-annual-award-ceremony-2026?Itemid=101",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 16436 visible characters across 12 pages",
+      "source": "https://www.nsf.gov.lk/"
     }
   ],
   "observations": [
@@ -81,23 +1967,25 @@
       "domain": "nsf.gov.lk",
       "status": "unknown",
       "expires_at": null,
-      "detail": "The read operation timed out"
+      "detail": "Domain is absent from RDAP"
     },
     {
       "host": "www.nsf.gov.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "status": "valid",
+      "expires_at": "2027-03-05T09:05:59+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://www.nsf.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "status_code": 200,
+      "final_url": "https://www.nsf.gov.lk/index.php/en/",
+      "redirects": [
+        "https://www.nsf.gov.lk/index.php/en/"
+      ],
+      "elapsed_ms": 4786,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     },
     {
       "url": "http://www.nsf.gov.lk/",
@@ -110,12 +1998,14 @@
     },
     {
       "url": "https://www.nsf.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "status_code": 200,
+      "final_url": "https://www.nsf.gov.lk/index.php/en/",
+      "redirects": [
+        "https://www.nsf.gov.lk/index.php/en/"
+      ],
+      "elapsed_ms": 5063,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     },
     {
       "url": "http://www.nsf.gov.lk/",
@@ -125,9 +2015,172 @@
       "elapsed_ms": null,
       "content_type": null,
       "error": "[Errno 104] Connection reset by peer"
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "status_code": 200,
+      "final_url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "redirects": [],
+      "elapsed_ms": 1701,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "status_code": 200,
+      "final_url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "redirects": [],
+      "elapsed_ms": 1940,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "status_code": 200,
+      "final_url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "redirects": [],
+      "elapsed_ms": 1750,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "status_code": 200,
+      "final_url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "redirects": [],
+      "elapsed_ms": 1695,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/international-liaison-division",
+      "status_code": 200,
+      "final_url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/international-liaison-division",
+      "redirects": [],
+      "elapsed_ms": 1732,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "status_code": 200,
+      "final_url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "redirects": [],
+      "elapsed_ms": 1684,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "status_code": 200,
+      "final_url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "redirects": [],
+      "elapsed_ms": 3591,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/media-and-event-management-divission",
+      "status_code": 200,
+      "final_url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/media-and-event-management-divission",
+      "redirects": [],
+      "elapsed_ms": 1670,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "status_code": 200,
+      "final_url": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "redirects": [],
+      "elapsed_ms": 2661,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/component/content/article/37-department-activities/972-nsf-celebrates-excellence-in-science-popularization-at-the-annual-award-ceremony-2026?Itemid=101",
+      "status_code": 200,
+      "final_url": "https://www.nsf.gov.lk/index.php/en/component/content/article/37-department-activities/972-nsf-celebrates-excellence-in-science-popularization-at-the-annual-award-ceremony-2026?Itemid=101",
+      "redirects": [],
+      "elapsed_ms": 2708,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/",
+      "path": "audit.output/www.nsf.gov.lk/20261227.0642/snapshots/page-01-f94978e41369.html",
+      "sha256": "f94978e41369e5684ed6a36c3ee8aaafb1e747002c9556080c38a583c80906e4",
+      "bytes": 266916
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/",
+      "path": "audit.output/www.nsf.gov.lk/20261227.0642/snapshots/page-02-af55040eb761.html",
+      "sha256": "af55040eb761ffcb27b2ef1c3459da3aa7a2ddbe10543cf5255fcb2aca265953",
+      "bytes": 266916
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/research-division",
+      "path": "audit.output/www.nsf.gov.lk/20261227.0642/snapshots/page-03-75d7234b1349.html",
+      "sha256": "75d7234b1349a790655e231884e61aed91e08af2b5a47e10d2fe7145a2ca1467",
+      "bytes": 76852
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/technology-division",
+      "path": "audit.output/www.nsf.gov.lk/20261227.0642/snapshots/page-04-ca29c4015431.html",
+      "sha256": "ca29c4015431ace5c845c2dc621ff5b18f9d967084b8148dc3343493e2207783",
+      "bytes": 70332
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-technology-policy-research-division",
+      "path": "audit.output/www.nsf.gov.lk/20261227.0642/snapshots/page-05-43070b68f19c.html",
+      "sha256": "43070b68f19cf31625ff94ab91e6180a4c89c2ea155406407de5cfede23b40ae",
+      "bytes": 74478
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/science-popularization-division",
+      "path": "audit.output/www.nsf.gov.lk/20261227.0642/snapshots/page-06-eca7aa93cf23.html",
+      "sha256": "eca7aa93cf234fc0fc42be6a90fb3e0ed0d70b73b5bb8dd594cf3ecf403c6a8c",
+      "bytes": 64335
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/international-liaison-division",
+      "path": "audit.output/www.nsf.gov.lk/20261227.0642/snapshots/page-07-1286c1735292.html",
+      "sha256": "1286c173529288f46498fa405fa84f29bb7323a6aa536391dbc3669641e8b8a9",
+      "bytes": 66023
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/journal-publication-division",
+      "path": "audit.output/www.nsf.gov.lk/20261227.0642/snapshots/page-08-fe26f6489047.html",
+      "sha256": "fe26f648904756f249e0656ddfdcb292418a044fd57f11e053a410280a5251b8",
+      "bytes": 67846
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/library-resource-center",
+      "path": "audit.output/www.nsf.gov.lk/20261227.0642/snapshots/page-09-57bd23a687cd.html",
+      "sha256": "57bd23a687cd98fe5edd3d8b8f33d58d6e86b15b7d0418e55fbac2cfd409211a",
+      "bytes": 65330
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/scientific-divisions/media-and-event-management-divission",
+      "path": "audit.output/www.nsf.gov.lk/20261227.0642/snapshots/page-10-ec78a287979d.html",
+      "sha256": "ec78a287979d5119e587be59f8780062f4ed4ef742b492e5ad30a6d6884a50f1",
+      "bytes": 66140
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/divisions/supportive-divisions",
+      "path": "audit.output/www.nsf.gov.lk/20261227.0642/snapshots/page-11-5cae1629606d.html",
+      "sha256": "5cae1629606df9ab02fd4ac8aad3f39b66590352345dd8bbc5eccebcea2f0220",
+      "bytes": 59498
+    },
+    {
+      "url": "https://www.nsf.gov.lk/index.php/en/component/content/article/37-department-activities/972-nsf-celebrates-excellence-in-science-popularization-at-the-annual-award-ceremony-2026?Itemid=101",
+      "path": "audit.output/www.nsf.gov.lk/20261227.0642/snapshots/page-12-9253ae02a795.html",
+      "sha256": "9253ae02a79589a4938ead3f70462b02cac3a14bc38a916c1677236cae3f9a32",
+      "bytes": 63476
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -141,8 +2194,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011); [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTPS probes passed; failing variants: http://www.nsf.gov.lk/: Probe 2: [Errno 104] Connection reset by peer; http://www.nsf.gov.lk/: Probe 4: [Errno 104] Connection reset by peer; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -154,74 +2207,136 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTPS probes passed; failing variants: http://www.nsf.gov.lk/: Probe 2: [Errno 104] Connection reset by peer; http://www.nsf.gov.lk/: Probe 4: [Errno 104] Connection reset by peer"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "status": "pass",
+      "reason": "Published postal address: was delivered by the Director General of the NSF, Prof Shiromi Perera while Dr Sudath Samaraweera, Chairman of the NSF i; Phone: 0960920008 . (98 phone numbers found); Email: info@nsf.gov.lk (42 email addresses found); Published named responsibility: director",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: was delivered by the Director General of the NSF, Prof Shiromi Perera while Dr Sudath Samaraweera, Chairman of the NSF i"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: 0960920008 . (98 phone numbers found); Email: info@nsf.gov.lk (42 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "Not run because Level 2 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing eligibility criteria evidence found; No passing required documents evidence found; No passing fees and payment evidence found; No passing processing time evidence found; No passing downloadable form evidence found; No passing published update date evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "eligibility_criteria",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing eligibility criteria evidence found"
+        },
+        {
+          "name": "required_documents",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing required documents evidence found"
+        },
+        {
+          "name": "fees_and_payment",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing fees and payment evidence found"
+        },
+        {
+          "name": "legal_basis",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published legal basis: regulations"
+        },
+        {
+          "name": "processing_time",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing processing time evidence found"
+        },
+        {
+          "name": "downloadable_form",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing downloadable form evidence found"
+        },
+        {
+          "name": "published_update_date",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing published update date evidence found"
+        }
+      ]
     },
     {
       "level": 4,
@@ -241,7 +2356,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "20.59.235.119",
+    "egress_ip": "172.174.190.228",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

@@ -1,23 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "a5d196f7-1a61-4f4e-a2c4-bdbe617b5db6",
+  "audit_id": "155e5997-48e8-420b-991a-7e62ade1d6f6",
   "url": "https://vncoe.edu.lk/",
   "normalized_url": "https://vncoe.edu.lk/",
-  "started_at": "2026-12-24T06:08:32.889453+05:30",
-  "completed_at": "2026-12-24T06:12:54.965619+05:30",
+  "started_at": "2026-12-27T06:08:57.638919+05:30",
+  "completed_at": "2026-12-27T06:09:24.267281+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: An HTTP probe was transient",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: [Errno 101] Network is unreachable",
-      "tls_hostname_matches: [Errno 101] Network is unreachable"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -25,57 +26,673 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-24T06:08:33.473631+05:30"
+      "observed_at": "2026-12-27T06:08:58.773553+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-24T06:08:33.473652+05:30"
+      "observed_at": "2026-12-27T06:08:58.773574+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "[Errno 101] Network is unreachable",
-      "observed_at": "2026-12-24T06:08:53.494887+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-27T06:08:58.805423+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: [Errno 101] Network is unreachable",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://vncoe.edu.lk/",
       "source": "https://vncoe.edu.lk/",
-      "observed_at": "2026-12-24T06:12:54.965449+05:30"
+      "observed_at": "2026-12-27T06:09:21.371961+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 2: [Errno 101] Network is unreachable",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://vncoe.edu.lk/",
       "source": "http://vncoe.edu.lk/",
-      "observed_at": "2026-12-24T06:12:54.965475+05:30"
+      "observed_at": "2026-12-27T06:09:21.371981+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 3: [Errno 101] Network is unreachable",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://vncoe.edu.lk/",
       "source": "https://vncoe.edu.lk/",
-      "observed_at": "2026-12-24T06:12:54.965478+05:30"
+      "observed_at": "2026-12-27T06:09:21.371985+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 4: [Errno 101] Network is unreachable",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://vncoe.edu.lk/",
       "source": "http://vncoe.edu.lk/",
-      "observed_at": "2026-12-24T06:12:54.965481+05:30"
+      "observed_at": "2026-12-27T06:09:21.371987+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://vncoe.edu.lk/contact-us/",
+      "source": "https://vncoe.edu.lk/contact-us/",
+      "observed_at": "2026-12-27T06:09:21.371989+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://vncoe.edu.lk",
+      "source": "https://vncoe.edu.lk",
+      "observed_at": "2026-12-27T06:09:21.371991+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://vncoe.edu.lk/about-us/",
+      "source": "https://vncoe.edu.lk/about-us/",
+      "observed_at": "2026-12-27T06:09:21.371994+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://vncoe.edu.lk/administration/",
+      "source": "https://vncoe.edu.lk/administration/",
+      "observed_at": "2026-12-27T06:09:21.371996+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://vncoe.edu.lk/gallery/",
+      "source": "https://vncoe.edu.lk/gallery/",
+      "observed_at": "2026-12-27T06:09:21.371998+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://vncoe.edu.lk/associations/",
+      "source": "https://vncoe.edu.lk/associations/",
+      "observed_at": "2026-12-27T06:09:21.372000+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://vncoe.edu.lk/history/",
+      "source": "https://vncoe.edu.lk/history/",
+      "observed_at": "2026-12-27T06:09:21.372002+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://vncoe.edu.lk/president-speech/",
+      "source": "https://vncoe.edu.lk/president-speech/",
+      "observed_at": "2026-12-27T06:09:21.372004+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://vncoe.edu.lk/blog/",
+      "source": "https://vncoe.edu.lk/blog/",
+      "observed_at": "2026-12-27T06:09:21.372006+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://vncoe.edu.lk/2026/11/26/vncoe-creates-new-high-jump-record-at-inter-college-sports-xviii-2026/",
+      "source": "https://vncoe.edu.lk/2026/11/26/vncoe-creates-new-high-jump-record-at-inter-college-sports-xviii-2026/",
+      "observed_at": "2026-12-27T06:09:21.372008+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk/",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94277200490",
+      "source": "https://vncoe.edu.lk/contact-us/",
+      "data": {
+        "value": "+94277200490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk/contact-us/",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk/contact-us/",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk/contact-us/",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk/contact-us/",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Nedunkulam, Vavuniya, Northern Province, Sri Lanka. Email Address : presidentvncoe@gmail.com First Name * Last Name Emai",
+      "source": "https://vncoe.edu.lk/contact-us/",
+      "data": {
+        "value": "Nedunkulam, Vavuniya, Northern Province, Sri Lanka. Email Address : presidentvncoe@gmail.com First Name * Last Name Emai"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk/about-us/",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk/about-us/",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk/about-us/",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk/about-us/",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk/administration/",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk/administration/",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk/administration/",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk/administration/",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk/gallery/",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk/gallery/",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk/gallery/",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk/gallery/",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk/associations/",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk/associations/",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk/associations/",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk/associations/",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk/history/",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk/history/",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk/history/",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk/history/",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk/president-speech/",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk/president-speech/",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk/president-speech/",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk/president-speech/",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk/blog/",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk/blog/",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk/blog/",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk/blog/",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0213948991",
+      "source": "https://vncoe.edu.lk/2026/11/26/vncoe-creates-new-high-jump-record-at-inter-college-sports-xviii-2026/",
+      "data": {
+        "value": "0213948991"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272 ",
+      "source": "https://vncoe.edu.lk/2026/11/26/vncoe-creates-new-high-jump-record-at-inter-college-sports-xviii-2026/",
+      "data": {
+        "value": "024-2222272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-2222272",
+      "source": "https://vncoe.edu.lk/2026/11/26/vncoe-creates-new-high-jump-record-at-inter-college-sports-xviii-2026/",
+      "data": {
+        "value": "024-2222272"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 277200490 ",
+      "source": "https://vncoe.edu.lk/2026/11/26/vncoe-creates-new-high-jump-record-at-inter-college-sports-xviii-2026/",
+      "data": {
+        "value": "+94 277200490 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: presidentvncoe@gmail.com",
+      "source": "https://vncoe.edu.lk/2026/11/26/vncoe-creates-new-high-jump-record-at-inter-college-sports-xviii-2026/",
+      "data": {
+        "value": "presidentvncoe@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: will not be published. Required fields are marked * Comment * Name * Email * Website Save my name, email, and website in",
+      "source": "https://vncoe.edu.lk/2026/11/26/vncoe-creates-new-high-jump-record-at-inter-college-sports-xviii-2026/",
+      "data": {
+        "value": "will not be published. Required fields are marked * Comment * Name * Email * Website Save my name, email, and website in"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 7494 visible characters across 14 pages",
+      "source": "https://vncoe.edu.lk/"
     }
   ],
   "observations": [
     {
       "host": "vncoe.edu.lk",
       "addresses": [
-        "145.223.124.83",
-        "2a02:4780:4b:47f3:638e:20df:dd3a:defd",
-        "2a02:4780:4c:abfb:2b08:3c23:fa5d:ee43",
-        "88.223.87.167"
+        "147.79.72.45",
+        "147.79.79.78",
+        "2a02:4780:4a:ee78:bc88:1e0f:814b:3c5b",
+        "2a02:4780:4b:6aff:3e1c:c0f5:66c:a83b"
       ],
       "status": "resolved",
       "detail": "Public DNS resolved"
@@ -88,49 +705,228 @@
     },
     {
       "host": "vncoe.edu.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "[Errno 101] Network is unreachable"
+      "status": "valid",
+      "expires_at": "2027-02-11T00:58:57+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://vncoe.edu.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 101] Network is unreachable"
+      "elapsed_ms": 1045,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://vncoe.edu.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 101] Network is unreachable"
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk/",
+      "redirects": [
+        "https://vncoe.edu.lk/"
+      ],
+      "elapsed_ms": 1235,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "https://vncoe.edu.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 101] Network is unreachable"
+      "elapsed_ms": 1611,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://vncoe.edu.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk/",
+      "redirects": [
+        "https://vncoe.edu.lk/"
+      ],
+      "elapsed_ms": 1491,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://vncoe.edu.lk/contact-us/",
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk/contact-us/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 101] Network is unreachable"
+      "elapsed_ms": 1516,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://vncoe.edu.lk",
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk",
+      "redirects": [],
+      "elapsed_ms": 1726,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://vncoe.edu.lk/about-us/",
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk/about-us/",
+      "redirects": [],
+      "elapsed_ms": 2789,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://vncoe.edu.lk/administration/",
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk/administration/",
+      "redirects": [],
+      "elapsed_ms": 2535,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://vncoe.edu.lk/gallery/",
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk/gallery/",
+      "redirects": [],
+      "elapsed_ms": 1245,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://vncoe.edu.lk/associations/",
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk/associations/",
+      "redirects": [],
+      "elapsed_ms": 1456,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://vncoe.edu.lk/history/",
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk/history/",
+      "redirects": [],
+      "elapsed_ms": 786,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://vncoe.edu.lk/president-speech/",
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk/president-speech/",
+      "redirects": [],
+      "elapsed_ms": 980,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://vncoe.edu.lk/blog/",
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk/blog/",
+      "redirects": [],
+      "elapsed_ms": 742,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://vncoe.edu.lk/2026/11/26/vncoe-creates-new-high-jump-record-at-inter-college-sports-xviii-2026/",
+      "status_code": 200,
+      "final_url": "https://vncoe.edu.lk/2026/11/26/vncoe-creates-new-high-jump-record-at-inter-college-sports-xviii-2026/",
+      "redirects": [],
+      "elapsed_ms": 776,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://vncoe.edu.lk/",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-01-37a607eeafab.html",
+      "sha256": "37a607eeafabfcf189186bb5556ffd27711e1efeeb09396aa6a15b2402e24687",
+      "bytes": 389383
+    },
+    {
+      "url": "https://vncoe.edu.lk/",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-02-37a607eeafab.html",
+      "sha256": "37a607eeafabfcf189186bb5556ffd27711e1efeeb09396aa6a15b2402e24687",
+      "bytes": 389383
+    },
+    {
+      "url": "https://vncoe.edu.lk/",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-03-37a607eeafab.html",
+      "sha256": "37a607eeafabfcf189186bb5556ffd27711e1efeeb09396aa6a15b2402e24687",
+      "bytes": 389383
+    },
+    {
+      "url": "https://vncoe.edu.lk/",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-04-37a607eeafab.html",
+      "sha256": "37a607eeafabfcf189186bb5556ffd27711e1efeeb09396aa6a15b2402e24687",
+      "bytes": 389383
+    },
+    {
+      "url": "https://vncoe.edu.lk/contact-us/",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-05-31fab882f63f.html",
+      "sha256": "31fab882f63f18486e06ab034d06ccf4f20f1dd5b6b9763fec636db21f8b1f33",
+      "bytes": 302515
+    },
+    {
+      "url": "https://vncoe.edu.lk",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-06-37a607eeafab.html",
+      "sha256": "37a607eeafabfcf189186bb5556ffd27711e1efeeb09396aa6a15b2402e24687",
+      "bytes": 389383
+    },
+    {
+      "url": "https://vncoe.edu.lk/about-us/",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-07-9e76d51e8b2f.html",
+      "sha256": "9e76d51e8b2f57cb828af37f071def5751c0a136cb1c2d098fd7288cef22dc4e",
+      "bytes": 364390
+    },
+    {
+      "url": "https://vncoe.edu.lk/administration/",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-08-1ac4ab2ab401.html",
+      "sha256": "1ac4ab2ab4015c2892f5b8e76f68427f4cb614fd89351a9f286dbc1b180c998f",
+      "bytes": 296885
+    },
+    {
+      "url": "https://vncoe.edu.lk/gallery/",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-09-825f9373d4b7.html",
+      "sha256": "825f9373d4b7624c690b449bd91e6599f8d41f66a8b25d3dfa2d6c0e19a6f7f5",
+      "bytes": 309210
+    },
+    {
+      "url": "https://vncoe.edu.lk/associations/",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-10-1c3c147aabe1.html",
+      "sha256": "1c3c147aabe19f21f3aaf181d129215b6c29ed8fb897c9cf382d1ebed3b420c2",
+      "bytes": 321292
+    },
+    {
+      "url": "https://vncoe.edu.lk/history/",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-11-3a468914468f.html",
+      "sha256": "3a468914468fb7e18cba4649ec94e1b1f5e623478a7870219d91718e01cef416",
+      "bytes": 299015
+    },
+    {
+      "url": "https://vncoe.edu.lk/president-speech/",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-12-e599e3526556.html",
+      "sha256": "e599e352655601cd4500785cb306b242f2a504600eedb1d426ef965beeaad3b3",
+      "bytes": 312338
+    },
+    {
+      "url": "https://vncoe.edu.lk/blog/",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-13-f6cc241627c1.html",
+      "sha256": "f6cc241627c1bf36b98ff0d8d95e761f4df990e582ebd3ebfd995a3b5559bbfa",
+      "bytes": 327063
+    },
+    {
+      "url": "https://vncoe.edu.lk/2026/11/26/vncoe-creates-new-high-jump-record-at-inter-college-sports-xviii-2026/",
+      "path": "audit.output/vncoe.edu.lk/20261227.0608/snapshots/page-14-93da86ad3708.html",
+      "sha256": "93da86ad37085e223b57c86ab246b2fc51c10affa0f926514d7671e7bcd77474",
+      "bytes": 304757
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -144,8 +940,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; [Errno 101] Network is unreachable; [Errno 101] Network is unreachable",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -157,56 +953,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "[Errno 101] Network is unreachable"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "[Errno 101] Network is unreachable"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
@@ -214,9 +1010,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing named responsibility evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: Nedunkulam, Vavuniya, Northern Province, Sri Lanka. Email Address : presidentvncoe@gmail.com First Name * Last Name Emai"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: 024-2222272 (4 phone numbers found); Email: presidentvncoe@gmail.com"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No passing named responsibility evidence found"
+        }
+      ]
     },
     {
       "level": 3,
@@ -244,7 +1059,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "20.59.235.119",
+    "egress_ip": "172.174.190.228",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

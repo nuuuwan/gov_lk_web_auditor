@@ -1,8 +1,8 @@
 # Website Audit: https://hadabima.gov.lk/
 
-- Completed: 2026-12-24 05:54
+- Completed: 2026-12-27 05:56
 - Overall result: 🟠 Level 2
-- Vantage: 20.59.235.119 (US, github-actions)
+- Vantage: 172.174.190.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

@@ -1,8 +1,8 @@
 # Website Audit: https://emb-manama.gov.lk/
 
-- Completed: 2026-12-24 06:27
+- Completed: 2026-12-27 06:25
 - Overall result: 🟢 Level 3
-- Vantage: 20.59.235.119 (US, github-actions)
+- Vantage: 172.174.190.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,26 +33,26 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: and Contact Information\",\"page\":\"/address-and-contact-information\",\"order\":3,\"hasSubItems\":false,\"subItems\":[; Phone: 0688961428 (3 phone numbers found); Email: slemb.bahrain@mfa.gov.lk (2 email addresses found); Published named responsibility: division
+Published postal address: and Contact Information\",\"page\":\"/address-and-contact-information\",\"order\":3,\"hasSubItems\":false,\"subItems\":[; Phone: +97317008410 (3 phone numbers found); Email: slemb.bahrain@mfa.gov.lk (2 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: and Contact Information\",\"page\":\"/address-and-contact-information\",\"order\":3,\"hasSubItems\":false,\"subItems\":[ |
-| reachable_contacts | ✅ | Phone: 0688961428 (3 phone numbers found); Email: slemb.bahrain@mfa.gov.lk (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: +97317008410 (3 phone numbers found); Email: slemb.bahrain@mfa.gov.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ✅
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-Published eligibility criteria: eligibility; Published required documents: documents required; Published fees and payment: No fee; Published legal basis: gazette; Published processing time: 30 days; Published downloadable form: https://www.immigration.gov.lk/content/files/visa/eta_application.pdf; Published published update date: 12/07/2026
+Published eligibility criteria: eligibility; Published required documents: documents required; Published fees and payment: rs,; Published legal basis: gazette; Published processing time: 30 days; Published downloadable form: https://www.immigration.gov.lk/content/files/visa/eta_application.pdf; Published published update date: 25 May 2026
 
 | Test | Result | Details |
 | --- | --- | --- |
 | eligibility_criteria | ✅ | Published eligibility criteria: eligibility |
 | required_documents | ✅ | Published required documents: documents required |
-| fees_and_payment | ✅ | Published fees and payment: No fee |
+| fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ✅ | Published legal basis: gazette |
 | processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ✅ | Published downloadable form: https://www.immigration.gov.lk/content/files/visa/eta_application.pdf |
-| published_update_date | ✅ | Published published update date: 12/07/2026 |
+| published_update_date | ✅ | Published published update date: 25 May 2026 |

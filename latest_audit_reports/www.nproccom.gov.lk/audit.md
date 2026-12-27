@@ -1,8 +1,8 @@
 # Website Audit: https://www.nproccom.gov.lk/
 
-- Completed: 2026-12-24 07:06
+- Completed: 2026-12-27 07:00
 - Overall result: ⚫ Level 0
-- Vantage: 20.59.235.119 (US, github-actions)
+- Vantage: 172.174.190.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

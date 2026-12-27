@@ -1,8 +1,8 @@
 # Website Audit: https://www.fincom.gov.lk/
 
-- Completed: 2026-12-24 07:09
+- Completed: 2026-12-27 07:01
 - Overall result: ⚫ Level 0
-- Vantage: 20.59.235.119 (US, github-actions)
+- Vantage: 172.174.190.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

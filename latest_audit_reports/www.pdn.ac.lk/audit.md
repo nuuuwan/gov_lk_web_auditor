@@ -1,8 +1,8 @@
 # Website Audit: https://www.pdn.ac.lk/
 
-- Completed: 2026-12-24 06:03
+- Completed: 2026-12-27 06:05
 - Overall result: 🟠 Level 2
-- Vantage: 20.59.235.119 (US, github-actions)
+- Vantage: 172.174.190.228 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: University of Peradeniya Peradeniya 20400, Sri Lanka Phone: +94 81 238 8301 Fax: +94 81 238 8102; Phone: +94 81 238 8301 (41 phone numbers found); Email: vcoffice@gs.pdn.ac.lk (8 email addresses found); Published named responsibility: director
+Published postal address: University of Peradeniya Peradeniya 20400, Sri Lanka Phone: +94 81 238 8301 Fax: +94 81 238 8102; Phone: +94 81 238 8301 (39 phone numbers found); Email: vcoffice@gs.pdn.ac.lk (7 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: University of Peradeniya Peradeniya 20400, Sri Lanka Phone: +94 81 238 8301 Fax: +94 81 238 8102 |
-| reachable_contacts | ✅ | Phone: +94 81 238 8301 (41 phone numbers found); Email: vcoffice@gs.pdn.ac.lk (8 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 81 238 8301 (39 phone numbers found); Email: vcoffice@gs.pdn.ac.lk (7 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
@@ -53,6 +53,6 @@ No passing eligibility criteria evidence found; No passing downloadable form evi
 | required_documents | ✅ | Published required documents: required documents |
 | fees_and_payment | ✅ | Published fees and payment: rs 4 |
 | legal_basis | ✅ | Published legal basis: regulations |
-| processing_time | ✅ | Published processing time: 24 hours |
+| processing_time | ✅ | Published processing time: 18 months |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ❓ | No passing published update date evidence found |
