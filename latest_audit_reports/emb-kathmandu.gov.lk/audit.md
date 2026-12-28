@@ -1,8 +1,8 @@
 # Website Audit: https://emb-kathmandu.gov.lk/
 
-- Completed: 2026-12-27 06:21
+- Completed: 2026-12-28 06:25
 - Overall result: 🟠 Level 2
-- Vantage: 172.174.190.228 (US, github-actions)
+- Vantage: 172.149.41.149 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code Our Commitment The Embassy of Sri Lanka in Kathmandu serves as a bridge between S; Phone: 0-1630-4339-8 (12 phone numbers found); Email: slemb.kathmandu@mfa.gov.lk (3 email addresses found); Published named responsibility: division
+Published postal address: on the booking. Send verification code Our Commitment The Embassy of Sri Lanka in Kathmandu serves as a bridge between S; Phone: 0.271394202 (12 phone numbers found); Email: slemb.kathmandu@mfa.gov.lk (3 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code Our Commitment The Embassy of Sri Lanka in Kathmandu serves as a bridge between S |
-| reachable_contacts | ✅ | Phone: 0-1630-4339-8 (12 phone numbers found); Email: slemb.kathmandu@mfa.gov.lk (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0.271394202 (12 phone numbers found); Email: slemb.kathmandu@mfa.gov.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

@@ -1,8 +1,8 @@
 # Website Audit: https://www.pdn.ac.lk/
 
-- Completed: 2026-12-27 06:05
+- Completed: 2026-12-28 06:05
 - Overall result: 🟠 Level 2
-- Vantage: 172.174.190.228 (US, github-actions)
+- Vantage: 172.149.41.149 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -14,7 +14,7 @@ Baseline website grade
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid
+Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTPS probes passed; failing variants: https://www.pdn.ac.lk/: Probe 3: timed out; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 | site_not_defaced | ✅ | No defacement marker found |
 | content_relevant | ✅ | No unrelated-content marker found |
 | hosting_configured | ✅ | No generic-hosting marker found |
-| http_available | ✅ | HTTP probes did not all fail |
+| http_available | ✅ | HTTPS probes passed; failing variants: https://www.pdn.ac.lk/: Probe 3: timed out |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ✅ | No browser-blocking TLS error found |
 | tls_not_expired | ✅ | TLS certificate valid |
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: University of Peradeniya Peradeniya 20400, Sri Lanka Phone: +94 81 238 8301 Fax: +94 81 238 8102; Phone: +94 81 238 8301 (39 phone numbers found); Email: vcoffice@gs.pdn.ac.lk (7 email addresses found); Published named responsibility: director
+Published postal address: University of Peradeniya Peradeniya 20400, Sri Lanka Phone: +94 81 238 8301 Fax: +94 81 238 8102; Phone: +94 81 238 8301 (37 phone numbers found); Email: vcoffice@gs.pdn.ac.lk (5 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: University of Peradeniya Peradeniya 20400, Sri Lanka Phone: +94 81 238 8301 Fax: +94 81 238 8102 |
-| reachable_contacts | ✅ | Phone: +94 81 238 8301 (39 phone numbers found); Email: vcoffice@gs.pdn.ac.lk (7 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 81 238 8301 (37 phone numbers found); Email: vcoffice@gs.pdn.ac.lk (5 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
@@ -53,6 +53,6 @@ No passing eligibility criteria evidence found; No passing downloadable form evi
 | required_documents | ✅ | Published required documents: required documents |
 | fees_and_payment | ✅ | Published fees and payment: rs 4 |
 | legal_basis | ✅ | Published legal basis: regulations |
-| processing_time | ✅ | Published processing time: 18 months |
+| processing_time | ✅ | Published processing time: 24 hours |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ❓ | No passing published update date evidence found |

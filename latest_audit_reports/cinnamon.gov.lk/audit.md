@@ -1,8 +1,8 @@
 # Website Audit: https://cinnamon.gov.lk/
 
-- Completed: 2026-12-27 05:52
+- Completed: 2026-12-28 05:52
 - Overall result: 🔴 Level 1
-- Vantage: 172.174.190.228 (US, github-actions)
+- Vantage: 172.149.41.149 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94412245407 (35 phone numbers found); Email: desandimi@yahoo.com (18 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0779913861 (35 phone numbers found); Email: cinnamondept@gmail.com (18 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

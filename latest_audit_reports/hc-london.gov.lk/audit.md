@@ -1,8 +1,8 @@
 # Website Audit: https://hc-london.gov.lk/
 
-- Completed: 2026-12-27 06:25
+- Completed: 2026-12-28 06:28
 - Overall result: 🟠 Level 2
-- Vantage: 172.174.190.228 (US, github-actions)
+- Vantage: 172.149.41.149 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Line 1\",\"nationality_other\":\"Other\",\"email_label\":\"Email\",\"gender_male\":\"Male\",\"select_nationality_option\; Phone: 0963990599 (7 phone numbers found); Email: mail@slhc-london.co.uk (11 email addresses found); Published named responsibility: director
+Published postal address: Line 1\",\"nationality_other\":\"Other\",\"email_label\":\"Email\",\"gender_male\":\"Male\",\"select_nationality_option\; Phone: 0399-5662-45 (7 phone numbers found); Email: mail@slhc-london.co.uk (11 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Line 1\",\"nationality_other\":\"Other\",\"email_label\":\"Email\",\"gender_male\":\"Male\",\"select_nationality_option\ |
-| reachable_contacts | ✅ | Phone: 0963990599 (7 phone numbers found); Email: mail@slhc-london.co.uk (11 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0399-5662-45 (7 phone numbers found); Email: mail@slhc-london.co.uk (11 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

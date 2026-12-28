@@ -1,8 +1,8 @@
 # Website Audit: https://ocu.ac.lk/
 
-- Completed: 2026-12-27 06:14
+- Completed: 2026-12-28 06:20
 - Overall result: 🟠 Level 2
-- Vantage: 172.174.190.228 (US, github-actions)
+- Vantage: 172.149.41.149 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,19 +33,19 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: the diverse oceanic issues such as resource degradation, unsustainable fishing practices, pollution, and adverse impacts; Phone: 0474931994; Email: admin@ocu.ac.lk (3 email addresses found); Published named responsibility: division
+Published postal address: Crow Island, Mattakuliya, Colombo 15, Sri Lanka. Email admin@ocu.ac.lk Vice Chancellor Office (+94) 112 525 102 (Fax) Re; Phone: 0474931994 (28 phone numbers found); Email: admin@ocu.ac.lk (7 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: the diverse oceanic issues such as resource degradation, unsustainable fishing practices, pollution, and adverse impacts |
-| reachable_contacts | ✅ | Phone: 0474931994; Email: admin@ocu.ac.lk (3 email addresses found) |
+| postal_address | ✅ | Published postal address: Crow Island, Mattakuliya, Colombo 15, Sri Lanka. Email admin@ocu.ac.lk Vice Chancellor Office (+94) 112 525 102 (Fax) Re |
+| reachable_contacts | ✅ | Phone: 0474931994 (28 phone numbers found); Email: admin@ocu.ac.lk (7 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing required documents evidence found; No passing fees and payment evidence found; No passing processing time evidence found; No passing published update date evidence found
+No passing eligibility criteria evidence found; No passing required documents evidence found; No passing fees and payment evidence found; No passing published update date evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -53,6 +53,6 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | required_documents | ❓ | No passing required documents evidence found |
 | fees_and_payment | ❓ | No passing fees and payment evidence found |
 | legal_basis | ✅ | Published legal basis: regulations |
-| processing_time | ❓ | No passing processing time evidence found |
+| processing_time | ✅ | Published processing time: 24 hours |
 | downloadable_form | ✅ | Published downloadable form: https://ocu.ac.lk/wp-content/uploads/2026/11/Application-Assistant-Director-Deputy-Director.pdf |
 | published_update_date | ❓ | No passing published update date evidence found |
