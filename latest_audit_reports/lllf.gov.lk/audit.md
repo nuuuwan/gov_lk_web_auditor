@@ -1,8 +1,8 @@
 # Website Audit: https://lllf.gov.lk/
 
-- Completed: 2026-12-28 06:21
+- Completed: 2026-12-29 06:19
 - Overall result: 🔴 Level 1
-- Vantage: 172.149.41.149 (US, github-actions)
+- Vantage: 52.165.95.54 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,13 +33,13 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-No passing postal address evidence found; No phone or email evidence found; No passing named responsibility evidence found
+No email evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ❓ | No phone or email evidence found |
-| named_responsibility | ❓ | No passing named responsibility evidence found |
+| postal_address | ✅ | Published postal address: 100 3/2, SIR CHITTAMPALAM,A. GARDINER MAWATHA,COLOMBO 02,SRI LANKA ADMINISTRATIVE OFFICER/ACCOUNTANT +94 11 244 9175, +9 |
+| reachable_contacts | ❓ | No email evidence found |
+| named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
 

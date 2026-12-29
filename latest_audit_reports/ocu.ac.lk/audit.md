@@ -1,8 +1,8 @@
 # Website Audit: https://ocu.ac.lk/
 
-- Completed: 2026-12-28 06:20
+- Completed: 2026-12-29 06:11
 - Overall result: 🟠 Level 2
-- Vantage: 172.149.41.149 (US, github-actions)
+- Vantage: 52.165.95.54 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Crow Island, Mattakuliya, Colombo 15, Sri Lanka. Email admin@ocu.ac.lk Vice Chancellor Office (+94) 112 525 102 (Fax) Re; Phone: 0474931994 (28 phone numbers found); Email: admin@ocu.ac.lk (7 email addresses found); Published named responsibility: division
+Published postal address: Crow Island, Mattakuliya, Colombo 15, Sri Lanka. Email admin@ocu.ac.lk Vice Chancellor Office (+94) 112 525 102 (Fax) Re; Phone: 0474931994 (21 phone numbers found); Email: admin@ocu.ac.lk (4 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Crow Island, Mattakuliya, Colombo 15, Sri Lanka. Email admin@ocu.ac.lk Vice Chancellor Office (+94) 112 525 102 (Fax) Re |
-| reachable_contacts | ✅ | Phone: 0474931994 (28 phone numbers found); Email: admin@ocu.ac.lk (7 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0474931994 (21 phone numbers found); Email: admin@ocu.ac.lk (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

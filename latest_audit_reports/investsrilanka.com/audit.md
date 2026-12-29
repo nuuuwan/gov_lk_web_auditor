@@ -1,8 +1,8 @@
 # Website Audit: https://investsrilanka.com/
 
-- Completed: 2026-12-28 06:19
+- Completed: 2026-12-29 06:17
 - Overall result: 🟠 Level 2
-- Vantage: 172.149.41.149 (US, github-actions)
+- Vantage: 52.165.95.54 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: issues where some users faced problems with the `document` event not triggering as expected. // Define cachedScript glob; Phone: +94-77-1211213 (130 phone numbers found); Email: info@boi.lk (28 email addresses found); Published named responsibility: director
+Published postal address: issues where some users faced problems with the `document` event not triggering as expected. // Define cachedScript glob; Phone: 0588235294 (128 phone numbers found); Email: info@boi.lk (28 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: issues where some users faced problems with the `document` event not triggering as expected. // Define cachedScript glob |
-| reachable_contacts | ✅ | Phone: +94-77-1211213 (130 phone numbers found); Email: info@boi.lk (28 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0588235294 (128 phone numbers found); Email: info@boi.lk (28 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

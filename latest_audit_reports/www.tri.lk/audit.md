@@ -1,8 +1,8 @@
 # Website Audit: https://www.tri.lk/
 
-- Completed: 2026-12-28 06:42
+- Completed: 2026-12-29 06:38
 - Overall result: 🟠 Level 2
-- Vantage: 172.149.41.149 (US, github-actions)
+- Vantage: 52.165.95.54 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: h3, .cart-collaterals h2{padding:.7em 1em;}form #order_review:not(.elementor-widget-woocommerce-checkout-page #order_rev; Phone: +94 81 2218748 (19 phone numbers found); Email: head.lcrc@tri.lk (10 email addresses found); Published named responsibility: director
+Published postal address: h3, .cart-collaterals h2{padding:.7em 1em;}form #order_review:not(.elementor-widget-woocommerce-checkout-page #order_rev; Phone: +94 91 4943058 (19 phone numbers found); Email: head.kec@tri.lk (10 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: h3, .cart-collaterals h2{padding:.7em 1em;}form #order_review:not(.elementor-widget-woocommerce-checkout-page #order_rev |
-| reachable_contacts | ✅ | Phone: +94 81 2218748 (19 phone numbers found); Email: head.lcrc@tri.lk (10 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 91 4943058 (19 phone numbers found); Email: head.kec@tri.lk (10 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

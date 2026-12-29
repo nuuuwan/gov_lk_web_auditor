@@ -1,8 +1,8 @@
 # Website Audit: https://nationalsalt.lk/
 
-- Completed: 2026-12-28 06:37
+- Completed: 2026-12-29 06:34
 - Overall result: 🟠 Level 2
-- Vantage: 172.149.41.149 (US, github-actions)
+- Vantage: 52.165.95.54 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: GENERAL NUMBER 0112368974 EMAIL info@nationalsalt.lk WEBSITE www.nationalsalt.lk Thank you. Your message has been sent Error, email not sent Sent Now NATIONAL SALT LIMITED © 2026 National Salt Limited. All rights reserved. Download $(document).ready(function() { // required elements var imgPopup = $('.img-popup'); var imgCont = $('.s'); var popupImage = $('.img-popup img'); var closeBtn = $('.close-btn'); // handle events imgCont.on('click', function() { var img_src = $(this).children('img').attr('src'); imgPopup.children('img').attr('src', img_src); // show a Download button in the popup when the card has a download link var dl = $(this).find('a[href*="notices/download"]').attr('href'); var popupDl = imgPopup.children('.popup-download'); if (dl) { popupDl.attr('href', dl).addClass('show'); } else { popupDl.removeClass('show'); } imgPopup.addClass('opened'); }); imgPopup.on('click', function() { imgPopup.removeClass('opened'); imgPopup.children('img').attr('src', ''); }); popupImage.on('click', function(e) { e.stopPropagation(); }); });; Phone: 09.2001 05.12. (2532 phone numbers found); Email: nslchairman@gmail.com (7 email addresses found); Published named responsibility: director
+Published postal address: GENERAL NUMBER 0112368974 EMAIL info@nationalsalt.lk WEBSITE www.nationalsalt.lk Thank you. Your message has been sent Error, email not sent Sent Now NATIONAL SALT LIMITED © 2026 National Salt Limited. All rights reserved. Download $(document).ready(function() { // required elements var imgPopup = $('.img-popup'); var imgCont = $('.s'); var popupImage = $('.img-popup img'); var closeBtn = $('.close-btn'); // handle events imgCont.on('click', function() { var img_src = $(this).children('img').attr('src'); imgPopup.children('img').attr('src', img_src); // show a Download button in the popup when the card has a download link var dl = $(this).find('a[href*="notices/download"]').attr('href'); var popupDl = imgPopup.children('.popup-download'); if (dl) { popupDl.attr('href', dl).addClass('show'); } else { popupDl.removeClass('show'); } imgPopup.addClass('opened'); }); imgPopup.on('click', function() { imgPopup.removeClass('opened'); imgPopup.children('img').attr('src', ''); }); popupImage.on('click', function(e) { e.stopPropagation(); }); });; Phone: 0313230 112 (2532 phone numbers found); Email: nslhomkt@gmail.com (7 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: GENERAL NUMBER 0112368974 EMAIL info@nationalsalt.lk WEBSITE www.nationalsalt.lk Thank you. Your message has been sent Error, email not sent Sent Now NATIONAL SALT LIMITED © 2026 National Salt Limited. All rights reserved. Download $(document).ready(function() { // required elements var imgPopup = $('.img-popup'); var imgCont = $('.s'); var popupImage = $('.img-popup img'); var closeBtn = $('.close-btn'); // handle events imgCont.on('click', function() { var img_src = $(this).children('img').attr('src'); imgPopup.children('img').attr('src', img_src); // show a Download button in the popup when the card has a download link var dl = $(this).find('a[href*="notices/download"]').attr('href'); var popupDl = imgPopup.children('.popup-download'); if (dl) { popupDl.attr('href', dl).addClass('show'); } else { popupDl.removeClass('show'); } imgPopup.addClass('opened'); }); imgPopup.on('click', function() { imgPopup.removeClass('opened'); imgPopup.children('img').attr('src', ''); }); popupImage.on('click', function(e) { e.stopPropagation(); }); }); |
-| reachable_contacts | ✅ | Phone: 09.2001 05.12. (2532 phone numbers found); Email: nslchairman@gmail.com (7 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0313230 112 (2532 phone numbers found); Email: nslhomkt@gmail.com (7 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

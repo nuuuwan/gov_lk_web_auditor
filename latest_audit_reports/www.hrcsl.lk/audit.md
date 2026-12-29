@@ -1,8 +1,8 @@
 # Website Audit: https://www.hrcsl.lk/
 
-- Completed: 2026-12-28 07:13
+- Completed: 2026-12-29 07:02
 - Overall result: ⚫ Level 0
-- Vantage: 172.149.41.149 (US, github-actions)
+- Vantage: 52.165.95.54 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -23,7 +23,7 @@ Detected generic hosting marker: under construction
 | site_not_defaced | ✅ | No defacement marker found |
 | content_relevant | ✅ | No unrelated-content marker found |
 | hosting_configured | ❌ | Detected generic hosting marker: under construction |
-| http_available | ✅ | HTTPS probes passed; failing variants: https://www.hrcsl.lk/: Probe 1: The read operation timed out; https://www.hrcsl.lk/: Probe 3: The read operation timed out |
+| http_available | ✅ | HTTP probes did not all fail |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ✅ | No browser-blocking TLS error found |
 | tls_not_expired | ✅ | TLS certificate valid |

@@ -1,8 +1,8 @@
 # Website Audit: https://kurunegalaplantations.lk/
 
-- Completed: 2026-12-28 06:40
+- Completed: 2026-12-29 06:37
 - Overall result: ⚫ Level 0
-- Vantage: 172.149.41.149 (US, github-actions)
+- Vantage: 52.165.95.54 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -14,17 +14,17 @@ Baseline website grade
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-[Errno -2] Name or service not known
+Detected generic hosting marker: back soon; Redirect left the expected domain: kurunegalaplantations.lk to sg2plzcpnl508115.prod.sin2.secureserver.net; Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'kurunegalaplantations.lk'. (_ssl.c:1011); TLS certificate does not match the hostname
 
 | Test | Result | Details |
 | --- | --- | --- |
-| dns_resolves | ❌ | [Errno -2] Name or service not known |
-| domain_not_parked | ❓ | No usable page was inspected |
-| site_not_defaced | ❓ | No usable page was inspected |
-| content_relevant | ❓ | No usable page was inspected |
-| hosting_configured | ❓ | No usable page was inspected |
-| http_available | ❓ | HTTP checks did not run |
-| redirect_related | ❓ | No redirect result was available |
-| tls_browser_trusted | ❓ | Browser TLS check did not complete |
+| dns_resolves | ✅ | Public DNS resolved |
+| domain_not_parked | ✅ | No parked-domain marker found |
+| site_not_defaced | ✅ | No defacement marker found |
+| content_relevant | ✅ | No unrelated-content marker found |
+| hosting_configured | ❌ | Detected generic hosting marker: back soon |
+| http_available | ✅ | HTTP probes did not all fail |
+| redirect_related | ❌ | Redirect left the expected domain: kurunegalaplantations.lk to sg2plzcpnl508115.prod.sin2.secureserver.net |
+| tls_browser_trusted | ❌ | Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'kurunegalaplantations.lk'. (_ssl.c:1011) |
 | tls_not_expired | ❓ | TLS expiry check did not run |
-| tls_hostname_matches | ❓ | TLS hostname check did not run |
+| tls_hostname_matches | ❌ | TLS certificate does not match the hostname |

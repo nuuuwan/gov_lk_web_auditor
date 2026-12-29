@@ -1,8 +1,8 @@
 # Website Audit: https://meteo.gov.lk/
 
-- Completed: 2026-12-28 05:59
+- Completed: 2026-12-29 06:00
 - Overall result: 🔴 Level 1
-- Vantage: 172.149.41.149 (US, github-actions)
+- Vantage: 52.165.95.54 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

@@ -1,8 +1,8 @@
 # Website Audit: https://www.dpa.gov.lk/
 
-- Completed: 2026-12-28 06:01
+- Completed: 2026-12-29 06:02
 - Overall result: 🟠 Level 2
-- Vantage: 172.149.41.149 (US, github-actions)
+- Vantage: 52.165.95.54 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

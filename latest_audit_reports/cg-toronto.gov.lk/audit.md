@@ -1,8 +1,8 @@
 # Website Audit: https://cg-toronto.gov.lk/
 
-- Completed: 2026-12-28 06:29
+- Completed: 2026-12-29 06:26
 - Overall result: 🟠 Level 2
-- Vantage: 172.149.41.149 (US, github-actions)
+- Vantage: 52.165.95.54 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

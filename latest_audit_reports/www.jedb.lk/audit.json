@@ -1,10 +1,10 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "889c99e7-5f80-435b-bd06-0dbdbca450ea",
+  "audit_id": "c5088cf6-eec3-4d10-b80d-2756497b58bf",
   "url": "https://www.jedb.lk/",
   "normalized_url": "https://www.jedb.lk/",
-  "started_at": "2026-12-28T06:40:12.794896+05:30",
-  "completed_at": "2026-12-28T06:40:18.292036+05:30",
+  "started_at": "2026-12-29T06:36:40.926900+05:30",
+  "completed_at": "2026-12-29T06:36:56.820783+05:30",
   "result": {
     "status": "fail",
     "confidence": 1.0,
@@ -17,47 +17,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-28T06:40:13.110349+05:30"
+      "observed_at": "2026-12-29T06:36:51.664701+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
-      "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-28T06:40:13.110366+05:30"
+      "detail": "The read operation timed out",
+      "observed_at": "2026-12-29T06:36:51.664731+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-28T06:40:13.123714+05:30"
+      "observed_at": "2026-12-29T06:36:51.688102+05:30"
     },
     {
       "check": "http",
       "status": "fail",
       "detail": "Probe 1: HTTP 403 at https://www.jedb.lk/",
       "source": "https://www.jedb.lk/",
-      "observed_at": "2026-12-28T06:40:18.239728+05:30"
+      "observed_at": "2026-12-29T06:36:56.791467+05:30"
     },
     {
       "check": "http",
       "status": "fail",
       "detail": "Probe 2: HTTP 403 at https://www.jedb.lk/",
       "source": "http://www.jedb.lk/",
-      "observed_at": "2026-12-28T06:40:18.239744+05:30"
+      "observed_at": "2026-12-29T06:36:56.791493+05:30"
     },
     {
       "check": "http",
       "status": "fail",
       "detail": "Probe 3: HTTP 403 at https://www.jedb.lk/",
       "source": "https://www.jedb.lk/",
-      "observed_at": "2026-12-28T06:40:18.239748+05:30"
+      "observed_at": "2026-12-29T06:36:56.791496+05:30"
     },
     {
       "check": "http",
       "status": "fail",
       "detail": "Probe 4: HTTP 403 at https://www.jedb.lk/",
       "source": "http://www.jedb.lk/",
-      "observed_at": "2026-12-28T06:40:18.239751+05:30"
+      "observed_at": "2026-12-29T06:36:56.791498+05:30"
     },
     {
       "check": "page_text",
@@ -69,7 +69,7 @@
       "check": "persistent_http_failure",
       "status": "fail",
       "detail": "Every repeated HTTP probe failed: [403, 403, 403, 403]",
-      "observed_at": "2026-12-28T06:40:18.290569+05:30"
+      "observed_at": "2026-12-29T06:36:56.820132+05:30"
     }
   ],
   "observations": [
@@ -88,14 +88,34 @@
       "domain": "jedb.lk",
       "status": "unknown",
       "expires_at": null,
-      "detail": "Domain is absent from RDAP"
+      "detail": "The read operation timed out"
     },
     {
       "host": "www.jedb.lk",
       "status": "valid",
-      "expires_at": "2027-01-28T21:52:13+05:30",
+      "expires_at": "2027-02-27T00:54:38+05:30",
       "hostname_valid": true,
       "detail": "TLS certificate valid"
+    },
+    {
+      "url": "https://www.jedb.lk/",
+      "status_code": 403,
+      "final_url": "https://www.jedb.lk/",
+      "redirects": [],
+      "elapsed_ms": 43,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "http://www.jedb.lk/",
+      "status_code": 403,
+      "final_url": "https://www.jedb.lk/",
+      "redirects": [
+        "https://www.jedb.lk/"
+      ],
+      "elapsed_ms": 57,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "https://www.jedb.lk/",
@@ -113,27 +133,7 @@
       "redirects": [
         "https://www.jedb.lk/"
       ],
-      "elapsed_ms": 175,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.jedb.lk/",
-      "status_code": 403,
-      "final_url": "https://www.jedb.lk/",
-      "redirects": [],
-      "elapsed_ms": 60,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "http://www.jedb.lk/",
-      "status_code": 403,
-      "final_url": "https://www.jedb.lk/",
-      "redirects": [
-        "https://www.jedb.lk/"
-      ],
-      "elapsed_ms": 79,
+      "elapsed_ms": 97,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     }
@@ -141,27 +141,27 @@
   "snapshots": [
     {
       "url": "https://www.jedb.lk/",
-      "path": "audit.output/www.jedb.lk/20261228.0640/snapshots/page-01-1c4821b1e7bf.html",
-      "sha256": "1c4821b1e7bf80e0d2375cb3a417be367bf9d1561fe6a2ee66eacd3ecbd7f2fc",
-      "bytes": 4973
+      "path": "audit.output/www.jedb.lk/20261229.0636/snapshots/page-01-57b151dc754a.html",
+      "sha256": "57b151dc754a1dd12c491d08696dbf3792fe7b9c9c88b05e4b08e4ad7beb0476",
+      "bytes": 4971
     },
     {
       "url": "https://www.jedb.lk/",
-      "path": "audit.output/www.jedb.lk/20261228.0640/snapshots/page-02-d74ebc0df4b3.html",
-      "sha256": "d74ebc0df4b357a6b2aa29e477b3dbb8a0ed33d3ee2c6d4d085dbb4e9696f753",
-      "bytes": 4973
+      "path": "audit.output/www.jedb.lk/20261229.0636/snapshots/page-02-403838a1a011.html",
+      "sha256": "403838a1a01115c24b7cdecb8fd416f1cc94ed272a8ed0fe7354a889f7c9b055",
+      "bytes": 4971
     },
     {
       "url": "https://www.jedb.lk/",
-      "path": "audit.output/www.jedb.lk/20261228.0640/snapshots/page-03-da21e398f247.html",
-      "sha256": "da21e398f247b1624904541b31efaac90ebd6256599e10b1d490db964f30df24",
-      "bytes": 4974
+      "path": "audit.output/www.jedb.lk/20261229.0636/snapshots/page-03-cfa0c44dbd01.html",
+      "sha256": "cfa0c44dbd01da65891c7116e2f99f88c81814a4625995fa48f8785a753dbf61",
+      "bytes": 4971
     },
     {
       "url": "https://www.jedb.lk/",
-      "path": "audit.output/www.jedb.lk/20261228.0640/snapshots/page-04-fcf1c66adaeb.html",
-      "sha256": "fcf1c66adaeb7907e94a1c48ca45607622786e982fc8fd159082458cb15933ee",
-      "bytes": 4973
+      "path": "audit.output/www.jedb.lk/20261229.0636/snapshots/page-04-f533e9acf89a.html",
+      "sha256": "f533e9acf89adb32abbcc83803911118a9c7dce316d343bb0536c67380eccdf4",
+      "bytes": 4970
     }
   ],
   "reviewer_decisions": [],
@@ -277,7 +277,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "172.149.41.149",
+    "egress_ip": "52.165.95.54",
     "country": "US",
     "runner": "github-actions",
     "proxy": false
