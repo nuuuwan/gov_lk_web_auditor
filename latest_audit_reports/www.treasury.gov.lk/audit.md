@@ -1,8 +1,8 @@
 # Website Audit: https://www.treasury.gov.lk/
 
-- Completed: 2026-12-29 06:19
+- Completed: 2026-12-30 06:14
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.95.54 (US, github-actions)
+- Vantage: 52.165.101.203 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: u003eThe Secretariat, Colombo 01, Sri Lanka; Phone: 0-9895-52123 (270 phone numbers found); Email: npdkapila@yahoo.com (214 email addresses found); Published named responsibility: department
+Published postal address: u003eThe Secretariat, Colombo 01, Sri Lanka; Phone: 0-9895-52123 (270 phone numbers found); Email: saravanamuththu.s@fpd.treasury.gov.lk (214 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: u003eThe Secretariat, Colombo 01, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 0-9895-52123 (270 phone numbers found); Email: npdkapila@yahoo.com (214 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0-9895-52123 (270 phone numbers found); Email: saravanamuththu.s@fpd.treasury.gov.lk (214 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
@@ -51,7 +51,7 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | --- | --- | --- |
 | eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
 | required_documents | ❓ | No passing required documents evidence found |
-| fees_and_payment | ✅ | Published fees and payment: LKR 337 |
+| fees_and_payment | ✅ | Published fees and payment: LKR 338 |
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ❓ | No passing processing time evidence found |
 | downloadable_form | ❓ | No passing downloadable form evidence found |

@@ -1,8 +1,8 @@
 # Website Audit: http://www.vau.ac.lk/
 
-- Completed: 2026-12-29 06:07
+- Completed: 2026-12-30 06:03
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.95.54 (US, github-actions)
+- Vantage: 52.165.101.203 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -55,4 +55,4 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | legal_basis | ✅ | Published legal basis: circular |
 | processing_time | ✅ | Published processing time: 2 months |
 | downloadable_form | ✅ | Published downloadable form: https://www.vau.ac.lk/wp-content/uploads/2026/07/Application-Form-of-Category-01-Chinese-Ambassadors-Scholarship.pdf |
-| published_update_date | ✅ | Published published update date: 15/12/2026 |
+| published_update_date | ✅ | Published published update date: 28 December 2026 |

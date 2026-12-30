@@ -1,8 +1,8 @@
 # Website Audit: https://cadet.lk/
 
-- Completed: 2026-12-29 06:01
+- Completed: 2026-12-30 05:57
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.95.54 (US, github-actions)
+- Vantage: 52.165.101.203 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: No 15, Dutugemunu Street, Pamankada, Dehiwala, Sri Lanka. Telephone Telephone: +94 11 2815346 , +94 71 3613159 Email: nc; Phone: +94 71 3613159 (23 phone numbers found); Email: ncchq.lk@gmail.com; Published named responsibility: director
+Published postal address: of the course was delivered on 28.12.2026 at the National Cadet Corps Headquarters, by Major General AKCS de Silva RSP n; Phone: 0112815346 (23 phone numbers found); Email: ncchq.lk@gmail.com; Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: No 15, Dutugemunu Street, Pamankada, Dehiwala, Sri Lanka. Telephone Telephone: +94 11 2815346 , +94 71 3613159 Email: nc |
-| reachable_contacts | ✅ | Phone: +94 71 3613159 (23 phone numbers found); Email: ncchq.lk@gmail.com |
+| postal_address | ✅ | Published postal address: of the course was delivered on 28.12.2026 at the National Cadet Corps Headquarters, by Major General AKCS de Silva RSP n |
+| reachable_contacts | ✅ | Phone: 0112815346 (23 phone numbers found); Email: ncchq.lk@gmail.com |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
@@ -55,4 +55,4 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ❓ | No passing processing time evidence found |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ✅ | Published published update date: 24 December 2026 |
+| published_update_date | ✅ | Published published update date: 2026-12-29 |

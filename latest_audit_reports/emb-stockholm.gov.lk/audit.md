@@ -1,8 +1,8 @@
 # Website Audit: https://emb-stockholm.gov.lk/
 
-- Completed: 2026-12-29 06:25
+- Completed: 2026-12-30 06:20
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.95.54 (US, github-actions)
+- Vantage: 52.165.101.203 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: PO BOX 24055 SE- 114 56 , Stockholm Phone Numbers: +46 (8) 663 65 23 , +46 (8) 663 65 25 Email: slemb.stockholm@mfa.gov.; Phone: +4686636525 (15 phone numbers found); Email: consular.stockholm@mfa.gov.lk (5 email addresses found); Published named responsibility: department
+Published postal address: PO BOX 24055 SE- 114 56 , Stockholm Phone Numbers: +46 (8) 663 65 23 , +46 (8) 663 65 25 Email: slemb.stockholm@mfa.gov.; Phone: 0678678659 (15 phone numbers found); Email: consular.stockholm@mfa.gov.lk (5 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: PO BOX 24055 SE- 114 56 , Stockholm Phone Numbers: +46 (8) 663 65 23 , +46 (8) 663 65 25 Email: slemb.stockholm@mfa.gov. |
-| reachable_contacts | ✅ | Phone: +4686636525 (15 phone numbers found); Email: consular.stockholm@mfa.gov.lk (5 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0678678659 (15 phone numbers found); Email: consular.stockholm@mfa.gov.lk (5 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

@@ -1,8 +1,8 @@
 # Website Audit: https://www.mohe.gov.lk/
 
-- Completed: 2026-12-29 06:52
+- Completed: 2026-12-30 06:46
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.95.54 (US, github-actions)
+- Vantage: 52.165.101.203 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 18, Ward Place, Colombo 07, Sri Lanka; Phone: +94 11 2698994 (42 phone numbers found); Email: info@mohe.gov.lk; Published named responsibility: division
+Published postal address: 18, Ward Place, Colombo 07, Sri Lanka; Phone: +94 1 12687637 (42 phone numbers found); Email: info@mohe.gov.lk; Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 18, Ward Place, Colombo 07, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 11 2698994 (42 phone numbers found); Email: info@mohe.gov.lk |
+| reachable_contacts | ✅ | Phone: +94 1 12687637 (42 phone numbers found); Email: info@mohe.gov.lk |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

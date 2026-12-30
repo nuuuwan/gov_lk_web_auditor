@@ -1,8 +1,8 @@
 # Website Audit: https://slnc.lk/
 
-- Completed: 2026-12-29 06:31
+- Completed: 2026-12-30 06:26
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.95.54 (US, github-actions)
+- Vantage: 52.165.101.203 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 1st Floor, Post Basic College of Nursing, Regent Street, Colombo Send Message SLNC CONTACT US slnc@sltnet.lk 0112693227 ; Phone: 0112693224 (28 phone numbers found); Email: slnc@sltnet.lk; Published named responsibility: division
+Published postal address: 1st Floor, Post Basic College of Nursing, Regent Street, Colombo Send Message SLNC CONTACT US slnc@sltnet.lk 0112693227 ; Phone: 026-12-28 202 (28 phone numbers found); Email: slnc@sltnet.lk; Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 1st Floor, Post Basic College of Nursing, Regent Street, Colombo Send Message SLNC CONTACT US slnc@sltnet.lk 0112693227  |
-| reachable_contacts | ✅ | Phone: 0112693224 (28 phone numbers found); Email: slnc@sltnet.lk |
+| reachable_contacts | ✅ | Phone: 026-12-28 202 (28 phone numbers found); Email: slnc@sltnet.lk |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

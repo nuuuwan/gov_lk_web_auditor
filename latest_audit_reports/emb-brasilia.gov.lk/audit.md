@@ -1,8 +1,8 @@
 # Website Audit: https://emb-brasilia.gov.lk/
 
-- Completed: 2026-12-29 06:26
+- Completed: 2026-12-30 06:21
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.95.54 (US, github-actions)
+- Vantage: 52.165.101.203 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code Our Commitment Being the only resident Sri Lankan Embassy in the South America, o; Phone: 0519-2481-47 (15 phone numbers found); Email: slemb.brasilia@mfa.gov.lk (4 email addresses found); Published named responsibility: director
+Published postal address: on the booking. Send verification code Our Commitment Being the only resident Sri Lankan Embassy in the South America, o; Phone: 009-9415-454 (15 phone numbers found); Email: john@example.com (4 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code Our Commitment Being the only resident Sri Lankan Embassy in the South America, o |
-| reachable_contacts | ✅ | Phone: 0519-2481-47 (15 phone numbers found); Email: slemb.brasilia@mfa.gov.lk (4 email addresses found) |
+| reachable_contacts | ✅ | Phone: 009-9415-454 (15 phone numbers found); Email: john@example.com (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

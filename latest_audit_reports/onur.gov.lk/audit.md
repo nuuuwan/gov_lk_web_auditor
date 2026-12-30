@@ -1,8 +1,8 @@
 # Website Audit: https://onur.gov.lk/
 
-- Completed: 2026-12-29 06:35
+- Completed: 2026-12-30 06:29
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.95.54 (US, github-actions)
+- Vantage: 52.165.101.203 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: { display: none; } .post-type-archive-tribe_events .tribe-events-calendar-list .tribe-common-g-row .tribe-events-calenda; Phone: 011 288 7564 (12 phone numbers found); Email: info@onur.gov.lk; Published named responsibility: division
+Published postal address: { display: none; } .post-type-archive-tribe_events .tribe-events-calendar-list .tribe-common-g-row .tribe-events-calenda; Phone: 0212707519 (12 phone numbers found); Email: info@onur.gov.lk; Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: { display: none; } .post-type-archive-tribe_events .tribe-events-calendar-list .tribe-common-g-row .tribe-events-calenda |
-| reachable_contacts | ✅ | Phone: 011 288 7564 (12 phone numbers found); Email: info@onur.gov.lk |
+| reachable_contacts | ✅ | Phone: 0212707519 (12 phone numbers found); Email: info@onur.gov.lk |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

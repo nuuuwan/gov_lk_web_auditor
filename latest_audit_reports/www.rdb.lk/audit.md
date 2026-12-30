@@ -1,8 +1,8 @@
 # Website Audit: https://www.rdb.lk/
 
-- Completed: 2026-12-29 06:20
+- Completed: 2026-12-30 06:15
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.95.54 (US, github-actions)
+- Vantage: 52.165.101.203 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: – No.933,Kandy Road, Wedamulla, Kelaniya Telephone No. – 011-2035468 Mobile No. – 071-0290790 Official Email – serasingh; Phone: 0.1 13.9996 0.6 (50 phone numbers found); Email: info@rdb.lk (5 email addresses found); Published named responsibility: director
+Published postal address: – No.933,Kandy Road, Wedamulla, Kelaniya Telephone No. – 011-2035468 Mobile No. – 071-0290790 Official Email – serasingh; Phone: 0858 3.85834 (50 phone numbers found); Email: info@rdb.lk (5 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: – No.933,Kandy Road, Wedamulla, Kelaniya Telephone No. – 011-2035468 Mobile No. – 071-0290790 Official Email – serasingh |
-| reachable_contacts | ✅ | Phone: 0.1 13.9996 0.6 (50 phone numbers found); Email: info@rdb.lk (5 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0858 3.85834 (50 phone numbers found); Email: info@rdb.lk (5 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

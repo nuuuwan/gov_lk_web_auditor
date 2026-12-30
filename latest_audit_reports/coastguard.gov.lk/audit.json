@@ -1,23 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "bb5fdb2e-b05e-4143-814e-7daeac732050",
+  "audit_id": "213d13e8-be01-458a-b76e-63688eccec02",
   "url": "https://coastguard.gov.lk",
   "normalized_url": "https://coastguard.gov.lk/",
-  "started_at": "2026-12-29T06:00:36.384371+05:30",
-  "completed_at": "2026-12-29T06:02:54.959907+05:30",
+  "started_at": "2026-12-30T05:56:08.829479+05:30",
+  "completed_at": "2026-12-30T06:00:28.675004+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: An HTTP probe was transient",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: timed out",
-      "tls_hostname_matches: timed out"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTPS probes passed; failing variants: https://coastguard.gov.lk/: Probe 1: timed out; https://coastguard.gov.lk/: Probe 3: timed out; http://coastguard.gov.lk/: Probe 4: timed out",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -25,47 +26,510 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-29T06:00:38.279526+05:30"
+      "observed_at": "2026-12-30T05:56:10.111416+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-29T06:00:38.279548+05:30"
+      "observed_at": "2026-12-30T05:56:10.111429+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "timed out",
-      "observed_at": "2026-12-29T06:00:49.977782+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-30T05:56:11.326813+05:30"
     },
     {
       "check": "http",
       "status": "error",
       "detail": "Probe 1: timed out",
       "source": "https://coastguard.gov.lk/",
-      "observed_at": "2026-12-29T06:02:54.959735+05:30"
+      "observed_at": "2026-12-30T06:00:28.552993+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 2: timed out",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://coastguard.gov.lk",
       "source": "http://coastguard.gov.lk/",
-      "observed_at": "2026-12-29T06:02:54.959755+05:30"
+      "observed_at": "2026-12-30T06:00:28.553010+05:30"
     },
     {
       "check": "http",
       "status": "error",
       "detail": "Probe 3: timed out",
       "source": "https://coastguard.gov.lk/",
-      "observed_at": "2026-12-29T06:02:54.959757+05:30"
+      "observed_at": "2026-12-30T06:00:28.553013+05:30"
     },
     {
       "check": "http",
       "status": "error",
       "detail": "Probe 4: timed out",
       "source": "http://coastguard.gov.lk/",
-      "observed_at": "2026-12-29T06:02:54.959759+05:30"
+      "observed_at": "2026-12-30T06:00:28.553015+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://coastguard.gov.lk/contact.html",
+      "source": "https://coastguard.gov.lk/contact.html",
+      "observed_at": "2026-12-30T06:00:28.553017+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://coastguard.gov.lk/",
+      "source": "https://coastguard.gov.lk/",
+      "observed_at": "2026-12-30T06:00:28.553019+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://coastguard.gov.lk/history.html",
+      "source": "https://coastguard.gov.lk/history.html",
+      "observed_at": "2026-12-30T06:00:28.553020+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://coastguard.gov.lk/responsibilities-and-functions.html",
+      "source": "https://coastguard.gov.lk/responsibilities-and-functions.html",
+      "observed_at": "2026-12-30T06:00:28.553022+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://coastguard.gov.lk/powers-of-slcg.html",
+      "source": "https://coastguard.gov.lk/powers-of-slcg.html",
+      "observed_at": "2026-12-30T06:00:28.553023+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://coastguard.gov.lk/organization.html",
+      "source": "https://coastguard.gov.lk/organization.html",
+      "observed_at": "2026-12-30T06:00:28.553025+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://coastguard.gov.lk/rank-and-rates.html",
+      "source": "https://coastguard.gov.lk/rank-and-rates.html",
+      "observed_at": "2026-12-30T06:00:28.553027+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://coastguard.gov.lk/uniforms.html",
+      "source": "https://coastguard.gov.lk/uniforms.html",
+      "observed_at": "2026-12-30T06:00:28.553028+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://coastguard.gov.lk/deputy-director-general.html",
+      "source": "https://coastguard.gov.lk/deputy-director-general.html",
+      "observed_at": "2026-12-30T06:00:28.553030+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://coastguard.gov.lk/former-director-generals.html",
+      "source": "https://coastguard.gov.lk/former-director-generals.html",
+      "observed_at": "2026-12-30T06:00:28.553032+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 106",
+      "source": "https://coastguard.gov.lk",
+      "data": {
+        "value": "106"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 412 260 312 ",
+      "source": "https://coastguard.gov.lk",
+      "data": {
+        "value": "+94 412 260 312 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dgsecretariat@coastguard.gov.lk",
+      "source": "https://coastguard.gov.lk",
+      "data": {
+        "value": "dgsecretariat@coastguard.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://coastguard.gov.lk",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 199 800 ",
+      "source": "https://coastguard.gov.lk/contact.html",
+      "data": {
+        "value": "+94 117 199 800 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 363 074 ",
+      "source": "https://coastguard.gov.lk/contact.html",
+      "data": {
+        "value": "+94 112 363 074 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 417 501 200 ",
+      "source": "https://coastguard.gov.lk/contact.html",
+      "data": {
+        "value": "+94 417 501 200 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 363 025 ",
+      "source": "https://coastguard.gov.lk/contact.html",
+      "data": {
+        "value": "+94 112 363 025 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 412 260 312 ",
+      "source": "https://coastguard.gov.lk/contact.html",
+      "data": {
+        "value": "+94 412 260 312 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dgcg@coastguard.gov.lk",
+      "source": "https://coastguard.gov.lk/contact.html",
+      "data": {
+        "value": "dgcg@coastguard.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dgcghqstaff@gmail.com",
+      "source": "https://coastguard.gov.lk/contact.html",
+      "data": {
+        "value": "dgcghqstaff@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dgsecretariat@coastguard.gov.lk",
+      "source": "https://coastguard.gov.lk/contact.html",
+      "data": {
+        "value": "dgsecretariat@coastguard.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: , Colombo 06, Sri Lanka",
+      "source": "https://coastguard.gov.lk/contact.html",
+      "data": {
+        "value": ", Colombo 06, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://coastguard.gov.lk/contact.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 106",
+      "source": "https://coastguard.gov.lk/",
+      "data": {
+        "value": "106"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 412 260 312 ",
+      "source": "https://coastguard.gov.lk/",
+      "data": {
+        "value": "+94 412 260 312 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dgsecretariat@coastguard.gov.lk",
+      "source": "https://coastguard.gov.lk/",
+      "data": {
+        "value": "dgsecretariat@coastguard.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://coastguard.gov.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 412 260 312 ",
+      "source": "https://coastguard.gov.lk/history.html",
+      "data": {
+        "value": "+94 412 260 312 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dgsecretariat@coastguard.gov.lk",
+      "source": "https://coastguard.gov.lk/history.html",
+      "data": {
+        "value": "dgsecretariat@coastguard.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: the growing need for effective enforcement of fisheries laws at sea. At the time, the Hon. Mahinda Rajapaksa, Minister o",
+      "source": "https://coastguard.gov.lk/history.html",
+      "data": {
+        "value": "the growing need for effective enforcement of fisheries laws at sea. At the time, the Hon. Mahinda Rajapaksa, Minister o"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://coastguard.gov.lk/history.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 412 260 312 ",
+      "source": "https://coastguard.gov.lk/responsibilities-and-functions.html",
+      "data": {
+        "value": "+94 412 260 312 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dgsecretariat@coastguard.gov.lk",
+      "source": "https://coastguard.gov.lk/responsibilities-and-functions.html",
+      "data": {
+        "value": "dgsecretariat@coastguard.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://coastguard.gov.lk/responsibilities-and-functions.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 412 260 312 ",
+      "source": "https://coastguard.gov.lk/powers-of-slcg.html",
+      "data": {
+        "value": "+94 412 260 312 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dgsecretariat@coastguard.gov.lk",
+      "source": "https://coastguard.gov.lk/powers-of-slcg.html",
+      "data": {
+        "value": "dgsecretariat@coastguard.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://coastguard.gov.lk/powers-of-slcg.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 412 260 312 ",
+      "source": "https://coastguard.gov.lk/organization.html",
+      "data": {
+        "value": "+94 412 260 312 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dgsecretariat@coastguard.gov.lk",
+      "source": "https://coastguard.gov.lk/organization.html",
+      "data": {
+        "value": "dgsecretariat@coastguard.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://coastguard.gov.lk/organization.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 412 260 312 ",
+      "source": "https://coastguard.gov.lk/rank-and-rates.html",
+      "data": {
+        "value": "+94 412 260 312 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dgsecretariat@coastguard.gov.lk",
+      "source": "https://coastguard.gov.lk/rank-and-rates.html",
+      "data": {
+        "value": "dgsecretariat@coastguard.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://coastguard.gov.lk/rank-and-rates.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 412 260 312 ",
+      "source": "https://coastguard.gov.lk/uniforms.html",
+      "data": {
+        "value": "+94 412 260 312 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dgsecretariat@coastguard.gov.lk",
+      "source": "https://coastguard.gov.lk/uniforms.html",
+      "data": {
+        "value": "dgsecretariat@coastguard.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://coastguard.gov.lk/uniforms.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 412 260 312 ",
+      "source": "https://coastguard.gov.lk/deputy-director-general.html",
+      "data": {
+        "value": "+94 412 260 312 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dgsecretariat@coastguard.gov.lk",
+      "source": "https://coastguard.gov.lk/deputy-director-general.html",
+      "data": {
+        "value": "dgsecretariat@coastguard.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://coastguard.gov.lk/deputy-director-general.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 412 260 312 ",
+      "source": "https://coastguard.gov.lk/former-director-generals.html",
+      "data": {
+        "value": "+94 412 260 312 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dgsecretariat@coastguard.gov.lk",
+      "source": "https://coastguard.gov.lk/former-director-generals.html",
+      "data": {
+        "value": "dgsecretariat@coastguard.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://coastguard.gov.lk/former-director-generals.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 10747 visible characters across 11 pages",
+      "source": "https://coastguard.gov.lk/"
     }
   ],
   "observations": [
@@ -85,10 +549,30 @@
     },
     {
       "host": "coastguard.gov.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "timed out"
+      "status": "valid",
+      "expires_at": "2027-02-17T05:29:59+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
+    },
+    {
+      "url": "https://coastguard.gov.lk/",
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
+    },
+    {
+      "url": "http://coastguard.gov.lk/",
+      "status_code": 200,
+      "final_url": "https://coastguard.gov.lk",
+      "redirects": [
+        "https://coastguard.gov.lk"
+      ],
+      "elapsed_ms": 21488,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "https://coastguard.gov.lk/",
@@ -109,25 +593,164 @@
       "error": "timed out"
     },
     {
-      "url": "https://coastguard.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "url": "https://coastguard.gov.lk/contact.html",
+      "status_code": 200,
+      "final_url": "https://coastguard.gov.lk/contact.html",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1493,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
-      "url": "http://coastguard.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "url": "https://coastguard.gov.lk/",
+      "status_code": 200,
+      "final_url": "https://coastguard.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1432,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://coastguard.gov.lk/history.html",
+      "status_code": 200,
+      "final_url": "https://coastguard.gov.lk/history.html",
+      "redirects": [],
+      "elapsed_ms": 948,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://coastguard.gov.lk/responsibilities-and-functions.html",
+      "status_code": 200,
+      "final_url": "https://coastguard.gov.lk/responsibilities-and-functions.html",
+      "redirects": [],
+      "elapsed_ms": 720,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://coastguard.gov.lk/powers-of-slcg.html",
+      "status_code": 200,
+      "final_url": "https://coastguard.gov.lk/powers-of-slcg.html",
+      "redirects": [],
+      "elapsed_ms": 20476,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://coastguard.gov.lk/organization.html",
+      "status_code": 200,
+      "final_url": "https://coastguard.gov.lk/organization.html",
+      "redirects": [],
+      "elapsed_ms": 21534,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://coastguard.gov.lk/rank-and-rates.html",
+      "status_code": 200,
+      "final_url": "https://coastguard.gov.lk/rank-and-rates.html",
+      "redirects": [],
+      "elapsed_ms": 21742,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://coastguard.gov.lk/uniforms.html",
+      "status_code": 200,
+      "final_url": "https://coastguard.gov.lk/uniforms.html",
+      "redirects": [],
+      "elapsed_ms": 1746,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://coastguard.gov.lk/deputy-director-general.html",
+      "status_code": 200,
+      "final_url": "https://coastguard.gov.lk/deputy-director-general.html",
+      "redirects": [],
+      "elapsed_ms": 747,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://coastguard.gov.lk/former-director-generals.html",
+      "status_code": 200,
+      "final_url": "https://coastguard.gov.lk/former-director-generals.html",
+      "redirects": [],
+      "elapsed_ms": 740,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://coastguard.gov.lk",
+      "path": "audit.output/coastguard.gov.lk/20261230.0556/snapshots/page-01-65e4fceb53a3.html",
+      "sha256": "65e4fceb53a38b6d05847b18c278f008cd95d53b78454576f2b075993965f651",
+      "bytes": 66928
+    },
+    {
+      "url": "https://coastguard.gov.lk/contact.html",
+      "path": "audit.output/coastguard.gov.lk/20261230.0556/snapshots/page-02-2d9386528d61.html",
+      "sha256": "2d9386528d61e3105a925658f1fbc87a3197549336b9da1ee33adbe60de4ae14",
+      "bytes": 48421
+    },
+    {
+      "url": "https://coastguard.gov.lk/",
+      "path": "audit.output/coastguard.gov.lk/20261230.0556/snapshots/page-03-65e4fceb53a3.html",
+      "sha256": "65e4fceb53a38b6d05847b18c278f008cd95d53b78454576f2b075993965f651",
+      "bytes": 66928
+    },
+    {
+      "url": "https://coastguard.gov.lk/history.html",
+      "path": "audit.output/coastguard.gov.lk/20261230.0556/snapshots/page-04-a712845527f4.html",
+      "sha256": "a712845527f4c60b5f109c5dae7d019c21c1f1e0f056bde6d503d00e553a632e",
+      "bytes": 69644
+    },
+    {
+      "url": "https://coastguard.gov.lk/responsibilities-and-functions.html",
+      "path": "audit.output/coastguard.gov.lk/20261230.0556/snapshots/page-05-910f2abf2ab9.html",
+      "sha256": "910f2abf2ab9dbda3828e326026605847c1d054697990bc7d95eea342a9419ff",
+      "bytes": 37156
+    },
+    {
+      "url": "https://coastguard.gov.lk/powers-of-slcg.html",
+      "path": "audit.output/coastguard.gov.lk/20261230.0556/snapshots/page-06-3ae0afb21a74.html",
+      "sha256": "3ae0afb21a7481e139873be83d5edcb478a195b6fac9052303f30f6d161f60b2",
+      "bytes": 35955
+    },
+    {
+      "url": "https://coastguard.gov.lk/organization.html",
+      "path": "audit.output/coastguard.gov.lk/20261230.0556/snapshots/page-07-d3a1b05fc4dd.html",
+      "sha256": "d3a1b05fc4dd92ae7edb04e5eed33fb9aaf8c6635dabc456c2e4c9d282d61c08",
+      "bytes": 47650
+    },
+    {
+      "url": "https://coastguard.gov.lk/rank-and-rates.html",
+      "path": "audit.output/coastguard.gov.lk/20261230.0556/snapshots/page-08-c8f58faabdea.html",
+      "sha256": "c8f58faabdea841a61622971fd09a1da2b8a3f945de16b45af3e247633319724",
+      "bytes": 37941
+    },
+    {
+      "url": "https://coastguard.gov.lk/uniforms.html",
+      "path": "audit.output/coastguard.gov.lk/20261230.0556/snapshots/page-09-663a571be75a.html",
+      "sha256": "663a571be75adb27986549adaf8adefa2f5c4001510fb713193b6a7518c4ca5f",
+      "bytes": 89330
+    },
+    {
+      "url": "https://coastguard.gov.lk/deputy-director-general.html",
+      "path": "audit.output/coastguard.gov.lk/20261230.0556/snapshots/page-10-efaf614874b6.html",
+      "sha256": "efaf614874b698ad040de7d8414f7e4e7cef70cb6c1833960ea594abc823bd1f",
+      "bytes": 37210
+    },
+    {
+      "url": "https://coastguard.gov.lk/former-director-generals.html",
+      "path": "audit.output/coastguard.gov.lk/20261230.0556/snapshots/page-11-60cdd9883315.html",
+      "sha256": "60cdd988331522ca27638db842732ebeeace7b747c1437f0c2d5f7502e5cb455",
+      "bytes": 40005
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -141,8 +764,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTPS probes passed; failing variants: https://coastguard.gov.lk/: Probe 1: timed out; https://coastguard.gov.lk/: Probe 3: timed out; http://coastguard.gov.lk/: Probe 4: timed out; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -154,74 +777,136 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTPS probes passed; failing variants: https://coastguard.gov.lk/: Probe 1: timed out; https://coastguard.gov.lk/: Probe 3: timed out; http://coastguard.gov.lk/: Probe 4: timed out"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "status": "pass",
+      "reason": "Published postal address: , Colombo 06, Sri Lanka; Phone: 106 (6 phone numbers found); Email: dgsecretariat@coastguard.gov.lk (3 email addresses found); Published named responsibility: director",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: , Colombo 06, Sri Lanka"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: 106 (6 phone numbers found); Email: dgsecretariat@coastguard.gov.lk (3 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "Not run because Level 2 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing eligibility criteria evidence found; No passing required documents evidence found; No passing fees and payment evidence found; No passing legal basis evidence found; No passing processing time evidence found; No passing downloadable form evidence found; No passing published update date evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "eligibility_criteria",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing eligibility criteria evidence found"
+        },
+        {
+          "name": "required_documents",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing required documents evidence found"
+        },
+        {
+          "name": "fees_and_payment",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing fees and payment evidence found"
+        },
+        {
+          "name": "legal_basis",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing legal basis evidence found"
+        },
+        {
+          "name": "processing_time",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing processing time evidence found"
+        },
+        {
+          "name": "downloadable_form",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing downloadable form evidence found"
+        },
+        {
+          "name": "published_update_date",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing published update date evidence found"
+        }
+      ]
     },
     {
       "level": 4,
@@ -241,7 +926,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "52.165.95.54",
+    "egress_ip": "52.165.101.203",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

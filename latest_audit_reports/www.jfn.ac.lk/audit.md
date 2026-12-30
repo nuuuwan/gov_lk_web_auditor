@@ -1,8 +1,8 @@
 # Website Audit: http://www.jfn.ac.lk/
 
-- Completed: 2026-12-29 06:06
+- Completed: 2026-12-30 06:01
 - Overall result: 🔴 Level 1
-- Vantage: 52.165.95.54 (US, github-actions)
+- Vantage: 52.165.101.203 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94) 021 221 810 (29 phone numbers found); Email: info@univ.jfn.ac.lk (22 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94) 021 221 810 (29 phone numbers found); Email: info@univ.jfn.ac.lk (21 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

@@ -1,8 +1,8 @@
 # Website Audit: https://germantec.lk/
 
-- Completed: 2026-12-29 06:10
+- Completed: 2026-12-30 06:06
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.95.54 (US, github-actions)
+- Vantage: 52.165.101.203 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: the specific requirements of each customer. Whether you represent Sri Lanka Army, Sri Lanka Air Force, Sri Lanka Navy, S; Phone: 0384615385 (6 phone numbers found); Email: dev@age.gg; Published named responsibility: department
+Published postal address: the specific requirements of each customer. Whether you represent Sri Lanka Army, Sri Lanka Air Force, Sri Lanka Navy, S; Phone: 0.461538461 (5 phone numbers found); Email: dev@age.gg; Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: the specific requirements of each customer. Whether you represent Sri Lanka Army, Sri Lanka Air Force, Sri Lanka Navy, S |
-| reachable_contacts | ✅ | Phone: 0384615385 (6 phone numbers found); Email: dev@age.gg |
+| reachable_contacts | ✅ | Phone: 0.461538461 (5 phone numbers found); Email: dev@age.gg |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
