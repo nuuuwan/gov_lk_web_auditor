@@ -1,8 +1,8 @@
 # Website Audit: https://pdasl.gov.lk/
 
-- Completed: 2026-12-30 06:09
+- Completed: 2026-12-31 06:07
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.101.203 (US, github-actions)
+- Vantage: 34.223.158.89 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

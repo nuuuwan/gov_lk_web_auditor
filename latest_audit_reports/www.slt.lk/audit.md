@@ -1,8 +1,8 @@
 # Website Audit: https://www.slt.lk/
 
-- Completed: 2026-12-30 06:00
+- Completed: 2026-12-31 06:00
 - Overall result: 🟠 Level 2
-- Vantage: 52.165.101.203 (US, github-actions)
+- Vantage: 34.223.158.89 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: a large number of people located in your premises through sound amplification and distribution system. Video Door Phone ; Phone: 0953465528 (4 phone numbers found); Email: 1212@slt.com.lk (2 email addresses found); Published named responsibility: director
+Published postal address: a large number of people located in your premises through sound amplification and distribution system. Video Door Phone ; Phone: 0953465528 (4 phone numbers found); Email: pr@slt.lk (2 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: a large number of people located in your premises through sound amplification and distribution system. Video Door Phone  |
-| reachable_contacts | ✅ | Phone: 0953465528 (4 phone numbers found); Email: 1212@slt.com.lk (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0953465528 (4 phone numbers found); Email: pr@slt.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
