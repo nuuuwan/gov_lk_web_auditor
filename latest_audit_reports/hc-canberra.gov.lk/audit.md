@@ -1,8 +1,8 @@
 # Website Audit: https://hc-canberra.gov.lk/
 
-- Completed: 2026-12-31 06:15
+- Completed: 2027-01-01 06:23
 - Overall result: 🟠 Level 2
-- Vantage: 34.223.158.89 (US, github-actions)
+- Vantage: 20.59.221.58 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,13 +33,13 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Sri Lanka High Commission 61, Hampton Circuit, Yarralumla, ACT 2600 Tel No: +61 02-6198-3756 Fax No: +61 02-6198-3760 Em; Phone: 0917984129 (25 phone numbers found); Email: slhc.canberra@mfa.gov.lk (8 email addresses found); Published named responsibility: director
+Published postal address: Sri Lanka High Commission 61, Hampton Circuit, Yarralumla, ACT 2600 Tel No: +61 02-6198-3756 Fax No: +61 02-6198-3760 Em; Phone: 0566090323 (24 phone numbers found); Email: slhccbracct@gmail.com (8 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Sri Lanka High Commission 61, Hampton Circuit, Yarralumla, ACT 2600 Tel No: +61 02-6198-3756 Fax No: +61 02-6198-3760 Em |
-| reachable_contacts | ✅ | Phone: 0917984129 (25 phone numbers found); Email: slhc.canberra@mfa.gov.lk (8 email addresses found) |
-| named_responsibility | ✅ | Published named responsibility: director |
+| reachable_contacts | ✅ | Phone: 0566090323 (24 phone numbers found); Email: slhccbracct@gmail.com (8 email addresses found) |
+| named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓
 

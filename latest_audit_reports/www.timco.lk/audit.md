@@ -1,8 +1,8 @@
 # Website Audit: http://www.timco.lk/
 
-- Completed: 2026-12-31 06:08
+- Completed: 2027-01-01 06:14
 - Overall result: 🟠 Level 2
-- Vantage: 34.223.158.89 (US, github-actions)
+- Vantage: 20.59.221.58 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: info@timco.lk About Us Vision, Mission & Objectives Organization Structure Profiles / Board of Directors / Team of Manag; Phone: 091-2267300 (11 phone numbers found); Email: stc@timco.lk (2 email addresses found); Published named responsibility: director
+Published postal address: info@timco.lk About Us Vision, Mission & Objectives Organization Structure Profiles / Board of Directors / Team of Manag; Phone: 057-2222663 (11 phone numbers found); Email: info@timco.lk (2 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: info@timco.lk About Us Vision, Mission & Objectives Organization Structure Profiles / Board of Directors / Team of Manag |
-| reachable_contacts | ✅ | Phone: 091-2267300 (11 phone numbers found); Email: stc@timco.lk (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 057-2222663 (11 phone numbers found); Email: info@timco.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

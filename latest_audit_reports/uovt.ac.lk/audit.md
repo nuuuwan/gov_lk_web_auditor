@@ -1,8 +1,8 @@
 # Website Audit: https://uovt.ac.lk/
 
-- Completed: 2026-12-31 06:06
+- Completed: 2027-01-01 06:11
 - Overall result: 🟠 Level 2
-- Vantage: 34.223.158.89 (US, github-actions)
+- Vantage: 20.59.221.58 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: University of Vocational Technology, No.100, Kandawala, Ratmalana Get in Touch Choose how you'd like to connect with us.; Phone: 0.8537 61.306 (214 phone numbers found); Email: ar-administration@uovt.ac.lk (14 email addresses found); Published named responsibility: director
+Published postal address: University of Vocational Technology, No.100, Kandawala, Ratmalana Get in Touch Choose how you'd like to connect with us.; Phone: 099 1.453.151 (216 phone numbers found); Email: admission2027@uovt.ac.lk (16 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: University of Vocational Technology, No.100, Kandawala, Ratmalana Get in Touch Choose how you'd like to connect with us. |
-| reachable_contacts | ✅ | Phone: 0.8537 61.306 (214 phone numbers found); Email: ar-administration@uovt.ac.lk (14 email addresses found) |
+| reachable_contacts | ✅ | Phone: 099 1.453.151 (216 phone numbers found); Email: admission2027@uovt.ac.lk (16 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

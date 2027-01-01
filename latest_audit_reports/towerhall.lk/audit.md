@@ -1,8 +1,8 @@
 # Website Audit: https://towerhall.lk/
 
-- Completed: 2026-12-31 05:57
-- Overall result: 🟠 Level 2
-- Vantage: 34.223.158.89 (US, github-actions)
+- Completed: 2027-01-01 05:59
+- Overall result: 🔴 Level 1
+- Vantage: 20.59.221.58 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -29,30 +29,20 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 | tls_not_expired | ✅ | TLS certificate valid |
 | tls_hostname_matches | ✅ | TLS certificate valid |
 
-## 🟠 Level 2: ✅
+## 🟠 Level 2: ❓
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Tower Hall Theatre Foundation No. 123, Sausiripaya, Wijerama MWT, Colombo - 07, Sri Lanka. Call Now THF: +94 11 268 60 8; Phone: +94 11268 23 24 (76 phone numbers found); Email: towersl@sltnet.lk (15 email addresses found); Published named responsibility: director
+No email evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: Tower Hall Theatre Foundation No. 123, Sausiripaya, Wijerama MWT, Colombo - 07, Sri Lanka. Call Now THF: +94 11 268 60 8 |
-| reachable_contacts | ✅ | Phone: +94 11268 23 24 (76 phone numbers found); Email: towersl@sltnet.lk (15 email addresses found) |
+| postal_address | ✅ | Published postal address: No. 123, Savusiripaya, Wijerama MWT, Colombo - 07, Sri Lanka. Opening Hours Monday – Friday 8.30 a.m. – 4.15 p.m. (Close |
+| reachable_contacts | ❓ | No email evidence found |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing required documents evidence found; No passing fees and payment evidence found; No passing legal basis evidence found; No passing processing time evidence found; No passing downloadable form evidence found; No passing published update date evidence found
-
-| Test | Result | Details |
-| --- | --- | --- |
-| eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
-| required_documents | ❓ | No passing required documents evidence found |
-| fees_and_payment | ❓ | No passing fees and payment evidence found |
-| legal_basis | ❓ | No passing legal basis evidence found |
-| processing_time | ❓ | No passing processing time evidence found |
-| downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ❓ | No passing published update date evidence found |
+Not run because 🟠 Level 2 did not pass

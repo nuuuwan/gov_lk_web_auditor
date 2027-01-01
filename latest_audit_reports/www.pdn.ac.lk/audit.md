@@ -1,8 +1,8 @@
 # Website Audit: https://www.pdn.ac.lk/
 
-- Completed: 2026-12-31 06:00
+- Completed: 2027-01-01 06:05
 - Overall result: 🟠 Level 2
-- Vantage: 34.223.158.89 (US, github-actions)
+- Vantage: 20.59.221.58 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: University of Peradeniya Peradeniya 20400, Sri Lanka Phone: +94 81 238 8301 Fax: +94 81 238 8102; Phone: +94 81 238 8301 (41 phone numbers found); Email: registrar@pdn.ac.lk (8 email addresses found); Published named responsibility: director
+Published postal address: University of Peradeniya Peradeniya 20400, Sri Lanka Phone: +94 81 238 8301 Fax: +94 81 238 8102; Phone: +94812388301 (41 phone numbers found); Email: registrar@pdn.ac.lk (8 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: University of Peradeniya Peradeniya 20400, Sri Lanka Phone: +94 81 238 8301 Fax: +94 81 238 8102 |
-| reachable_contacts | ✅ | Phone: +94 81 238 8301 (41 phone numbers found); Email: registrar@pdn.ac.lk (8 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94812388301 (41 phone numbers found); Email: registrar@pdn.ac.lk (8 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

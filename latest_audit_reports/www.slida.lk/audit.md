@@ -1,8 +1,8 @@
 # Website Audit: https://www.slida.lk/
 
-- Completed: 2026-12-31 06:30
+- Completed: 2027-01-01 06:40
 - Overall result: 🟠 Level 2
-- Vantage: 34.223.158.89 (US, github-actions)
+- Vantage: 20.59.221.58 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: No: 28/10, Malalasekara Mawatha, Colombo 07, Sri Lanka. Email dg@slida.gov.lk Phone +94-11-5980200 © 2026 Sri Lanka Inst; Phone: +94-11-5980200 (22 phone numbers found); Email: hostel@slida.gov.lk (22 email addresses found); Published named responsibility: division
+Published postal address: No: 28/10, Malalasekara Mawatha, Colombo 07, Sri Lanka. Email dg@slida.gov.lk Phone +94-11-5980200 © 2027 Sri Lanka Inst; Phone: +94-11-5980200 (22 phone numbers found); Email: dg@slida.gov.lk (22 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: No: 28/10, Malalasekara Mawatha, Colombo 07, Sri Lanka. Email dg@slida.gov.lk Phone +94-11-5980200 © 2026 Sri Lanka Inst |
-| reachable_contacts | ✅ | Phone: +94-11-5980200 (22 phone numbers found); Email: hostel@slida.gov.lk (22 email addresses found) |
+| postal_address | ✅ | Published postal address: No: 28/10, Malalasekara Mawatha, Colombo 07, Sri Lanka. Email dg@slida.gov.lk Phone +94-11-5980200 © 2027 Sri Lanka Inst |
+| reachable_contacts | ✅ | Phone: +94-11-5980200 (22 phone numbers found); Email: dg@slida.gov.lk (22 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

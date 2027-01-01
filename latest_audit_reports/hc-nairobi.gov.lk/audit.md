@@ -1,8 +1,8 @@
 # Website Audit: https://hc-nairobi.gov.lk/
 
-- Completed: 2026-12-31 06:19
+- Completed: 2027-01-01 06:26
 - Overall result: 🟠 Level 2
-- Vantage: 34.223.158.89 (US, github-actions)
+- Vantage: 20.59.221.58 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,13 +33,13 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code Our Commitment The High Commission and Permanent Mission of Sri Lanka in Nairobi ; Phone: 01213-2695-4 (7 phone numbers found); Email: john@example.com (3 email addresses found); Published named responsibility: department
+Published postal address: on the booking. Send verification code Our Commitment The High Commission and Permanent Mission of Sri Lanka in Nairobi ; Phone: 053-9587905 (7 phone numbers found); Email: slhc.nairobi@mfa.gov.lk (3 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code Our Commitment The High Commission and Permanent Mission of Sri Lanka in Nairobi  |
-| reachable_contacts | ✅ | Phone: 01213-2695-4 (7 phone numbers found); Email: john@example.com (3 email addresses found) |
-| named_responsibility | ✅ | Published named responsibility: department |
+| reachable_contacts | ✅ | Phone: 053-9587905 (7 phone numbers found); Email: slhc.nairobi@mfa.gov.lk (3 email addresses found) |
+| named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓
 

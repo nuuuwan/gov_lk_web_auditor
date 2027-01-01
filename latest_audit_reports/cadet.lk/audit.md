@@ -1,8 +1,8 @@
 # Website Audit: https://cadet.lk/
 
-- Completed: 2026-12-31 05:57
+- Completed: 2027-01-01 06:00
 - Overall result: 🟠 Level 2
-- Vantage: 34.223.158.89 (US, github-actions)
+- Vantage: 20.59.221.58 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: of the course was delivered on 28.12.2026 at the National Cadet Corps Headquarters, by Major General AKCS de Silva RSP n; Phone: 0112815346 (23 phone numbers found); Email: ncchq.lk@gmail.com; Published named responsibility: director
+Published postal address: of the course was delivered on 28.12.2026 at the National Cadet Corps Headquarters, by Major General AKCS de Silva RSP n; Phone: +94 11 2815346 (23 phone numbers found); Email: ncchq.lk@gmail.com; Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: of the course was delivered on 28.12.2026 at the National Cadet Corps Headquarters, by Major General AKCS de Silva RSP n |
-| reachable_contacts | ✅ | Phone: 0112815346 (23 phone numbers found); Email: ncchq.lk@gmail.com |
+| reachable_contacts | ✅ | Phone: +94 11 2815346 (23 phone numbers found); Email: ncchq.lk@gmail.com |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
