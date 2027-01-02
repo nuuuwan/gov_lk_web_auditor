@@ -1,8 +1,8 @@
 # Website Audit: https://niosh.gov.lk/
 
-- Completed: 2027-01-01 06:35
+- Completed: 2027-01-02 06:36
 - Overall result: ⚫ Level 0
-- Vantage: 20.59.221.58 (US, github-actions)
+- Vantage: 48.200.101.0 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -23,8 +23,8 @@ Detected generic hosting marker: under construction
 | site_not_defaced | ✅ | No defacement marker found |
 | content_relevant | ✅ | No unrelated-content marker found |
 | hosting_configured | ❌ | Detected generic hosting marker: under construction |
-| http_available | ✅ | HTTP probes did not all fail |
+| http_available | ❓ | An HTTP probe was transient |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ✅ | No browser-blocking TLS error found |
-| tls_not_expired | ✅ | TLS certificate valid |
-| tls_hostname_matches | ✅ | TLS certificate valid |
+| tls_not_expired | ❓ | _ssl.c:994: The handshake operation timed out |
+| tls_hostname_matches | ❓ | _ssl.c:994: The handshake operation timed out |

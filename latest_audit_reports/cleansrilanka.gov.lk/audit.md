@@ -1,8 +1,8 @@
 # Website Audit: https://cleansrilanka.gov.lk/
 
-- Completed: 2027-01-01 07:00
+- Completed: 2027-01-02 06:57
 - Overall result: 🟠 Level 2
-- Vantage: 20.59.221.58 (US, github-actions)
+- Vantage: 48.200.101.0 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: * Phone Number * Organization / Company (Optional) Contacting Need * Choose Contacting Need... Donation Related Event Re; Phone: 011 20 60 800 (6 phone numbers found); Email: contact@cleansrilanka.gov.lk; Published named responsibility: division
+Published postal address: * Phone Number * Organization / Company (Optional) Contacting Need * Choose Contacting Need... Donation Related Event Re; Phone: 0112060800 (6 phone numbers found); Email: contact@cleansrilanka.gov.lk; Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: * Phone Number * Organization / Company (Optional) Contacting Need * Choose Contacting Need... Donation Related Event Re |
-| reachable_contacts | ✅ | Phone: 011 20 60 800 (6 phone numbers found); Email: contact@cleansrilanka.gov.lk |
+| reachable_contacts | ✅ | Phone: 0112060800 (6 phone numbers found); Email: contact@cleansrilanka.gov.lk |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

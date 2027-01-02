@@ -1,8 +1,8 @@
 # Website Audit: https://www.accimt.ac.lk/
 
-- Completed: 2027-01-01 06:42
+- Completed: 2027-01-02 06:40
 - Overall result: 🔴 Level 1
-- Vantage: 20.59.221.58 (US, github-actions)
+- Vantage: 48.200.101.0 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: 011-2650462 (3 phone numbers found); Email: info@accimt.ac.lk (4 email addresses found) |
+| reachable_contacts | ✅ | Phone: 011-2650838 (3 phone numbers found); Email: info@accimt.ac.lk (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

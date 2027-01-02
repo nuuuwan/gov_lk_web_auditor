@@ -1,16 +1,23 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "54393257-f5e7-4538-83e2-4406c0e7df23",
+  "audit_id": "be9920e5-9445-4af9-8764-398bb76c322a",
   "url": "http://www.nhsl.health.gov.lk/",
   "normalized_url": "http://www.nhsl.health.gov.lk/",
-  "started_at": "2027-01-01T06:27:22.212926+05:30",
-  "completed_at": "2027-01-01T06:28:09.884956+05:30",
+  "started_at": "2027-01-02T06:22:22.481505+05:30",
+  "completed_at": "2027-01-02T06:24:44.165628+05:30",
   "result": {
-    "status": "fail",
-    "confidence": 1.0,
+    "status": "inconclusive",
+    "confidence": 0.5,
     "reasons": [
-      "tls_browser_trusted: Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1011)",
-      "tls_not_expired: TLS certificate has expired"
+      "domain_not_parked: No usable page was inspected",
+      "site_not_defaced: No usable page was inspected",
+      "content_relevant: No usable page was inspected",
+      "hosting_configured: No usable page was inspected",
+      "http_available: An HTTP probe was transient",
+      "redirect_related: No redirect result was available",
+      "tls_browser_trusted: Browser TLS check did not complete",
+      "tls_not_expired: timed out",
+      "tls_hostname_matches: timed out"
     ]
   },
   "evidence": [
@@ -18,483 +25,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2027-01-01T06:27:32.493441+05:30"
+      "observed_at": "2027-01-02T06:22:32.714287+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "The read operation timed out",
-      "observed_at": "2027-01-01T06:27:32.493465+05:30"
+      "observed_at": "2027-01-02T06:22:32.714316+05:30"
     },
     {
-      "check": "tls_expired",
-      "status": "fail",
-      "detail": "TLS certificate has expired",
-      "observed_at": "2027-01-01T06:27:33.472909+05:30"
+      "check": "tls",
+      "status": "error",
+      "detail": "timed out",
+      "observed_at": "2027-01-02T06:22:42.724912+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1011)",
+      "check": "http",
+      "status": "error",
+      "detail": "Probe 1: timed out",
       "source": "https://www.nhsl.health.gov.lk/",
-      "observed_at": "2027-01-01T06:28:09.587913+05:30"
+      "observed_at": "2027-01-02T06:24:44.165444+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at http://www.nhsl.health.gov.lk/",
+      "status": "error",
+      "detail": "Probe 2: timed out",
       "source": "http://www.nhsl.health.gov.lk/",
-      "observed_at": "2027-01-01T06:28:09.587938+05:30"
+      "observed_at": "2027-01-02T06:24:44.165472+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 3: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1011)",
+      "check": "http",
+      "status": "error",
+      "detail": "Probe 3: timed out",
       "source": "https://www.nhsl.health.gov.lk/",
-      "observed_at": "2027-01-01T06:28:09.587942+05:30"
+      "observed_at": "2027-01-02T06:24:44.165476+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at http://www.nhsl.health.gov.lk/",
+      "status": "error",
+      "detail": "Probe 4: timed out",
       "source": "http://www.nhsl.health.gov.lk/",
-      "observed_at": "2027-01-01T06:28:09.587944+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 5: HTTP 200 at http://www.nhsl.health.gov.lk/web/index.php?lang=si",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=si",
-      "observed_at": "2027-01-01T06:28:09.587945+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 6: HTTP 200 at http://www.nhsl.health.gov.lk/web/index.php?lang=ta",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=ta",
-      "observed_at": "2027-01-01T06:28:09.587947+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 7: HTTP 200 at http://www.nhsl.health.gov.lk/web/index.php?lang=en",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=en",
-      "observed_at": "2027-01-01T06:28:09.587948+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 8: HTTP 200 at http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=73&Itemid=234&lang=en",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=73&Itemid=234",
-      "observed_at": "2027-01-01T06:28:09.587950+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 9: HTTP 200 at http://www.nhsl.health.gov.lk/web/index.php?option=com_xmap&view=html&id=1&Itemid=327&lang=en",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_xmap&view=html&id=1&Itemid=327",
-      "observed_at": "2027-01-01T06:28:09.587952+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 10: HTTP 200 at http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=153:contact-us&catid=9:needs-and-tips&Itemid=213&lang=en",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=153:contact-us&catid=9:needs-and-tips&Itemid=213",
-      "observed_at": "2027-01-01T06:28:09.587953+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 11: HTTP 200 at http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslsms&lang=en",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslsms",
-      "observed_at": "2027-01-01T06:28:09.587955+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 12: HTTP 200 at http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslrequrest&lang=en",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslrequrest&lang=en",
-      "observed_at": "2027-01-01T06:28:09.587957+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 13: HTTP 200 at http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=reset&lang=si",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=reset&lang=si",
-      "observed_at": "2027-01-01T06:28:09.587958+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 14: HTTP 200 at http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=remind&lang=si",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=remind&lang=si",
-      "observed_at": "2027-01-01T06:28:09.587960+05:30"
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "http://www.nhsl.health.gov.lk/",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "http://www.nhsl.health.gov.lk/",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2693510 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+9411-2693510 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2691111 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+9411-2691111 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0847457627",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "0847457627"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2693510 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+9411-2693510 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2691111 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+9411-2691111 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0847457627",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "0847457627"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2693510 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+9411-2693510 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2691111 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+9411-2691111 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0847457627",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "0847457627"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2693510 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=73&Itemid=234&lang=en",
-      "data": {
-        "value": "+9411-2693510 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2691111 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=73&Itemid=234&lang=en",
-      "data": {
-        "value": "+9411-2691111 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112686143 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=73&Itemid=234&lang=en",
-      "data": {
-        "value": "0112686143 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=73&Itemid=234&lang=en",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=73&Itemid=234&lang=en",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2693510 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_xmap&view=html&id=1&Itemid=327&lang=en",
-      "data": {
-        "value": "+9411-2693510 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2691111 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_xmap&view=html&id=1&Itemid=327&lang=en",
-      "data": {
-        "value": "+9411-2691111 "
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_xmap&view=html&id=1&Itemid=327&lang=en",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2693510 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=153:contact-us&catid=9:needs-and-tips&Itemid=213&lang=en",
-      "data": {
-        "value": "+9411-2693510 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2691111 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=153:contact-us&catid=9:needs-and-tips&Itemid=213&lang=en",
-      "data": {
-        "value": "+9411-2691111 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2698443 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=153:contact-us&catid=9:needs-and-tips&Itemid=213&lang=en",
-      "data": {
-        "value": "+9411-2698443 "
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=153:contact-us&catid=9:needs-and-tips&Itemid=213&lang=en",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2693510 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslsms&lang=en",
-      "data": {
-        "value": "+9411-2693510 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2691111 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslsms&lang=en",
-      "data": {
-        "value": "+9411-2691111 "
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslsms&lang=en",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2693510 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslrequrest&lang=en",
-      "data": {
-        "value": "+9411-2693510 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2691111 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslrequrest&lang=en",
-      "data": {
-        "value": "+9411-2691111 "
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslrequrest&lang=en",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2693510 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=reset&lang=si",
-      "data": {
-        "value": "+9411-2693510 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2691111 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=reset&lang=si",
-      "data": {
-        "value": "+9411-2691111 "
-      }
-    },
-    {
-      "check": "postal_address",
-      "status": "pass",
-      "detail": "Published postal address: for your account. A verification code will be sent to you. Once you have received the verification code, you will be abl",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=reset&lang=si",
-      "data": {
-        "value": "for your account. A verification code will be sent to you. Once you have received the verification code, you will be abl"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2693510 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=remind&lang=si",
-      "data": {
-        "value": "+9411-2693510 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +9411-2691111 ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=remind&lang=si",
-      "data": {
-        "value": "+9411-2691111 "
-      }
-    },
-    {
-      "check": "postal_address",
-      "status": "pass",
-      "detail": "Published postal address: associated with your User account. Your username will be emailed to the email address on file. විද්‍යුත් තැපැල් ලිපිනය: ",
-      "source": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=remind&lang=si",
-      "data": {
-        "value": "associated with your User account. Your username will be emailed to the email address on file. විද්‍යුත් තැපැල් ලිපිනය: "
-      }
-    },
-    {
-      "check": "page_text",
-      "status": "pass",
-      "detail": "Substantive page content: 5272 visible characters across 12 pages",
-      "source": "http://www.nhsl.health.gov.lk/"
+      "observed_at": "2027-01-02T06:24:44.165478+05:30"
     }
   ],
   "observations": [
@@ -514,10 +85,10 @@
     },
     {
       "host": "www.nhsl.health.gov.lk",
-      "status": "expired",
-      "expires_at": "2013-07-25T18:07:54+05:30",
-      "hostname_valid": false,
-      "detail": "TLS certificate has expired"
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "timed out"
     },
     {
       "url": "https://www.nhsl.health.gov.lk/",
@@ -526,16 +97,16 @@
       "redirects": [],
       "elapsed_ms": null,
       "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1011)"
+      "error": "timed out"
     },
     {
       "url": "http://www.nhsl.health.gov.lk/",
-      "status_code": 200,
-      "final_url": "http://www.nhsl.health.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 1280,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "https://www.nhsl.health.gov.lk/",
@@ -544,190 +115,19 @@
       "redirects": [],
       "elapsed_ms": null,
       "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1011)"
+      "error": "timed out"
     },
     {
       "url": "http://www.nhsl.health.gov.lk/",
-      "status_code": 200,
-      "final_url": "http://www.nhsl.health.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 1817,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?lang=si",
-      "status_code": 200,
-      "final_url": "http://www.nhsl.health.gov.lk/web/index.php?lang=si",
-      "redirects": [],
-      "elapsed_ms": 1676,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?lang=ta",
-      "status_code": 200,
-      "final_url": "http://www.nhsl.health.gov.lk/web/index.php?lang=ta",
-      "redirects": [],
-      "elapsed_ms": 2337,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?lang=en",
-      "status_code": 200,
-      "final_url": "http://www.nhsl.health.gov.lk/web/index.php?lang=en",
-      "redirects": [],
-      "elapsed_ms": 2109,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=73&Itemid=234",
-      "status_code": 200,
-      "final_url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=73&Itemid=234&lang=en",
-      "redirects": [
-        "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=73&Itemid=234&lang=en"
-      ],
-      "elapsed_ms": 2048,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_xmap&view=html&id=1&Itemid=327",
-      "status_code": 200,
-      "final_url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_xmap&view=html&id=1&Itemid=327&lang=en",
-      "redirects": [
-        "http://www.nhsl.health.gov.lk/web/index.php?option=com_xmap&view=html&id=1&Itemid=327&lang=en"
-      ],
-      "elapsed_ms": 1724,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=153:contact-us&catid=9:needs-and-tips&Itemid=213",
-      "status_code": 200,
-      "final_url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=153:contact-us&catid=9:needs-and-tips&Itemid=213&lang=en",
-      "redirects": [
-        "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=153:contact-us&catid=9:needs-and-tips&Itemid=213&lang=en"
-      ],
-      "elapsed_ms": 2303,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslsms",
-      "status_code": 200,
-      "final_url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslsms&lang=en",
-      "redirects": [
-        "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslsms&lang=en"
-      ],
-      "elapsed_ms": 1323,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslrequrest&lang=en",
-      "status_code": 200,
-      "final_url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslrequrest&lang=en",
-      "redirects": [],
-      "elapsed_ms": 1972,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=reset&lang=si",
-      "status_code": 200,
-      "final_url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=reset&lang=si",
-      "redirects": [],
-      "elapsed_ms": 1150,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=remind&lang=si",
-      "status_code": 200,
-      "final_url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=remind&lang=si",
-      "redirects": [],
-      "elapsed_ms": 1925,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     }
   ],
-  "snapshots": [
-    {
-      "url": "http://www.nhsl.health.gov.lk/",
-      "path": "audit.output/www.nhsl.health.gov.lk/20270101.0627/snapshots/page-01-1d811b3eae97.html",
-      "sha256": "1d811b3eae97514dc74897630190224874b6b45287d18012b513306be386437e",
-      "bytes": 4299
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/",
-      "path": "audit.output/www.nhsl.health.gov.lk/20270101.0627/snapshots/page-02-1d811b3eae97.html",
-      "sha256": "1d811b3eae97514dc74897630190224874b6b45287d18012b513306be386437e",
-      "bytes": 4299
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?lang=si",
-      "path": "audit.output/www.nhsl.health.gov.lk/20270101.0627/snapshots/page-03-a0d0cda48544.html",
-      "sha256": "a0d0cda48544a056d2adbbd94f679522f77864fb79823a7935797bcd08a1526a",
-      "bytes": 55978
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?lang=ta",
-      "path": "audit.output/www.nhsl.health.gov.lk/20270101.0627/snapshots/page-04-3eb65a55c16c.html",
-      "sha256": "3eb65a55c16c3c8d6ebf83697dd5bd68fb725c4d1adb7c7b7c67ffda51d0e93b",
-      "bytes": 54958
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?lang=en",
-      "path": "audit.output/www.nhsl.health.gov.lk/20270101.0627/snapshots/page-05-8ad099d88062.html",
-      "sha256": "8ad099d8806299baf7e21741ef699e7818d6bd62d99ed1a22582be5b52c095f1",
-      "bytes": 54857
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=73&Itemid=234&lang=en",
-      "path": "audit.output/www.nhsl.health.gov.lk/20270101.0627/snapshots/page-06-39689a7fbb09.html",
-      "sha256": "39689a7fbb09c1f06bb8da78421529ad0e05530ff13b6f2f2357b83da618dc3c",
-      "bytes": 31285
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_xmap&view=html&id=1&Itemid=327&lang=en",
-      "path": "audit.output/www.nhsl.health.gov.lk/20270101.0627/snapshots/page-07-f1dd3af5aeb8.html",
-      "sha256": "f1dd3af5aeb8e5deebf7a192579b100965f8c4a12c06d99a940ecbbfa5818589",
-      "bytes": 28318
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_content&view=article&id=153:contact-us&catid=9:needs-and-tips&Itemid=213&lang=en",
-      "path": "audit.output/www.nhsl.health.gov.lk/20270101.0627/snapshots/page-08-f283161ae39b.html",
-      "sha256": "f283161ae39be840a33da12d61d5bc5efe49e10b2ade3351c134aa8cedee12e0",
-      "bytes": 26865
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslsms&lang=en",
-      "path": "audit.output/www.nhsl.health.gov.lk/20270101.0627/snapshots/page-09-5f0f74c210de.html",
-      "sha256": "5f0f74c210dede702761e61d10e85d68fedb6f469c320dbb2f45c10361311147",
-      "bytes": 39066
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_nhsl&view=nhslrequrest&lang=en",
-      "path": "audit.output/www.nhsl.health.gov.lk/20270101.0627/snapshots/page-10-ed70b0ef2c71.html",
-      "sha256": "ed70b0ef2c71a955f698433378e5d8535dbf3a95cf44aa90e0413eb9ed649de6",
-      "bytes": 30925
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=reset&lang=si",
-      "path": "audit.output/www.nhsl.health.gov.lk/20270101.0627/snapshots/page-11-e1b6e30ed919.html",
-      "sha256": "e1b6e30ed9191b9990f2f1e7124d39ce869fcbb09663326aa43cce962704fc61",
-      "bytes": 28108
-    },
-    {
-      "url": "http://www.nhsl.health.gov.lk/web/index.php?option=com_users&view=remind&lang=si",
-      "path": "audit.output/www.nhsl.health.gov.lk/20270101.0627/snapshots/page-12-a31e536fcbf1.html",
-      "sha256": "a31e536fcbf12a634fca9ed30d2536b86a3807fca64a0f5820df7f86511da39b",
-      "bytes": 28367
-    }
-  ],
+  "snapshots": [],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -741,8 +141,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1011); TLS certificate has expired",
+      "status": "inconclusive",
+      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
       "executed": true,
       "checks": [
         {
@@ -754,56 +154,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "pass",
-          "reason": "No parked-domain marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "pass",
-          "reason": "No defacement marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated-content marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "pass",
-          "reason": "No generic-hosting marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "fail",
-          "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1011)"
+          "status": "inconclusive",
+          "reason": "Browser TLS check did not complete"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "fail",
-          "reason": "TLS certificate has expired"
+          "status": "inconclusive",
+          "reason": "timed out"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
           "status": "inconclusive",
-          "reason": "TLS hostname check did not run"
+          "reason": "timed out"
         }
       ]
     },
@@ -841,7 +241,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "20.59.221.58",
+    "egress_ip": "48.200.101.0",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

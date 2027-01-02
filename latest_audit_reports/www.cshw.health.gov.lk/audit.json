@@ -1,24 +1,23 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "4e8821c8-c50a-49fb-8725-d4b1db862b22",
+  "audit_id": "920ef71c-8997-4208-8fdd-f7171fe7caf4",
   "url": "https://www.cshw.health.gov.lk/",
   "normalized_url": "https://www.cshw.health.gov.lk/",
-  "started_at": "2027-01-01T06:27:48.213104+05:30",
-  "completed_at": "2027-01-01T06:28:14.593631+05:30",
+  "started_at": "2027-01-02T06:22:55.016236+05:30",
+  "completed_at": "2027-01-02T06:25:45.503777+05:30",
   "result": {
-    "status": "pass",
-    "confidence": 1.0,
+    "status": "inconclusive",
+    "confidence": 0.5,
     "reasons": [
-      "dns_resolves: Public DNS resolved",
-      "domain_not_parked: No parked-domain marker found",
-      "site_not_defaced: No defacement marker found",
-      "content_relevant: No unrelated-content marker found",
-      "hosting_configured: No generic-hosting marker found",
-      "http_available: HTTP probes did not all fail",
-      "redirect_related: No unrelated redirect found",
-      "tls_browser_trusted: No browser-blocking TLS error found",
-      "tls_not_expired: TLS certificate valid",
-      "tls_hostname_matches: TLS certificate valid"
+      "domain_not_parked: No usable page was inspected",
+      "site_not_defaced: No usable page was inspected",
+      "content_relevant: No usable page was inspected",
+      "hosting_configured: No usable page was inspected",
+      "http_available: An HTTP probe was transient",
+      "redirect_related: No redirect result was available",
+      "tls_browser_trusted: Browser TLS check did not complete",
+      "tls_not_expired: timed out",
+      "tls_hostname_matches: timed out"
     ]
   },
   "evidence": [
@@ -26,438 +25,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2027-01-01T06:27:48.496418+05:30"
+      "observed_at": "2027-01-02T06:22:55.258747+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2027-01-01T06:27:48.496439+05:30"
+      "observed_at": "2027-01-02T06:22:55.258772+05:30"
     },
     {
       "check": "tls",
-      "status": "pass",
-      "detail": "TLS certificate valid",
-      "observed_at": "2027-01-01T06:27:48.773195+05:30"
+      "status": "error",
+      "detail": "timed out",
+      "observed_at": "2027-01-02T06:23:05.469350+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 1: HTTP 200 at https://www.cshw.health.gov.lk/",
+      "status": "error",
+      "detail": "Probe 1: timed out",
       "source": "https://www.cshw.health.gov.lk/",
-      "observed_at": "2027-01-01T06:28:12.054820+05:30"
+      "observed_at": "2027-01-02T06:25:45.503522+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at http://www.cshw.health.gov.lk/",
+      "status": "error",
+      "detail": "Probe 2: timed out",
       "source": "http://www.cshw.health.gov.lk/",
-      "observed_at": "2027-01-01T06:28:12.054844+05:30"
+      "observed_at": "2027-01-02T06:25:45.503554+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://www.cshw.health.gov.lk/",
+      "status": "error",
+      "detail": "Probe 3: timed out",
       "source": "https://www.cshw.health.gov.lk/",
-      "observed_at": "2027-01-01T06:28:12.054847+05:30"
+      "observed_at": "2027-01-02T06:25:45.503561+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at http://www.cshw.health.gov.lk/",
+      "status": "error",
+      "detail": "Probe 4: timed out",
       "source": "http://www.cshw.health.gov.lk/",
-      "observed_at": "2027-01-01T06:28:12.054850+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 5: HTTP 200 at https://www.cshw.health.gov.lk/services/",
-      "source": "https://www.cshw.health.gov.lk/services/",
-      "observed_at": "2027-01-01T06:28:12.054852+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 6: HTTP 200 at https://www.cshw.health.gov.lk/contact/",
-      "source": "https://www.cshw.health.gov.lk/contact/",
-      "observed_at": "2027-01-01T06:28:12.054855+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 7: HTTP 200 at https://www.cshw.health.gov.lk/service/mithuru-piyasa/",
-      "source": "https://www.cshw.health.gov.lk/service/mithuru-piyasa/",
-      "observed_at": "2027-01-01T06:28:12.054857+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 8: HTTP 200 at https://www.cshw.health.gov.lk/service/subfertility-clinic/",
-      "source": "https://www.cshw.health.gov.lk/service/subfertility-clinic/",
-      "observed_at": "2027-01-01T06:28:12.054859+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 9: HTTP 200 at https://www.cshw.health.gov.lk/service/general/",
-      "source": "https://www.cshw.health.gov.lk/service/general/",
-      "observed_at": "2027-01-01T06:28:12.054862+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 10: HTTP 200 at https://www.cshw.health.gov.lk/doctors/",
-      "source": "https://www.cshw.health.gov.lk/doctors/",
-      "observed_at": "2027-01-01T06:28:12.054864+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 11: HTTP 200 at https://www.cshw.health.gov.lk/hisotry/",
-      "source": "https://www.cshw.health.gov.lk/hisotry/",
-      "observed_at": "2027-01-01T06:28:12.054867+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 12: HTTP 200 at https://www.cshw.health.gov.lk/annual-reports/",
-      "source": "https://www.cshw.health.gov.lk/annual-reports/",
-      "observed_at": "2027-01-01T06:28:12.054868+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 13: HTTP 200 at https://www.cshw.health.gov.lk/quality-awards/",
-      "source": "https://www.cshw.health.gov.lk/quality-awards/",
-      "observed_at": "2027-01-01T06:28:12.054870+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 14: HTTP 200 at http://www.cshw.health.gov.lk/clinic-schedule/",
-      "source": "http://www.cshw.health.gov.lk/clinic-schedule/",
-      "observed_at": "2027-01-01T06:28:12.054872+05:30"
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "https://www.cshw.health.gov.lk/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "https://www.cshw.health.gov.lk/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://www.cshw.health.gov.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "http://www.cshw.health.gov.lk/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "http://www.cshw.health.gov.lk/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "http://www.cshw.health.gov.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "https://www.cshw.health.gov.lk/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "https://www.cshw.health.gov.lk/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://www.cshw.health.gov.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "http://www.cshw.health.gov.lk/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "http://www.cshw.health.gov.lk/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "http://www.cshw.health.gov.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "https://www.cshw.health.gov.lk/services/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "https://www.cshw.health.gov.lk/services/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112695244 ",
-      "source": "https://www.cshw.health.gov.lk/contact/",
-      "data": {
-        "value": "0112695244 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "https://www.cshw.health.gov.lk/contact/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "https://www.cshw.health.gov.lk/contact/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "postal_address",
-      "status": "pass",
-      "detail": "Published postal address: castlehos@health.gov.lk Castle Street Colombo 8, Sri Lanka",
-      "source": "https://www.cshw.health.gov.lk/contact/",
-      "data": {
-        "value": "castlehos@health.gov.lk Castle Street Colombo 8, Sri Lanka"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "https://www.cshw.health.gov.lk/service/mithuru-piyasa/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "https://www.cshw.health.gov.lk/service/mithuru-piyasa/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "https://www.cshw.health.gov.lk/service/subfertility-clinic/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "https://www.cshw.health.gov.lk/service/subfertility-clinic/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "https://www.cshw.health.gov.lk/service/general/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "https://www.cshw.health.gov.lk/service/general/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "https://www.cshw.health.gov.lk/doctors/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "https://www.cshw.health.gov.lk/doctors/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://www.cshw.health.gov.lk/doctors/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "https://www.cshw.health.gov.lk/hisotry/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "https://www.cshw.health.gov.lk/hisotry/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "https://www.cshw.health.gov.lk/annual-reports/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "https://www.cshw.health.gov.lk/annual-reports/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "https://www.cshw.health.gov.lk/quality-awards/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "https://www.cshw.health.gov.lk/quality-awards/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112696231 ",
-      "source": "http://www.cshw.health.gov.lk/clinic-schedule/",
-      "data": {
-        "value": "0112696231 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: castlehos@health.gov.lk",
-      "source": "http://www.cshw.health.gov.lk/clinic-schedule/",
-      "data": {
-        "value": "castlehos@health.gov.lk"
-      }
-    },
-    {
-      "check": "page_text",
-      "status": "pass",
-      "detail": "Substantive page content: 4326 visible characters across 14 pages",
-      "source": "https://www.cshw.health.gov.lk/"
+      "observed_at": "2027-01-02T06:25:45.503566+05:30"
     }
   ],
   "observations": [
@@ -477,224 +85,49 @@
     },
     {
       "host": "www.cshw.health.gov.lk",
-      "status": "valid",
-      "expires_at": "2027-03-07T05:08:08+05:30",
-      "hostname_valid": true,
-      "detail": "TLS certificate valid"
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "timed out"
     },
     {
       "url": "https://www.cshw.health.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://www.cshw.health.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 650,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://www.cshw.health.gov.lk/",
-      "status_code": 200,
-      "final_url": "http://www.cshw.health.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 611,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "https://www.cshw.health.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://www.cshw.health.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 853,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://www.cshw.health.gov.lk/",
-      "status_code": 200,
-      "final_url": "http://www.cshw.health.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 629,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/services/",
-      "status_code": 200,
-      "final_url": "https://www.cshw.health.gov.lk/services/",
-      "redirects": [],
-      "elapsed_ms": 443,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/contact/",
-      "status_code": 200,
-      "final_url": "https://www.cshw.health.gov.lk/contact/",
-      "redirects": [],
-      "elapsed_ms": 444,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/service/mithuru-piyasa/",
-      "status_code": 200,
-      "final_url": "https://www.cshw.health.gov.lk/service/mithuru-piyasa/",
-      "redirects": [],
-      "elapsed_ms": 422,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/service/subfertility-clinic/",
-      "status_code": 200,
-      "final_url": "https://www.cshw.health.gov.lk/service/subfertility-clinic/",
-      "redirects": [],
-      "elapsed_ms": 425,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/service/general/",
-      "status_code": 200,
-      "final_url": "https://www.cshw.health.gov.lk/service/general/",
-      "redirects": [],
-      "elapsed_ms": 445,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/doctors/",
-      "status_code": 200,
-      "final_url": "https://www.cshw.health.gov.lk/doctors/",
-      "redirects": [],
-      "elapsed_ms": 428,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/hisotry/",
-      "status_code": 200,
-      "final_url": "https://www.cshw.health.gov.lk/hisotry/",
-      "redirects": [],
-      "elapsed_ms": 486,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/annual-reports/",
-      "status_code": 200,
-      "final_url": "https://www.cshw.health.gov.lk/annual-reports/",
-      "redirects": [],
-      "elapsed_ms": 829,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/quality-awards/",
-      "status_code": 200,
-      "final_url": "https://www.cshw.health.gov.lk/quality-awards/",
-      "redirects": [],
-      "elapsed_ms": 1759,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "http://www.cshw.health.gov.lk/clinic-schedule/",
-      "status_code": 200,
-      "final_url": "http://www.cshw.health.gov.lk/clinic-schedule/",
-      "redirects": [],
-      "elapsed_ms": 1365,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     }
   ],
-  "snapshots": [
-    {
-      "url": "https://www.cshw.health.gov.lk/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-01-cdde16dfa371.html",
-      "sha256": "cdde16dfa371d2083ef86bce287b68ea7d4f5140ba441ac8e62b8a384b181a33",
-      "bytes": 138380
-    },
-    {
-      "url": "http://www.cshw.health.gov.lk/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-02-21ceda77e632.html",
-      "sha256": "21ceda77e6326094a38788d0cad213b8e8bf5f7dd6a968e97711594636ab9931",
-      "bytes": 138244
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-03-cdde16dfa371.html",
-      "sha256": "cdde16dfa371d2083ef86bce287b68ea7d4f5140ba441ac8e62b8a384b181a33",
-      "bytes": 138380
-    },
-    {
-      "url": "http://www.cshw.health.gov.lk/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-04-21ceda77e632.html",
-      "sha256": "21ceda77e6326094a38788d0cad213b8e8bf5f7dd6a968e97711594636ab9931",
-      "bytes": 138244
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/services/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-05-77b04ac8ac22.html",
-      "sha256": "77b04ac8ac22bb91cdf021e281f660f3ac371a08745cc6c43fd5fc0488f5e220",
-      "bytes": 118273
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/contact/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-06-a48728ef0771.html",
-      "sha256": "a48728ef0771a5945b00a9b43faf09602a582a11cb7e6976d0a25f2624014714",
-      "bytes": 117449
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/service/mithuru-piyasa/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-07-08a7600ea1ca.html",
-      "sha256": "08a7600ea1ca05bcab4ca089a2e54e944c08e7e8d31b5e62a253c2f0bef10f6e",
-      "bytes": 117278
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/service/subfertility-clinic/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-08-f96376781b38.html",
-      "sha256": "f96376781b38b63f8cdfec827aef25b30c56cd373f08204b762f5e5dca031a53",
-      "bytes": 114843
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/service/general/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-09-e5eb90b1ad11.html",
-      "sha256": "e5eb90b1ad11a1328e7905dc47f30deffdeca8fecd6f3196992a54274ab8aa46",
-      "bytes": 114485
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/doctors/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-10-df373abc7148.html",
-      "sha256": "df373abc714895b7fc980fa1c83c942568ec0d0a5e83ccf840911b097418bf12",
-      "bytes": 113424
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/hisotry/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-11-08d074d4ae39.html",
-      "sha256": "08d074d4ae3914f29e2433bac1898a8d802b2dbdc8e61ab53345f6ba6fe1686b",
-      "bytes": 124305
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/annual-reports/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-12-131e0765625f.html",
-      "sha256": "131e0765625f6f2a559324e1d75c3ca38333c1fa97045537b733229da82a97a8",
-      "bytes": 124358
-    },
-    {
-      "url": "https://www.cshw.health.gov.lk/quality-awards/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-13-37aa3bd1adb9.html",
-      "sha256": "37aa3bd1adb9ce070906ec1d747df9ed0e82ad0a768260285ffd2ef64dbc7d82",
-      "bytes": 117235
-    },
-    {
-      "url": "http://www.cshw.health.gov.lk/clinic-schedule/",
-      "path": "audit.output/www.cshw.health.gov.lk/20270101.0627/snapshots/page-14-092e83f7db82.html",
-      "sha256": "092e83f7db82ad5d5189c91c41a9d69832b9e7087870475f160fb35011839d8f",
-      "bytes": 117448
-    }
-  ],
+  "snapshots": [],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -708,8 +141,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "pass",
-      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
+      "status": "inconclusive",
+      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
       "executed": true,
       "checks": [
         {
@@ -721,136 +154,74 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "pass",
-          "reason": "No parked-domain marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "pass",
-          "reason": "No defacement marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated-content marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "pass",
-          "reason": "No generic-hosting marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "pass",
-          "reason": "No browser-blocking TLS error found"
+          "status": "inconclusive",
+          "reason": "Browser TLS check did not complete"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         }
       ]
     },
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "pass",
-      "reason": "Published postal address: castlehos@health.gov.lk Castle Street Colombo 8, Sri Lanka; Phone: 0112696231 (2 phone numbers found); Email: castlehos@health.gov.lk; Published named responsibility: department",
-      "executed": true,
-      "checks": [
-        {
-          "name": "postal_address",
-          "level": 2,
-          "status": "pass",
-          "reason": "Published postal address: castlehos@health.gov.lk Castle Street Colombo 8, Sri Lanka"
-        },
-        {
-          "name": "reachable_contacts",
-          "level": 2,
-          "status": "pass",
-          "reason": "Phone: 0112696231 (2 phone numbers found); Email: castlehos@health.gov.lk"
-        },
-        {
-          "name": "named_responsibility",
-          "level": 2,
-          "status": "pass",
-          "reason": "Published named responsibility: department"
-        }
-      ]
+      "status": "inconclusive",
+      "reason": "Not run because Level 1 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "No passing eligibility criteria evidence found; No passing required documents evidence found; No passing fees and payment evidence found; No passing legal basis evidence found; No passing processing time evidence found; No passing downloadable form evidence found; No passing published update date evidence found",
-      "executed": true,
-      "checks": [
-        {
-          "name": "eligibility_criteria",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing eligibility criteria evidence found"
-        },
-        {
-          "name": "required_documents",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing required documents evidence found"
-        },
-        {
-          "name": "fees_and_payment",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing fees and payment evidence found"
-        },
-        {
-          "name": "legal_basis",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing legal basis evidence found"
-        },
-        {
-          "name": "processing_time",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing processing time evidence found"
-        },
-        {
-          "name": "downloadable_form",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing downloadable form evidence found"
-        },
-        {
-          "name": "published_update_date",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing published update date evidence found"
-        }
-      ]
+      "reason": "Not run because Level 2 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 4,
@@ -870,7 +241,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "20.59.221.58",
+    "egress_ip": "48.200.101.0",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

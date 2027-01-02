@@ -1,17 +1,15 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "b66e2663-9eaa-4c3d-a530-199817a813c7",
+  "audit_id": "362d3769-7b39-4313-83c9-fa4545ee2d98",
   "url": "http://www.luppd.gov.lk/",
   "normalized_url": "http://www.luppd.gov.lk/",
-  "started_at": "2027-01-01T05:52:50.124788+05:30",
-  "completed_at": "2027-01-01T05:53:55.666503+05:30",
+  "started_at": "2027-01-02T05:49:20.440309+05:30",
+  "completed_at": "2027-01-02T05:52:39.478091+05:30",
   "result": {
     "status": "fail",
     "confidence": 1.0,
     "reasons": [
-      "hosting_configured: Detected generic hosting marker: under construction",
-      "tls_browser_trusted: Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
-      "tls_not_expired: TLS certificate has expired"
+      "hosting_configured: Detected generic hosting marker: under construction"
     ]
   },
   "evidence": [
@@ -19,53 +17,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2027-01-01T05:52:50.730658+05:30"
+      "observed_at": "2027-01-02T05:49:21.092826+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2027-01-01T05:52:50.730682+05:30"
+      "observed_at": "2027-01-02T05:49:21.092851+05:30"
     },
     {
-      "check": "tls_expired",
-      "status": "fail",
-      "detail": "TLS certificate has expired",
-      "observed_at": "2027-01-01T05:52:51.030560+05:30"
+      "check": "tls",
+      "status": "error",
+      "detail": "_ssl.c:994: The handshake operation timed out",
+      "observed_at": "2027-01-02T05:49:43.444366+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "check": "http",
+      "status": "error",
+      "detail": "Probe 1: timed out",
       "source": "https://www.luppd.gov.lk/",
-      "observed_at": "2027-01-01T05:53:55.665863+05:30"
+      "observed_at": "2027-01-02T05:52:39.477481+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 2: HTTP 200 at http://www.luppd.gov.lk/",
       "source": "http://www.luppd.gov.lk/",
-      "observed_at": "2027-01-01T05:53:55.665886+05:30"
-    },
-    {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 3: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
-      "source": "https://www.luppd.gov.lk/",
-      "observed_at": "2027-01-01T05:53:55.665890+05:30"
+      "observed_at": "2027-01-02T05:52:39.477507+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at http://www.luppd.gov.lk/",
-      "source": "http://www.luppd.gov.lk/",
-      "observed_at": "2027-01-01T05:53:55.665892+05:30"
+      "status": "error",
+      "detail": "Probe 3: _ssl.c:994: The handshake operation timed out",
+      "source": "https://www.luppd.gov.lk/",
+      "observed_at": "2027-01-02T05:52:39.477512+05:30"
     },
     {
-      "check": "generic_hosting",
-      "status": "fail",
-      "detail": "Detected generic hosting marker: under construction",
-      "source": "http://www.luppd.gov.lk/"
+      "check": "http",
+      "status": "error",
+      "detail": "Probe 4: timed out",
+      "source": "http://www.luppd.gov.lk/",
+      "observed_at": "2027-01-02T05:52:39.477515+05:30"
     },
     {
       "check": "generic_hosting",
@@ -76,7 +68,7 @@
     {
       "check": "page_text",
       "status": "fail",
-      "detail": "Only 26 visible characters across 2 pages; below substance threshold 200",
+      "detail": "Only 26 visible characters across 1 pages; below substance threshold 200",
       "source": "http://www.luppd.gov.lk/"
     }
   ],
@@ -98,10 +90,10 @@
     },
     {
       "host": "www.luppd.gov.lk",
-      "status": "expired",
-      "expires_at": "2026-04-25T05:14:06+05:30",
-      "hostname_valid": true,
-      "detail": "TLS certificate has expired"
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "_ssl.c:994: The handshake operation timed out"
     },
     {
       "url": "https://www.luppd.gov.lk/",
@@ -110,14 +102,14 @@
       "redirects": [],
       "elapsed_ms": null,
       "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "error": "timed out"
     },
     {
       "url": "http://www.luppd.gov.lk/",
       "status_code": 200,
       "final_url": "http://www.luppd.gov.lk/",
       "redirects": [],
-      "elapsed_ms": 295,
+      "elapsed_ms": 20573,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -128,28 +120,22 @@
       "redirects": [],
       "elapsed_ms": null,
       "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "error": "_ssl.c:994: The handshake operation timed out"
     },
     {
       "url": "http://www.luppd.gov.lk/",
-      "status_code": 200,
-      "final_url": "http://www.luppd.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 30317,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     }
   ],
   "snapshots": [
     {
       "url": "http://www.luppd.gov.lk/",
-      "path": "audit.output/www.luppd.gov.lk/20270101.0552/snapshots/page-01-d12a9c71b6f4.html",
-      "sha256": "d12a9c71b6f413258e5870da62feb9b19122d90e522831129b6f8adbdec11ebc",
-      "bytes": 52
-    },
-    {
-      "url": "http://www.luppd.gov.lk/",
-      "path": "audit.output/www.luppd.gov.lk/20270101.0552/snapshots/page-02-d12a9c71b6f4.html",
+      "path": "audit.output/www.luppd.gov.lk/20270102.0549/snapshots/page-01-d12a9c71b6f4.html",
       "sha256": "d12a9c71b6f413258e5870da62feb9b19122d90e522831129b6f8adbdec11ebc",
       "bytes": 52
     }
@@ -168,7 +154,7 @@
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
       "status": "fail",
-      "reason": "Detected generic hosting marker: under construction; Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011); TLS certificate has expired",
+      "reason": "Detected generic hosting marker: under construction",
       "executed": true,
       "checks": [
         {
@@ -181,19 +167,19 @@
           "name": "domain_not_parked",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 26 visible characters across 2 pages; below substance threshold 200"
+          "reason": "Insufficient substantive page content: Only 26 visible characters across 1 pages; below substance threshold 200"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 26 visible characters across 2 pages; below substance threshold 200"
+          "reason": "Insufficient substantive page content: Only 26 visible characters across 1 pages; below substance threshold 200"
         },
         {
           "name": "content_relevant",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 26 visible characters across 2 pages; below substance threshold 200"
+          "reason": "Insufficient substantive page content: Only 26 visible characters across 1 pages; below substance threshold 200"
         },
         {
           "name": "hosting_configured",
@@ -204,8 +190,8 @@
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
@@ -216,20 +202,20 @@
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "fail",
-          "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "fail",
-          "reason": "TLS certificate has expired"
+          "status": "inconclusive",
+          "reason": "_ssl.c:994: The handshake operation timed out"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
           "status": "inconclusive",
-          "reason": "TLS hostname check did not run"
+          "reason": "_ssl.c:994: The handshake operation timed out"
         }
       ]
     },
@@ -267,7 +253,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "20.59.221.58",
+    "egress_ip": "48.200.101.0",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

@@ -1,8 +1,8 @@
 # Website Audit: https://lpl.lk/
 
-- Completed: 2027-01-01 07:04
+- Completed: 2027-01-02 07:00
 - Overall result: 🔴 Level 1
-- Vantage: 20.59.221.58 (US, github-actions)
+- Vantage: 48.200.101.0 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -37,7 +37,7 @@ No email evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: Contact E-mail Latest News Another Remarkable Milestone in the Proud Journey of Lanka Phosphate Limited 27 October 2026  |
+| postal_address | ✅ | Published postal address: Contact E-mail Latest News 2027 Work operations commenced 01 January 2027 Work operations at Lanka Phosphate Limited for |
 | reachable_contacts | ❓ | No email evidence found |
 | named_responsibility | ✅ | Published named responsibility: director |
 

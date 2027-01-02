@@ -1,8 +1,8 @@
 # Website Audit: https://www.slbfe.lk/
 
-- Completed: 2027-01-01 06:28
+- Completed: 2027-01-02 06:23
 - Overall result: 🟠 Level 2
-- Vantage: 20.59.221.58 (US, github-actions)
+- Vantage: 48.200.101.0 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: { flex-direction: column; display: flex; width: 90%; margin: auto; text-align: center; justify-content: space-between; a; Phone: +Hotline : 1989 / (+94)11 2 880 500 (115 phone numbers found); Email: info_center@slbfe.lk (41 email addresses found); Published named responsibility: department
+Published postal address: { flex-direction: column; display: flex; width: 90%; margin: auto; text-align: center; justify-content: space-between; a; Phone: 0.461538461 (115 phone numbers found); Email: info_center@slbfe.lk (41 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: { flex-direction: column; display: flex; width: 90%; margin: auto; text-align: center; justify-content: space-between; a |
-| reachable_contacts | ✅ | Phone: +Hotline : 1989 / (+94)11 2 880 500 (115 phone numbers found); Email: info_center@slbfe.lk (41 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0.461538461 (115 phone numbers found); Email: info_center@slbfe.lk (41 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

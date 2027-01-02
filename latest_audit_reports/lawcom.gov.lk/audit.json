@@ -1,24 +1,23 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "1e81112c-047b-43ac-a539-8944f47634dc",
+  "audit_id": "97735253-b337-439b-8d30-818fbed6b364",
   "url": "https://lawcom.gov.lk/",
   "normalized_url": "https://lawcom.gov.lk/",
-  "started_at": "2027-01-01T06:33:20.190363+05:30",
-  "completed_at": "2027-01-01T06:33:43.255593+05:30",
+  "started_at": "2027-01-02T06:29:49.977961+05:30",
+  "completed_at": "2027-01-02T06:32:11.910797+05:30",
   "result": {
-    "status": "pass",
-    "confidence": 1.0,
+    "status": "inconclusive",
+    "confidence": 0.5,
     "reasons": [
-      "dns_resolves: Public DNS resolved",
-      "domain_not_parked: No parked-domain marker found",
-      "site_not_defaced: No defacement marker found",
-      "content_relevant: No unrelated-content marker found",
-      "hosting_configured: No generic-hosting marker found",
-      "http_available: HTTP probes did not all fail",
-      "redirect_related: No unrelated redirect found",
-      "tls_browser_trusted: No browser-blocking TLS error found",
-      "tls_not_expired: TLS certificate valid",
-      "tls_hostname_matches: TLS certificate valid"
+      "domain_not_parked: No usable page was inspected",
+      "site_not_defaced: No usable page was inspected",
+      "content_relevant: No usable page was inspected",
+      "hosting_configured: No usable page was inspected",
+      "http_available: An HTTP probe was transient",
+      "redirect_related: No redirect result was available",
+      "tls_browser_trusted: Browser TLS check did not complete",
+      "tls_not_expired: _ssl.c:994: The handshake operation timed out",
+      "tls_hostname_matches: _ssl.c:994: The handshake operation timed out"
     ]
   },
   "evidence": [
@@ -26,951 +25,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2027-01-01T06:33:20.804760+05:30"
+      "observed_at": "2027-01-02T06:29:50.982398+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2027-01-01T06:33:20.804785+05:30"
+      "observed_at": "2027-01-02T06:29:50.982422+05:30"
     },
     {
       "check": "tls",
-      "status": "pass",
-      "detail": "TLS certificate valid",
-      "observed_at": "2027-01-01T06:33:21.081911+05:30"
+      "status": "error",
+      "detail": "_ssl.c:994: The handshake operation timed out",
+      "observed_at": "2027-01-02T06:30:03.349438+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 1: HTTP 200 at https://lawcom.gov.lk/index.php?lang=en",
+      "status": "error",
+      "detail": "Probe 1: timed out",
       "source": "https://lawcom.gov.lk/",
-      "observed_at": "2027-01-01T06:33:42.997853+05:30"
+      "observed_at": "2027-01-02T06:32:11.910605+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at https://lawcom.gov.lk/index.php?lang=en",
+      "status": "error",
+      "detail": "Probe 2: _ssl.c:994: The handshake operation timed out",
       "source": "http://lawcom.gov.lk/",
-      "observed_at": "2027-01-01T06:33:42.997876+05:30"
+      "observed_at": "2027-01-02T06:32:11.910633+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://lawcom.gov.lk/index.php?lang=en",
+      "status": "error",
+      "detail": "Probe 3: timed out",
       "source": "https://lawcom.gov.lk/",
-      "observed_at": "2027-01-01T06:33:42.997879+05:30"
+      "observed_at": "2027-01-02T06:32:11.910637+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at https://lawcom.gov.lk/index.php?lang=en",
+      "status": "error",
+      "detail": "Probe 4: timed out",
       "source": "http://lawcom.gov.lk/",
-      "observed_at": "2027-01-01T06:33:42.997881+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 5: HTTP 200 at https://lawcom.gov.lk/index.php?lang=si",
-      "source": "https://lawcom.gov.lk/index.php?lang=si",
-      "observed_at": "2027-01-01T06:33:42.997883+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 6: HTTP 200 at https://lawcom.gov.lk/index.php?lang=ta",
-      "source": "https://lawcom.gov.lk/index.php?lang=ta",
-      "observed_at": "2027-01-01T06:33:42.997885+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 7: HTTP 200 at https://lawcom.gov.lk/index.php?lang=en",
-      "source": "https://lawcom.gov.lk/",
-      "observed_at": "2027-01-01T06:33:42.997887+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 8: HTTP 200 at https://lawcom.gov.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "observed_at": "2027-01-01T06:33:42.997888+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 9: HTTP 200 at https://lawcom.gov.lk/index.php?option=com_content&view=article&id=69&Itemid=235&lang=en",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=69&Itemid=235&lang=en",
-      "observed_at": "2027-01-01T06:33:42.997890+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 10: HTTP 200 at https://lawcom.gov.lk/index.php?option=com_content&view=article&id=70&Itemid=236&lang=en",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=70&Itemid=236&lang=en",
-      "observed_at": "2027-01-01T06:33:42.997891+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 11: HTTP 200 at https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "observed_at": "2027-01-01T06:33:42.997893+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 12: HTTP 200 at https://lawcom.gov.lk/index.php?option=com_content&view=article&id=72&Itemid=238&lang=en",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=72&Itemid=238&lang=en",
-      "observed_at": "2027-01-01T06:33:42.997895+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 13: HTTP 200 at https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "observed_at": "2027-01-01T06:33:42.997896+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 14: HTTP 200 at https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=17&Itemid=240&lang=en",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=17&Itemid=240&lang=en",
-      "observed_at": "2027-01-01T06:33:42.997898+05:30"
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 08.09.2025 18 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "08.09.2025 18 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 08.09.2025 18 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "08.09.2025 18 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 08.09.2025 18 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "08.09.2025 18 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 08.09.2025 18 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "08.09.2025 18 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 08.09.2025 18 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=si",
-      "data": {
-        "value": "08.09.2025 18 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=si",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?lang=si",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=si",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=si",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 08.09.2025 18 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=ta",
-      "data": {
-        "value": "08.09.2025 18 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=ta",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=ta",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 08.09.2025 18 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "08.09.2025 18 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://lawcom.gov.lk/index.php?lang=en",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 08.09.2025 18 ",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "08.09.2025 18 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=69&Itemid=235&lang=en",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=69&Itemid=235&lang=en",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=69&Itemid=235&lang=en",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=69&Itemid=235&lang=en",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=69&Itemid=235&lang=en",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "published_update_date",
-      "status": "fail",
-      "detail": "Published published update date: 16 February 2024",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=69&Itemid=235&lang=en",
-      "data": {
-        "value": "16 February 2024"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=70&Itemid=236&lang=en",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=70&Itemid=236&lang=en",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=70&Itemid=236&lang=en",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=70&Itemid=236&lang=en",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=70&Itemid=236&lang=en",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "published_update_date",
-      "status": "fail",
-      "detail": "Published published update date: 16 February 2024",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=70&Itemid=236&lang=en",
-      "data": {
-        "value": "16 February 2024"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2333883 ",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "data": {
-        "value": "+94 11 2333883 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2333886 ",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "data": {
-        "value": "+94 11 2333886 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2441736 ",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "data": {
-        "value": "+94 11 2441736 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2421164 ",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "data": {
-        "value": "+94 11 2421164 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "published_update_date",
-      "status": "fail",
-      "detail": "Published published update date: 16 February 2024",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "data": {
-        "value": "16 February 2024"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=72&Itemid=238&lang=en",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=72&Itemid=238&lang=en",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=72&Itemid=238&lang=en",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=72&Itemid=238&lang=en",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=72&Itemid=238&lang=en",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "published_update_date",
-      "status": "fail",
-      "detail": "Published published update date: 16 February 2024",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=72&Itemid=238&lang=en",
-      "data": {
-        "value": "16 February 2024"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 08.2023 23.08.",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "data": {
-        "value": "08.2023 23.08."
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 023 09.08.202",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "data": {
-        "value": "023 09.08.202"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 08.2023 05.09.",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "data": {
-        "value": "08.2023 05.09."
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 023 12.09.202",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "data": {
-        "value": "023 12.09.202"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "postal_address",
-      "status": "pass",
-      "detail": "Published postal address: the above issues with relevant stakeholders and to submit a proposal. Present Status The Law Commission appointed a Subc",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "data": {
-        "value": "the above issues with relevant stakeholders and to submit a proposal. Present Status The Law Commission appointed a Subc"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "fees_and_payment",
-      "status": "pass",
-      "detail": "Published fees and payment: rs,",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "data": {
-        "value": "rs,"
-      }
-    },
-    {
-      "check": "published_update_date",
-      "status": "fail",
-      "detail": "Published published update date: 29 February 2024",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "data": {
-        "value": "29 February 2024"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884 ",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=17&Itemid=240&lang=en",
-      "data": {
-        "value": "+94 112 333 884 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 333 884",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=17&Itemid=240&lang=en",
-      "data": {
-        "value": "+94 112 333 884"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depoflawcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=17&Itemid=240&lang=en",
-      "data": {
-        "value": "depoflawcommission@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: depofcommission@gmail.com",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=17&Itemid=240&lang=en",
-      "data": {
-        "value": "depofcommission@gmail.com"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=17&Itemid=240&lang=en",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "published_update_date",
-      "status": "fail",
-      "detail": "Published published update date: 08 April 2024",
-      "source": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=17&Itemid=240&lang=en",
-      "data": {
-        "value": "08 April 2024"
-      }
-    },
-    {
-      "check": "page_text",
-      "status": "pass",
-      "detail": "Substantive page content: 10618 visible characters across 14 pages",
-      "source": "https://lawcom.gov.lk/"
+      "observed_at": "2027-01-02T06:32:11.910641+05:30"
     }
   ],
   "observations": [
@@ -990,236 +85,49 @@
     },
     {
       "host": "lawcom.gov.lk",
-      "status": "valid",
-      "expires_at": "2027-02-23T05:13:53+05:30",
-      "hostname_valid": true,
-      "detail": "TLS certificate valid"
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "_ssl.c:994: The handshake operation timed out"
     },
     {
       "url": "https://lawcom.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?lang=en",
-      "redirects": [
-        "https://lawcom.gov.lk/index.php?lang=en"
-      ],
-      "elapsed_ms": 534,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://lawcom.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?lang=en",
-      "redirects": [
-        "https://lawcom.gov.lk/",
-        "https://lawcom.gov.lk/index.php?lang=en"
-      ],
-      "elapsed_ms": 408,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "_ssl.c:994: The handshake operation timed out"
     },
     {
       "url": "https://lawcom.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?lang=en",
-      "redirects": [
-        "https://lawcom.gov.lk/index.php?lang=en"
-      ],
-      "elapsed_ms": 393,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://lawcom.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?lang=en",
-      "redirects": [
-        "https://lawcom.gov.lk/",
-        "https://lawcom.gov.lk/index.php?lang=en"
-      ],
-      "elapsed_ms": 386,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?lang=si",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?lang=si",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 149,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?lang=ta",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?lang=ta",
-      "redirects": [],
-      "elapsed_ms": 433,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "https://lawcom.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?lang=en",
-      "redirects": [
-        "https://lawcom.gov.lk/index.php?lang=en"
-      ],
-      "elapsed_ms": 402,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "redirects": [],
-      "elapsed_ms": 450,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=69&Itemid=235&lang=en",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=69&Itemid=235&lang=en",
-      "redirects": [],
-      "elapsed_ms": 401,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=70&Itemid=236&lang=en",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=70&Itemid=236&lang=en",
-      "redirects": [],
-      "elapsed_ms": 148,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "redirects": [],
-      "elapsed_ms": 374,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=72&Itemid=238&lang=en",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=72&Itemid=238&lang=en",
-      "redirects": [],
-      "elapsed_ms": 422,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "redirects": [],
-      "elapsed_ms": 395,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=17&Itemid=240&lang=en",
-      "status_code": 200,
-      "final_url": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=17&Itemid=240&lang=en",
-      "redirects": [],
-      "elapsed_ms": 379,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     }
   ],
-  "snapshots": [
-    {
-      "url": "https://lawcom.gov.lk/index.php?lang=en",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-01-bf903bfeb580.html",
-      "sha256": "bf903bfeb580e85b1578e52c1eeda03ca5a5276d924de430212e3c800446b352",
-      "bytes": 59618
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?lang=en",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-02-fcd4aa6f976d.html",
-      "sha256": "fcd4aa6f976df74679b23a9b7237aab5f4f96086de0f74b7d7581e49ddd16011",
-      "bytes": 59618
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?lang=en",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-03-7b78b0ba0388.html",
-      "sha256": "7b78b0ba03881d1e102fafd8ccae2764018ed59a6e8bef5f6173c60d5a46b89a",
-      "bytes": 59618
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?lang=en",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-04-a48f34a22a49.html",
-      "sha256": "a48f34a22a491819694337826d690789e226fb4c5e00f49227afbf9bb30953c5",
-      "bytes": 59618
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?lang=si",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-05-f86f5bf21917.html",
-      "sha256": "f86f5bf2191765121324887c4cebd8963f3ed3335153b69021cea49d0e612111",
-      "bytes": 64611
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?lang=ta",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-06-3f75d0845793.html",
-      "sha256": "3f75d0845793f128ccf7a13e136a38db724d1548beee454b5b49f648583f6b33",
-      "bytes": 67303
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?lang=en",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-07-d75f180388f0.html",
-      "sha256": "d75f180388f0021680b30d592eb0d504924956f7fcccbca778955b8ab96af9f4",
-      "bytes": 59618
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-08-fff8f7d75768.html",
-      "sha256": "fff8f7d757680b43b3147a16cfb6da5029ada1fa8797c9944eea20641e992c0a",
-      "bytes": 59970
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=69&Itemid=235&lang=en",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-09-b53741991a95.html",
-      "sha256": "b53741991a95e160865b42c7869c34e5dc6767aac4cbb1c4bd614dfa5cccd9f9",
-      "bytes": 48620
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=70&Itemid=236&lang=en",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-10-1bc4e32b68dc.html",
-      "sha256": "1bc4e32b68dc36df8341ff0a09a00cfc9c34c8349c2f0717bcd2be5969f29140",
-      "bytes": 47555
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=71&Itemid=237&lang=en",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-11-e8f8446bf0af.html",
-      "sha256": "e8f8446bf0afe6f11aad0624095e0dfd775d3a177afd83496de52766f4caadf5",
-      "bytes": 45111
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=article&id=72&Itemid=238&lang=en",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-12-7dde7aeaaecb.html",
-      "sha256": "7dde7aeaaecb87de167971d897a9d6917d38e6a2dcead2114d7899d46dccfaea",
-      "bytes": 74467
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=16&Itemid=239&lang=en",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-13-844f0bbc1a07.html",
-      "sha256": "844f0bbc1a073dec20002f612ee6dbf36774110906a1e8bf88a0ff0b499f0a05",
-      "bytes": 58316
-    },
-    {
-      "url": "https://lawcom.gov.lk/index.php?option=com_content&view=category&layout=blog&id=17&Itemid=240&lang=en",
-      "path": "audit.output/lawcom.gov.lk/20270101.0633/snapshots/page-14-2f1ac1faed9d.html",
-      "sha256": "2f1ac1faed9da2643d889c1afe443ce589597d66f8af0c692bda1ff3bfe6bdbd",
-      "bytes": 56888
-    }
-  ],
+  "snapshots": [],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -1233,8 +141,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "pass",
-      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
+      "status": "inconclusive",
+      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; _ssl.c:994: The handshake operation timed out; _ssl.c:994: The handshake operation timed out",
       "executed": true,
       "checks": [
         {
@@ -1246,136 +154,74 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "pass",
-          "reason": "No parked-domain marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "pass",
-          "reason": "No defacement marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated-content marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "pass",
-          "reason": "No generic-hosting marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "pass",
-          "reason": "No browser-blocking TLS error found"
+          "status": "inconclusive",
+          "reason": "Browser TLS check did not complete"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "_ssl.c:994: The handshake operation timed out"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "_ssl.c:994: The handshake operation timed out"
         }
       ]
     },
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "pass",
-      "reason": "Published postal address: the above issues with relevant stakeholders and to submit a proposal. Present Status The Law Commission appointed a Subc; Phone: 08.09.2025 18 (10 phone numbers found); Email: depoflawcommission@gmail.com (2 email addresses found); Published named responsibility: department",
-      "executed": true,
-      "checks": [
-        {
-          "name": "postal_address",
-          "level": 2,
-          "status": "pass",
-          "reason": "Published postal address: the above issues with relevant stakeholders and to submit a proposal. Present Status The Law Commission appointed a Subc"
-        },
-        {
-          "name": "reachable_contacts",
-          "level": 2,
-          "status": "pass",
-          "reason": "Phone: 08.09.2025 18 (10 phone numbers found); Email: depoflawcommission@gmail.com (2 email addresses found)"
-        },
-        {
-          "name": "named_responsibility",
-          "level": 2,
-          "status": "pass",
-          "reason": "Published named responsibility: department"
-        }
-      ]
+      "status": "inconclusive",
+      "reason": "Not run because Level 1 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
-      "status": "fail",
-      "reason": "Published published update date: 16 February 2024",
-      "executed": true,
-      "checks": [
-        {
-          "name": "eligibility_criteria",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing eligibility criteria evidence found"
-        },
-        {
-          "name": "required_documents",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing required documents evidence found"
-        },
-        {
-          "name": "fees_and_payment",
-          "level": 3,
-          "status": "pass",
-          "reason": "Published fees and payment: rs,"
-        },
-        {
-          "name": "legal_basis",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing legal basis evidence found"
-        },
-        {
-          "name": "processing_time",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing processing time evidence found"
-        },
-        {
-          "name": "downloadable_form",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing downloadable form evidence found"
-        },
-        {
-          "name": "published_update_date",
-          "level": 3,
-          "status": "fail",
-          "reason": "Published published update date: 16 February 2024"
-        }
-      ]
+      "status": "inconclusive",
+      "reason": "Not run because Level 2 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 4,
@@ -1395,7 +241,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "20.59.221.58",
+    "egress_ip": "48.200.101.0",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

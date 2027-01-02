@@ -1,24 +1,23 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "aedf53e0-2045-43cd-bf95-c06dbad7ed07",
+  "audit_id": "1dc76177-ee26-478d-9382-25074769ea0c",
   "url": "https://reparations.gov.lk/",
   "normalized_url": "https://reparations.gov.lk/",
-  "started_at": "2027-01-01T06:34:12.892869+05:30",
-  "completed_at": "2027-01-01T06:34:58.162343+05:30",
+  "started_at": "2027-01-02T06:30:58.005798+05:30",
+  "completed_at": "2027-01-02T06:33:28.117576+05:30",
   "result": {
-    "status": "pass",
-    "confidence": 1.0,
+    "status": "inconclusive",
+    "confidence": 0.5,
     "reasons": [
-      "dns_resolves: Public DNS resolved",
-      "domain_not_parked: No parked-domain marker found",
-      "site_not_defaced: No defacement marker found",
-      "content_relevant: No unrelated-content marker found",
-      "hosting_configured: No generic-hosting marker found",
-      "http_available: HTTP probes did not all fail",
-      "redirect_related: No unrelated redirect found",
-      "tls_browser_trusted: No browser-blocking TLS error found",
-      "tls_not_expired: TLS certificate valid",
-      "tls_hostname_matches: TLS certificate valid"
+      "domain_not_parked: No usable page was inspected",
+      "site_not_defaced: No usable page was inspected",
+      "content_relevant: No usable page was inspected",
+      "hosting_configured: No usable page was inspected",
+      "http_available: An HTTP probe was transient",
+      "redirect_related: No redirect result was available",
+      "tls_browser_trusted: Browser TLS check did not complete",
+      "tls_not_expired: _ssl.c:994: The handshake operation timed out",
+      "tls_hostname_matches: _ssl.c:994: The handshake operation timed out"
     ]
   },
   "evidence": [
@@ -26,555 +25,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2027-01-01T06:34:13.782147+05:30"
+      "observed_at": "2027-01-02T06:30:58.592860+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2027-01-01T06:34:13.782171+05:30"
+      "observed_at": "2027-01-02T06:30:58.592883+05:30"
     },
     {
       "check": "tls",
-      "status": "pass",
-      "detail": "TLS certificate valid",
-      "observed_at": "2027-01-01T06:34:14.066739+05:30"
+      "status": "error",
+      "detail": "_ssl.c:994: The handshake operation timed out",
+      "observed_at": "2027-01-02T06:31:12.100499+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 1: HTTP 200 at https://reparations.gov.lk/",
+      "status": "error",
+      "detail": "Probe 1: _ssl.c:994: The handshake operation timed out",
       "source": "https://reparations.gov.lk/",
-      "observed_at": "2027-01-01T06:34:58.037079+05:30"
+      "observed_at": "2027-01-02T06:33:28.117394+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at http://reparations.gov.lk/",
+      "status": "error",
+      "detail": "Probe 2: timed out",
       "source": "http://reparations.gov.lk/",
-      "observed_at": "2027-01-01T06:34:58.037102+05:30"
+      "observed_at": "2027-01-02T06:33:28.117419+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://reparations.gov.lk/",
+      "status": "error",
+      "detail": "Probe 3: timed out",
       "source": "https://reparations.gov.lk/",
-      "observed_at": "2027-01-01T06:34:58.037104+05:30"
+      "observed_at": "2027-01-02T06:33:28.117423+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at http://reparations.gov.lk/",
+      "status": "error",
+      "detail": "Probe 4: timed out",
       "source": "http://reparations.gov.lk/",
-      "observed_at": "2027-01-01T06:34:58.037106+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 5: HTTP 200 at https://reparations.gov.lk/web/index.php?lang=si",
-      "source": "https://reparations.gov.lk/web/index.php?lang=si",
-      "observed_at": "2027-01-01T06:34:58.037108+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 6: HTTP 200 at https://reparations.gov.lk/web/index.php?lang=ta",
-      "source": "https://reparations.gov.lk/web/index.php?lang=ta",
-      "observed_at": "2027-01-01T06:34:58.037109+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 7: HTTP 200 at https://reparations.gov.lk/web/index.php?lang=en",
-      "source": "https://reparations.gov.lk/web/index.php?lang=en",
-      "observed_at": "2027-01-01T06:34:58.037111+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 8: HTTP 200 at http://reparations.gov.lk/web/index.php?lang=si",
-      "source": "http://reparations.gov.lk/web/index.php?lang=si",
-      "observed_at": "2027-01-01T06:34:58.037112+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 9: HTTP 200 at http://reparations.gov.lk/web/index.php?lang=ta",
-      "source": "http://reparations.gov.lk/web/index.php?lang=ta",
-      "observed_at": "2027-01-01T06:34:58.037114+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 10: HTTP 200 at http://reparations.gov.lk/web/index.php?lang=en",
-      "source": "http://reparations.gov.lk/web/index.php?lang=en",
-      "observed_at": "2027-01-01T06:34:58.037115+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 11: HTTP 200 at https://reparations.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "observed_at": "2027-01-01T06:34:58.037117+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 12: HTTP 200 at https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=97&Itemid=247&lang=si",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=97&Itemid=247&lang=si",
-      "observed_at": "2027-01-01T06:34:58.037119+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 13: HTTP 200 at https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=96&Itemid=246&lang=si",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=96&Itemid=246&lang=si",
-      "observed_at": "2027-01-01T06:34:58.037120+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 14: HTTP 200 at https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=145&Itemid=265&lang=si",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=145&Itemid=265&lang=si",
-      "observed_at": "2027-01-01T06:34:58.037122+05:30"
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 6797 ",
-      "source": "https://reparations.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94) 11 288 6797 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 3939 ",
-      "source": "https://reparations.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94) 11 288 3939 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 112 883 204 (",
-      "source": "https://reparations.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94) 112 883 204 ("
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@reparations.gov.lk",
-      "source": "https://reparations.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "info@reparations.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 01.2022-28.01.",
-      "source": "https://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "01.2022-28.01."
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 6797 ",
-      "source": "https://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94) 11 288 6797 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 3939 ",
-      "source": "https://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94) 11 288 3939 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 112 883 204 (",
-      "source": "https://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94) 112 883 204 ("
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 04.2021 -23.04.",
-      "source": "https://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "04.2021 -23.04."
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@reparations.gov.lk",
-      "source": "https://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "info@reparations.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: division",
-      "source": "https://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "division"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 6797 ",
-      "source": "https://reparations.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94) 11 288 6797 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 3939 ",
-      "source": "https://reparations.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94) 11 288 3939 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 112 883 204 (",
-      "source": "https://reparations.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94) 112 883 204 ("
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@reparations.gov.lk",
-      "source": "https://reparations.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "info@reparations.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: division",
-      "source": "https://reparations.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "division"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 6797 ",
-      "source": "http://reparations.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94) 11 288 6797 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 3939 ",
-      "source": "http://reparations.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94) 11 288 3939 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 112 883 204 (",
-      "source": "http://reparations.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94) 112 883 204 ("
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@reparations.gov.lk",
-      "source": "http://reparations.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "info@reparations.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 01.2022-28.01.",
-      "source": "http://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "01.2022-28.01."
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 6797 ",
-      "source": "http://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94) 11 288 6797 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 3939 ",
-      "source": "http://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94) 11 288 3939 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 112 883 204 (",
-      "source": "http://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94) 112 883 204 ("
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 04.2021 -23.04.",
-      "source": "http://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "04.2021 -23.04."
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@reparations.gov.lk",
-      "source": "http://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "info@reparations.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: division",
-      "source": "http://reparations.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "division"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 6797 ",
-      "source": "http://reparations.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94) 11 288 6797 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 3939 ",
-      "source": "http://reparations.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94) 11 288 3939 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 112 883 204 (",
-      "source": "http://reparations.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94) 112 883 204 ("
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@reparations.gov.lk",
-      "source": "http://reparations.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "info@reparations.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: division",
-      "source": "http://reparations.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "division"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 6797 ",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "+94) 11 288 6797 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 3939 ",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "+94) 11 288 3939 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 112 883 204 (",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "+94) 112 883 204 ("
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@reparations.gov.lk",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "info@reparations.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 6797 ",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=97&Itemid=247&lang=si",
-      "data": {
-        "value": "+94) 11 288 6797 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 3939 ",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=97&Itemid=247&lang=si",
-      "data": {
-        "value": "+94) 11 288 3939 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 112 883 204 (",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=97&Itemid=247&lang=si",
-      "data": {
-        "value": "+94) 112 883 204 ("
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@reparations.gov.lk",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=97&Itemid=247&lang=si",
-      "data": {
-        "value": "info@reparations.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 6797 ",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=96&Itemid=246&lang=si",
-      "data": {
-        "value": "+94) 11 288 6797 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 3939 ",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=96&Itemid=246&lang=si",
-      "data": {
-        "value": "+94) 11 288 3939 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 112 883 204 (",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=96&Itemid=246&lang=si",
-      "data": {
-        "value": "+94) 112 883 204 ("
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@reparations.gov.lk",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=96&Itemid=246&lang=si",
-      "data": {
-        "value": "info@reparations.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 6797 ",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=145&Itemid=265&lang=si",
-      "data": {
-        "value": "+94) 11 288 6797 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 11 288 3939 ",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=145&Itemid=265&lang=si",
-      "data": {
-        "value": "+94) 11 288 3939 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94) 112 883 204 (",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=145&Itemid=265&lang=si",
-      "data": {
-        "value": "+94) 112 883 204 ("
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@reparations.gov.lk",
-      "source": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=145&Itemid=265&lang=si",
-      "data": {
-        "value": "info@reparations.gov.lk"
-      }
-    },
-    {
-      "check": "page_text",
-      "status": "pass",
-      "detail": "Substantive page content: 11299 visible characters across 14 pages",
-      "source": "https://reparations.gov.lk/"
+      "observed_at": "2027-01-02T06:33:28.117427+05:30"
     }
   ],
   "observations": [
@@ -594,224 +85,49 @@
     },
     {
       "host": "reparations.gov.lk",
-      "status": "valid",
-      "expires_at": "2027-03-26T05:15:25+05:30",
-      "hostname_valid": true,
-      "detail": "TLS certificate valid"
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "_ssl.c:994: The handshake operation timed out"
     },
     {
       "url": "https://reparations.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://reparations.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 326,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "_ssl.c:994: The handshake operation timed out"
     },
     {
       "url": "http://reparations.gov.lk/",
-      "status_code": 200,
-      "final_url": "http://reparations.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 297,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "https://reparations.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://reparations.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 312,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://reparations.gov.lk/",
-      "status_code": 200,
-      "final_url": "http://reparations.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 289,
-      "content_type": "text/html",
-      "error": null
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?lang=si",
-      "status_code": 200,
-      "final_url": "https://reparations.gov.lk/web/index.php?lang=si",
-      "redirects": [],
-      "elapsed_ms": 4667,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?lang=ta",
-      "status_code": 200,
-      "final_url": "https://reparations.gov.lk/web/index.php?lang=ta",
-      "redirects": [],
-      "elapsed_ms": 4071,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?lang=en",
-      "status_code": 200,
-      "final_url": "https://reparations.gov.lk/web/index.php?lang=en",
-      "redirects": [],
-      "elapsed_ms": 3717,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "http://reparations.gov.lk/web/index.php?lang=si",
-      "status_code": 200,
-      "final_url": "http://reparations.gov.lk/web/index.php?lang=si",
-      "redirects": [],
-      "elapsed_ms": 3595,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "http://reparations.gov.lk/web/index.php?lang=ta",
-      "status_code": 200,
-      "final_url": "http://reparations.gov.lk/web/index.php?lang=ta",
-      "redirects": [],
-      "elapsed_ms": 3609,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "http://reparations.gov.lk/web/index.php?lang=en",
-      "status_code": 200,
-      "final_url": "http://reparations.gov.lk/web/index.php?lang=en",
-      "redirects": [],
-      "elapsed_ms": 3518,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "status_code": 200,
-      "final_url": "https://reparations.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "redirects": [],
-      "elapsed_ms": 3687,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=97&Itemid=247&lang=si",
-      "status_code": 200,
-      "final_url": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=97&Itemid=247&lang=si",
-      "redirects": [],
-      "elapsed_ms": 3394,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=96&Itemid=246&lang=si",
-      "status_code": 200,
-      "final_url": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=96&Itemid=246&lang=si",
-      "redirects": [],
-      "elapsed_ms": 3738,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=145&Itemid=265&lang=si",
-      "status_code": 200,
-      "final_url": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=145&Itemid=265&lang=si",
-      "redirects": [],
-      "elapsed_ms": 3424,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     }
   ],
-  "snapshots": [
-    {
-      "url": "https://reparations.gov.lk/",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-01-1121af982473.html",
-      "sha256": "1121af9824731bc96992444ca23709701ec959500fa12ac7572501a25baa3582",
-      "bytes": 5009
-    },
-    {
-      "url": "http://reparations.gov.lk/",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-02-1121af982473.html",
-      "sha256": "1121af9824731bc96992444ca23709701ec959500fa12ac7572501a25baa3582",
-      "bytes": 5009
-    },
-    {
-      "url": "https://reparations.gov.lk/",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-03-1121af982473.html",
-      "sha256": "1121af9824731bc96992444ca23709701ec959500fa12ac7572501a25baa3582",
-      "bytes": 5009
-    },
-    {
-      "url": "http://reparations.gov.lk/",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-04-1121af982473.html",
-      "sha256": "1121af9824731bc96992444ca23709701ec959500fa12ac7572501a25baa3582",
-      "bytes": 5009
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?lang=si",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-05-2202b049bff7.html",
-      "sha256": "2202b049bff794e78582c901de4d678248f7329a6229326c25189b226cb85a45",
-      "bytes": 68635
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?lang=ta",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-06-6a482055b767.html",
-      "sha256": "6a482055b767034883fbe93ee5b10929d2a5bc14fb02f5e0b774cc2506a72d15",
-      "bytes": 83356
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?lang=en",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-07-65d1f98d94b7.html",
-      "sha256": "65d1f98d94b74fa238a050fe3904b7ea6bda782f5c3e82ff645a776a969a87fd",
-      "bytes": 61308
-    },
-    {
-      "url": "http://reparations.gov.lk/web/index.php?lang=si",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-08-b28b9c75a8cb.html",
-      "sha256": "b28b9c75a8cbbce36a427a3adaae24a41f06f3ee7eb0e507052639b35ba23b91",
-      "bytes": 68628
-    },
-    {
-      "url": "http://reparations.gov.lk/web/index.php?lang=ta",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-09-e0726a775da3.html",
-      "sha256": "e0726a775da389280bf800ee82af79043d36fbc80054163e1b25de2c303fe1e8",
-      "bytes": 83349
-    },
-    {
-      "url": "http://reparations.gov.lk/web/index.php?lang=en",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-10-ed32f2e865b4.html",
-      "sha256": "ed32f2e865b4885a49fb077d38e3d8208da4ed5893410974cbfc2d5580721b39",
-      "bytes": 61301
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-11-7da974ef05c4.html",
-      "sha256": "7da974ef05c4b977f2909c30f6ba62df97326273932752e23431123cb0ed9dec",
-      "bytes": 69183
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=97&Itemid=247&lang=si",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-12-f11d2c57e1de.html",
-      "sha256": "f11d2c57e1de4d9f05fd4da067a6653ae10640edc9f7258bd716c1cafcdfc3de",
-      "bytes": 41934
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=96&Itemid=246&lang=si",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-13-c3f283075cd1.html",
-      "sha256": "c3f283075cd108c0e69f5f326c37f2cdd6312525949a5c738628242b15842213",
-      "bytes": 56107
-    },
-    {
-      "url": "https://reparations.gov.lk/web/index.php?option=com_content&view=article&id=145&Itemid=265&lang=si",
-      "path": "audit.output/reparations.gov.lk/20270101.0634/snapshots/page-14-8903b6eda453.html",
-      "sha256": "8903b6eda453628f25219b075406e5e720178c118a38259b44eb741c2d299164",
-      "bytes": 61226
-    }
-  ],
+  "snapshots": [],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -825,8 +141,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "pass",
-      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
+      "status": "inconclusive",
+      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; _ssl.c:994: The handshake operation timed out; _ssl.c:994: The handshake operation timed out",
       "executed": true,
       "checks": [
         {
@@ -838,56 +154,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "pass",
-          "reason": "No parked-domain marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "pass",
-          "reason": "No defacement marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated-content marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "pass",
-          "reason": "No generic-hosting marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "pass",
-          "reason": "No browser-blocking TLS error found"
+          "status": "inconclusive",
+          "reason": "Browser TLS check did not complete"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "_ssl.c:994: The handshake operation timed out"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "_ssl.c:994: The handshake operation timed out"
         }
       ]
     },
@@ -895,28 +211,9 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "No passing postal address evidence found",
-      "executed": true,
-      "checks": [
-        {
-          "name": "postal_address",
-          "level": 2,
-          "status": "inconclusive",
-          "reason": "No passing postal address evidence found"
-        },
-        {
-          "name": "reachable_contacts",
-          "level": 2,
-          "status": "pass",
-          "reason": "Phone: +94) 11 288 6797 (5 phone numbers found); Email: info@reparations.gov.lk"
-        },
-        {
-          "name": "named_responsibility",
-          "level": 2,
-          "status": "pass",
-          "reason": "Published named responsibility: division"
-        }
-      ]
+      "reason": "Not run because Level 1 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 3,
@@ -944,7 +241,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "20.59.221.58",
+    "egress_ip": "48.200.101.0",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

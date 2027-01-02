@@ -1,8 +1,8 @@
 # Website Audit: https://www.nastec.gov.lk/
 
-- Completed: 2027-01-01 06:43
+- Completed: 2027-01-02 06:41
 - Overall result: 🟠 Level 2
-- Vantage: 20.59.221.58 (US, github-actions)
+- Vantage: 48.200.101.0 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Telephone Fax Website National Science and Technology Commission 6th Floor(Wing D), Sethsiripaya Stage II, Battaramulla,; Phone: 011 - 2 186 713 (19 phone numbers found); Email: info@nastec.gov.lk (31 email addresses found); Published named responsibility: director
+Published postal address: Telephone Fax Website National Science and Technology Commission 6th Floor(Wing D), Sethsiripaya Stage II, Battaramulla,; Phone: 011 - 2 186 711 (19 phone numbers found); Email: info@nastec.gov.lk (31 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Telephone Fax Website National Science and Technology Commission 6th Floor(Wing D), Sethsiripaya Stage II, Battaramulla, |
-| reachable_contacts | ✅ | Phone: 011 - 2 186 713 (19 phone numbers found); Email: info@nastec.gov.lk (31 email addresses found) |
+| reachable_contacts | ✅ | Phone: 011 - 2 186 711 (19 phone numbers found); Email: info@nastec.gov.lk (31 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

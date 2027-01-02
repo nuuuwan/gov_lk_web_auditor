@@ -1,8 +1,8 @@
 # Website Audit: https://snsca.gov.lk/
 
-- Completed: 2027-01-01 06:52
+- Completed: 2027-01-02 06:49
 - Overall result: 🟠 Level 2
-- Vantage: 20.59.221.58 (US, github-actions)
+- Vantage: 48.200.101.0 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Sugathadasa National Sports Complex Athourity in Colombo, Sri Lanka; Phone: 0112 44 56 77 (18 phone numbers found); Email: info@snsca.gov.lk (8 email addresses found); Published named responsibility: director
+Published postal address: Sugathadasa National Sports Complex Athourity in Colombo, Sri Lanka; Phone: 0112 42 28 41 (18 phone numbers found); Email: info@snsca.gov.lk (8 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Sugathadasa National Sports Complex Athourity in Colombo, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 0112 44 56 77 (18 phone numbers found); Email: info@snsca.gov.lk (8 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0112 42 28 41 (18 phone numbers found); Email: info@snsca.gov.lk (8 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

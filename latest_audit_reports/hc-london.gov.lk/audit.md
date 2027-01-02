@@ -1,8 +1,8 @@
 # Website Audit: https://hc-london.gov.lk/
 
-- Completed: 2027-01-01 06:25
+- Completed: 2027-01-02 06:20
 - Overall result: 🟠 Level 2
-- Vantage: 20.59.221.58 (US, github-actions)
+- Vantage: 48.200.101.0 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,19 +33,19 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Line 1\",\"nationality_other\":\"Other\",\"email_label\":\"Email\",\"gender_male\":\"Male\",\"select_nationality_option\; Phone: 020 7262184 (7 phone numbers found); Email: mail@slhc-london.co.uk (11 email addresses found); Published named responsibility: director
+Published postal address: Line 1\",\"nationality_other\":\"Other\",\"email_label\":\"Email\",\"gender_male\":\"Male\",\"select_nationality_option\; Phone: 020 7262184 (6 phone numbers found); Email: mail@slhc-london.co.uk (11 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Line 1\",\"nationality_other\":\"Other\",\"email_label\":\"Email\",\"gender_male\":\"Male\",\"select_nationality_option\ |
-| reachable_contacts | ✅ | Phone: 020 7262184 (7 phone numbers found); Email: mail@slhc-london.co.uk (11 email addresses found) |
+| reachable_contacts | ✅ | Phone: 020 7262184 (6 phone numbers found); Email: mail@slhc-london.co.uk (11 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing downloadable form evidence found; No passing published update date evidence found
+No passing downloadable form evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -55,4 +55,4 @@ No passing downloadable form evidence found; No passing published update date ev
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ❓ | No passing published update date evidence found |
+| published_update_date | ✅ | Published published update date: 01/01/2027 |

@@ -1,8 +1,8 @@
 # Website Audit: https://www.tri.lk/
 
-- Completed: 2027-01-01 06:37
+- Completed: 2027-01-02 06:36
 - Overall result: 🟠 Level 2
-- Vantage: 20.59.221.58 (US, github-actions)
+- Vantage: 48.200.101.0 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: h3, .cart-collaterals h2{padding:.7em 1em;}form #order_review:not(.elementor-widget-woocommerce-checkout-page #order_rev; Phone: +94522258201 (19 phone numbers found); Email: head.uec@tri.lk (10 email addresses found); Published named responsibility: director
+Published postal address: h3, .cart-collaterals h2{padding:.7em 1em;}form #order_review:not(.elementor-widget-woocommerce-checkout-page #order_rev; Phone: +94 41 2273940 (19 phone numbers found); Email: info@tri.lk (10 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: h3, .cart-collaterals h2{padding:.7em 1em;}form #order_review:not(.elementor-widget-woocommerce-checkout-page #order_rev |
-| reachable_contacts | ✅ | Phone: +94522258201 (19 phone numbers found); Email: head.uec@tri.lk (10 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 41 2273940 (19 phone numbers found); Email: info@tri.lk (10 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

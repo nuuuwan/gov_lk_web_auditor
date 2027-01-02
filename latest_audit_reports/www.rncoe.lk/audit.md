@@ -1,8 +1,8 @@
 # Website Audit: https://www.rncoe.lk/
 
-- Completed: 2027-01-01 06:10
+- Completed: 2027-01-02 06:07
 - Overall result: 🟠 Level 2
-- Vantage: 20.59.221.58 (US, github-actions)
+- Vantage: 48.200.101.0 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: * Telephone (optional) Enquiry subject * Choose a subject Programme information Admissions and registration College acti; Phone: 0646849660 (3 phone numbers found); Email: info@rncoe.lk; Published named responsibility: director
+Published postal address: * Telephone (optional) Enquiry subject * Choose a subject Programme information Admissions and registration College acti; Phone: 045 227 3019 (2 phone numbers found); Email: info@rncoe.lk; Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: * Telephone (optional) Enquiry subject * Choose a subject Programme information Admissions and registration College acti |
-| reachable_contacts | ✅ | Phone: 0646849660 (3 phone numbers found); Email: info@rncoe.lk |
+| reachable_contacts | ✅ | Phone: 045 227 3019 (2 phone numbers found); Email: info@rncoe.lk |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
